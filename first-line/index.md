@@ -23,11 +23,12 @@ Match therapy to tumour biology, clinical urgency, safety and sustainable access
 - [Advanced gastric / GEJ adenocarcinoma]({{ '/first-line/advanced-gastric-gej-adenocarcinoma/' | relative_url }}) — Test HER2, PD-L1 CPS, MMR and CLDN18.2 up front; add a PD-1 inhibitor, HER2 antibody or zolbetuximab to the chemotherapy backbone by profile and fitness.
 - [Advanced hepatocellular carcinoma]({{ '/first-line/advanced-hepatocellular-carcinoma/' | relative_url }}) — Judge Child-Pugh class, varices and immunotherapy eligibility; choose atezolizumab–bevacizumab, STRIDE, nivolumab–ipilimumab or a TKI and plan the sequence.
 - [Recurrent/metastatic head and neck SCC]({{ '/first-line/recurrent-metastatic-head-and-neck-scc/' | relative_url }}) — Rule out salvage surgery or re-irradiation; test PD-L1 CPS and p16, then choose pembrolizumab alone, pembrolizumab with chemotherapy or a cetuximab regimen; low-cost Indian options.
-- [Metastatic hormone-sensitive prostate cancer]({{ '/first-line/mhspc-doublet-vs-triplet-therapy/' | relative_url }}) — Intensify by CHAARTED volume, presentation timing and chemotherapy fitness — triplet or ARPI doublet, never ADT alone.
+- [Metastatic hormone-sensitive prostate cancer]({{ '/first-line/metastatic-hormone-sensitive-prostate-cancer/' | relative_url }}) — Start ADT at once; classify by volume, timing and chemotherapy fitness, then add an ARPI or a triplet, prostate radiotherapy for low-volume de novo disease, and test BRCA2 and PTEN; generic abiraterone access in India.
 
 ## Related treatment reviews
 
 - [Unresectable HCC systemic therapy guide (quick reference)]({{ '/first-line/unresectable-hcc-systemic-therapy-guide/' | relative_url }}) — one-page regimen selector by Child-Pugh class, variceal bleeding risk and response goal.
+- [mHSPC doublet vs triplet therapy (quick reference)]({{ '/first-line/mhspc-doublet-vs-triplet-therapy/' | relative_url }}) — one-page summary with a CHAARTED volume and chemotherapy-fitness checker.
 - [Gastric / GEJ biomarker algorithm (quick reference)]({{ '/first-line/gastric-gej-adenocarcinoma-1l-algorithm/' | relative_url }}) — one-page summary of first-line choice by HER2, PD-L1 CPS, MMR and CLDN18.2.
 - [Stage IV lung adenocarcinoma]({{ '/stage4-lung-adenocarcinoma/' | relative_url }}) — driver and PD-L1 testing; targeted therapy or immunotherapy-based systemic treatment.
 - [Newly diagnosed multiple myeloma: quadruplet therapy & MRD guide]({{ '/ndmm-quadruplet-therapy-mrd-guide/' | relative_url }}) — Anti-CD38 quadruplets by transplant eligibility and frailty, with MRD-guided maintenance.
