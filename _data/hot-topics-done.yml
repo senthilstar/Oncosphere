@@ -128,5 +128,17 @@ topics:
       - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6
       - https://www.ema.europa.eu/en/medicines/human/variation/enhertu-0
       - https://clinicaltrials.gov/study/NCT04622319
+  - slug: litespark-022-belzutifan-adjuvant-rcc
+    topic: "Adjuvant pembrolizumab + belzutifan vs pembrolizumab in clear-cell RCC after nephrectomy — LITESPARK-022 (ASCO GU 2026 LBA418; NEJM 2026; FDA 12 Jun 2026)"
+    date_added: 2026-11-30
+    page: /belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/
+    signal: "Among the most-discussed GU oncology trials and approvals of the past year (first adjuvant combination to beat an active immunotherapy control in RCC); not previously covered on the site; GU pages among the site's most-read areas"
+    primary_sources:
+      - https://www.nejm.org/doi/full/10.1056/NEJMoa2518245
+      - https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.LBA418
+      - https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma
+      - https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13e15ee0-d679-4fa9-9430-e2e2170474da
+      - https://www.ema.europa.eu/en/medicines/human/variation/welireg
+      - https://clinicaltrials.gov/study/NCT05239728
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

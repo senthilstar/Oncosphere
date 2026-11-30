@@ -1,7 +1,7 @@
 ---
 title: "Ivonescimab after EGFR TKI: FDA complete response letter, and why the evidence fell short"
 cover: lung
-updated: 2026-11-21
+updated: 2026-11-30
 category: Perspective
 audience: clinicians
 summary: "The FDA declined the ivonescimab plus chemotherapy application after EGFR TKI therapy, citing the trial's regional data, efficacy and added toxicity. Its published letter recommends a new multiregional trial."
@@ -36,8 +36,8 @@ The double-blind phase 3 trial randomised 438 patients with advanced non-squamou
 
 | Endpoint (ivonescimab + chemotherapy vs placebo + chemotherapy) | Result |
 |---|---|
-| PFS by independent review | Median 6.8 vs 4.4 months; HR 0.52 (95% CI 0.41–0.66), p < 0.0001; primary PFS analysis included 345 patients. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42636833/">[Lancet Oncol 2026]</a> |
-| OS, prespecified final analysis | Median 16.8 vs 14.0 months; HR 0.79 (95% CI 0.62–1.01), p = 0.057; not statistically significant. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42636833/">[Lancet Oncol 2026]</a> <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm">[Sponsor 2026]</a> |
+| PFS by independent review | Median 6.8 vs 4.4 months; HR 0.52 (95% CI 0.41–0.66), p < 0.0001; primary PFS analysis included 345 patients (275 events; median follow-up 22.3 months). <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42636833/">[Lancet Oncol 2026]</a> |
+| OS, prespecified final analysis | Median 16.8 vs 14.0 months; HR 0.79 (95% CI 0.62–1.01), p = 0.057; not statistically significant (262 deaths among 438 patients at a median follow-up of 29.7 months). <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42636833/">[Lancet Oncol 2026]</a> <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm">[Sponsor 2026]</a> |
 | OS, later exploratory analysis | HR 0.76 (95% CI 0.61–0.95; nominal p = 0.0151); Asian follow-up used the earlier April 2025 cutoff, while Western follow-up extended to June 2026. <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm">[Sponsor 2026]</a> |
 | Response by independent review | 45% vs 34%; FDA considered the difference not substantial. <a class="cite" href="https://s206.q4cdn.com/652410165/files/doc_downloads/publications/2025/FINAL-HARMONi-WCLC-2025-Presidential-Presentation-UNBRANDED_05Sep2025-1.pdf">[WCLC 2025]</a> <a class="cite" href="https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf">[FDA 2026]</a> |
 | Serious treatment-related adverse events | 28% vs 15%, among 218 treated patients per arm. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42636833/">[Lancet Oncol 2026]</a> |

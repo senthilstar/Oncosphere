@@ -13,8 +13,9 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 - [First-line systemic therapy](#first-line) · [Lung](#lung) · [Breast](#breast) · [GI](#gi) · [Bladder / GU](#bladder) · [Myeloma](#myeloma) · [Sarcoma](#sarcoma) · [Immunotherapy — dostarlimab](#immuno) · [Trial briefs](#trial-briefs) · [FDA approvals](#fda) · [Conferences](#conferences) · [What changed this week](#this-week)
 
 ## Recent updates {#this-week}
-A selection of recent articles and regulatory updates, current to 29 Nov 2026.
+A selection of recent articles and regulatory updates, current to 30 Nov 2026.
 
+- [LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }}) — adding belzutifan to adjuvant pembrolizumab improved disease-free survival in clear-cell RCC, with greater toxicity and immature overall survival.
 - [DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }}) — post-neoadjuvant T-DXd improved invasive disease-free survival in high-risk residual HER2-positive early breast cancer.
 - [MATTERHORN]({{ '/durvalumab-flot-perioperative-gastric-gej-matterhorn/' | relative_url }}) — perioperative durvalumab plus FLOT improved event-free and overall survival in resectable gastric/GEJ adenocarcinoma.
 - [KEYNOTE-905 and KEYNOTE-B15]({{ '/enfortumab-vedotin-pembrolizumab-perioperative-mibc-keynote-905/' | relative_url }}) — perioperative enfortumab vedotin plus pembrolizumab improved survival in cystectomy candidates.
@@ -68,6 +69,7 @@ A selection of recent articles and regulatory updates, current to 29 Nov 2026.
 - [ASCO GI 2026 — HERIZON-GEA-01, BREAKWATER, COMMIT]({{ '/asco-gi-2026/' | relative_url }})
 
 ## Bladder / GU {#bladder}
+- [New 30 Nov 2026: adjuvant pembrolizumab + belzutifan in clear-cell RCC — LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }})
 - [New 23 Nov 2026: perioperative enfortumab vedotin + pembrolizumab in MIBC — KEYNOTE-905 / KEYNOTE-B15]({{ '/enfortumab-vedotin-pembrolizumab-perioperative-mibc-keynote-905/' | relative_url }})
 - [New 20 Nov 2026: Lu-PSMA-617 in hormone-sensitive metastatic prostate cancer — PSMAddition]({{ '/lutetium-psma-hormone-sensitive-prostate-cancer-psmaddition/' | relative_url }})
 - [New 17 Nov 2026: talazoparib + enzalutamide in HRR-mutated mHSPC — TALAPRO-3]({{ '/talazoparib-enzalutamide-hrr-mhspc-talapro-3/' | relative_url }})
@@ -86,6 +88,7 @@ A selection of recent articles and regulatory updates, current to 29 Nov 2026.
 - [New 5 Nov 2026: organ-preservation pathway illustration]({{ '/dostarlimab-organ-preservation-pathway/' | relative_url }})
 
 ## Trial briefs {#trial-briefs}
+- [New 30 Nov 2026: adjuvant pembrolizumab + belzutifan in clear-cell RCC — LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }})
 - [New 27 Nov 2026: post-neoadjuvant T-DXd for residual HER2+ early breast cancer — DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }})
 - [New 25 Nov 2026: perioperative durvalumab + FLOT in resectable gastric/GEJ adenocarcinoma — MATTERHORN]({{ '/durvalumab-flot-perioperative-gastric-gej-matterhorn/' | relative_url }})
 - [New 23 Nov 2026: perioperative enfortumab vedotin + pembrolizumab in MIBC — KEYNOTE-905 / KEYNOTE-B15]({{ '/enfortumab-vedotin-pembrolizumab-perioperative-mibc-keynote-905/' | relative_url }})
@@ -99,6 +102,7 @@ A selection of recent articles and regulatory updates, current to 29 Nov 2026.
 - [Trial briefs, October 2026]({{ '/trial-briefs-october-2026/' | relative_url }})
 
 ## FDA approvals {#fda}
+- [New 30 Nov 2026: adjuvant pembrolizumab + belzutifan in clear-cell RCC — LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }})
 - [New 27 Nov 2026: post-neoadjuvant T-DXd for residual HER2+ early breast cancer — DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }})
 - [New 25 Nov 2026: perioperative durvalumab + FLOT in resectable gastric/GEJ adenocarcinoma — MATTERHORN]({{ '/durvalumab-flot-perioperative-gastric-gej-matterhorn/' | relative_url }})
 - [New 23 Nov 2026: perioperative enfortumab vedotin + pembrolizumab in MIBC — KEYNOTE-905 / KEYNOTE-B15]({{ '/enfortumab-vedotin-pembrolizumab-perioperative-mibc-keynote-905/' | relative_url }})
