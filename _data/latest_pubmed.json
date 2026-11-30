@@ -229,6 +229,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42981976/"
   },
   {
+    "pmid": "43106884",
+    "title": "Bizarre parasitic leiomyoma mimicking ovarian malignancy with severe hydroureteronephrosis in an 84-year-old woman: a case report.",
+    "journal": "Case reports in women's health",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Lataifeh J",
+      "Amaireh EA",
+      "Lataifeh L",
+      "Mustafa QM",
+      "Lataifeh I"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106884/"
+  },
+  {
     "pmid": "43062005",
     "title": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis in head and neck squamous cell carcinoma: integrative bulk and single-cell transcriptomic profiling.",
     "journal": "Medical gas research",
@@ -274,23 +288,5 @@
       "Zhuang B"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43013996/"
-  },
-  {
-    "pmid": "42981670",
-    "title": "Tracking lipid droplet dynamics for in vivo visualization of breast cancer models by a BODIPY-based fluorescent probe.",
-    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-    "pubdate": "2027 Feb 15",
-    "authors": [
-      "Zheng Z",
-      "Liu Y",
-      "Li M",
-      "Xiu T",
-      "Tong L",
-      "Zhang W",
-      "Zhang W",
-      "Li P",
-      "Wang H"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42981670/"
   }
 ]
