@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Urothelial / bladder cancer"
 display_date: 2026-11-14
-updated: 2026-11-21
+updated: 2026-12-01
 category: "First-line principles"
 audience: "clinicians"
 cover: "bladder"
@@ -21,6 +21,8 @@ sources:
     url: https://doi.org/10.1056/NEJMoa2002788
   - title: "RC48-C016 — N Engl J Med 2025"
     url: https://doi.org/10.1056/NEJMoa2511648
+  - title: "Disitamab vedotin + toripalimab first-line approval in China — Junshi/NMPA 2026"
+    url: https://www.junshipharma.com/wp-content/uploads/2026/06/Press-releaseJunshi-Biosciences-Announces-Approval-of-Toripalimab-NDA-for-the-1st-line-treatment-of-HER2-Expressing-Urothelial-Carcinoma.pdf
   - title: "JAVELIN Bladder 100 update — J Clin Oncol 2023"
     url: https://doi.org/10.1200/JCO.22.01792
   - title: "KEYNOTE-052 — J Clin Oncol 2020"
@@ -289,6 +291,7 @@ sources:
 - **Study design:** phase 3; n=484; HER2 IHC 1+/2+/3+ untreated advanced disease; predominantly Chinese recruitment; comparator gemcitabine–cisplatin/carboplatin. Disitamab vedotin 2 mg/kg IV + toripalimab 3 mg/kg IV every 2 weeks until progression/toxicity. <a class="cite" href="https://doi.org/10.1056/NEJMoa2511648">[NEJM 2025]</a>
 - ⏱️ PFS 13.1 vs 6.5 months (HR 0.36; 95% CI 0.28–0.46); interim OS 31.5 vs 16.9 months (HR 0.54; 95% CI 0.41–0.73); ORR 76.1% vs 50.2%. <a class="cite" href="https://doi.org/10.1056/NEJMoa2511648">[NEJM 2025]</a>
 - ⚠️ Grade ≥3 treatment-related AEs 55.1% vs 86.9%. No direct EV–pembrolizumab comparison. <a class="cite" href="https://doi.org/10.1056/NEJMoa2511648">[N Engl J Med 2025]</a>
+- 🆕 Regulatory status: China (NMPA) approved disitamab vedotin + toripalimab for first-line HER2-expressing (IHC 1+, 2+ or 3+) advanced urothelial cancer on 21 May 2026; no FDA approval as of 1 Dec 2026 → outside China, EV–pembrolizumab remains the standard and this combination is a trial or access-programme option. <a class="cite" href="https://www.junshipharma.com/wp-content/uploads/2026/06/Press-releaseJunshi-Biosciences-Announces-Approval-of-Toripalimab-NDA-for-the-1st-line-treatment-of-HER2-Expressing-Urothelial-Carcinoma.pdf">[Junshi/NMPA 2026]</a>
 - Disitamab and EV both carry MMAE → prior neuropathy may limit either; HER2 targeting after EV is plausible, but the optimal ADC sequence remains uncertain. <a class="cite" href="https://doi.org/10.1056/NEJMoa2511648">[NEJM 2025]</a>
 
 **🔑 Key insights**

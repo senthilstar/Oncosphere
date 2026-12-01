@@ -24,6 +24,7 @@ Match therapy to tumour biology, clinical urgency, safety and sustainable access
 - [Advanced hepatocellular carcinoma]({{ '/first-line/advanced-hepatocellular-carcinoma/' | relative_url }}) — Judge Child-Pugh class, varices and immunotherapy eligibility; choose atezolizumab–bevacizumab, STRIDE, nivolumab–ipilimumab or a TKI and plan the sequence.
 - [Recurrent/metastatic head and neck SCC]({{ '/first-line/recurrent-metastatic-head-and-neck-scc/' | relative_url }}) — Rule out salvage surgery or re-irradiation; test PD-L1 CPS and p16, then choose pembrolizumab alone, pembrolizumab with chemotherapy or a cetuximab regimen; low-cost Indian options.
 - [Metastatic hormone-sensitive prostate cancer]({{ '/first-line/metastatic-hormone-sensitive-prostate-cancer/' | relative_url }}) — Start ADT at once; classify by volume, timing and chemotherapy fitness, then add an ARPI or a triplet, prostate radiotherapy for low-volume de novo disease, and test BRCA2 and PTEN; generic abiraterone access in India.
+- [Metastatic castration-resistant prostate cancer]({{ '/first-line/metastatic-castration-resistant-prostate-cancer/' | relative_url }}) — Keep ADT; decide by prior ARPI or docetaxel, HRR/BRCA, MMR and PSMA PET; ARPI ± PARP inhibitor, docetaxel, 177Lu-PSMA-617, cabazitaxel or radium-223, sequenced by mechanism; generic options in India.
 
 ## Related treatment reviews
 
