@@ -13,8 +13,9 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 - [First-line systemic therapy](#first-line) · [Lung](#lung) · [Breast](#breast) · [GI](#gi) · [Bladder / GU](#bladder) · [Myeloma](#myeloma) · [Sarcoma](#sarcoma) · [Immunotherapy — dostarlimab](#immuno) · [Trial briefs](#trial-briefs) · [FDA approvals](#fda) · [Conferences](#conferences) · [What changed this week](#this-week)
 
 ## Recent updates {#this-week}
-A selection of recent articles and regulatory updates, current to 1 Dec 2026.
+A selection of recent articles and regulatory updates, current to 2 Dec 2026.
 
+- [MajesTEC-3]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }}) — teclistamab plus daratumumab improved survival at early myeloma relapse, with substantial infection risk.
 - [LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }}) — adding belzutifan to adjuvant pembrolizumab improved disease-free survival in clear-cell RCC, with greater toxicity and immature overall survival.
 - [DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }}) — post-neoadjuvant T-DXd improved invasive disease-free survival in high-risk residual HER2-positive early breast cancer.
 - [MATTERHORN]({{ '/durvalumab-flot-perioperative-gastric-gej-matterhorn/' | relative_url }}) — perioperative durvalumab plus FLOT improved event-free and overall survival in resectable gastric/GEJ adenocarcinoma.
@@ -78,6 +79,7 @@ A selection of recent articles and regulatory updates, current to 1 Dec 2026.
 - [New 12 Nov 2026: testicular tumours — interactive evidence atlas (staging, IGCCCG, treatment explorer, self-test)]({{ '/testicular-tumors/' | relative_url }})
 
 ## Myeloma {#myeloma}
+- [New 2 Dec 2026: teclistamab + daratumumab in relapsed myeloma (1–3 prior lines) — MajesTEC-3, with schedule planner]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }})
 - [New 12 Nov 2026: frontline therapy in newly diagnosed multiple myeloma (NDMM) — evidence review with India context]({{ '/ndmm-frontline/' | relative_url }})
 
 ## Sarcoma {#sarcoma}
@@ -89,6 +91,7 @@ A selection of recent articles and regulatory updates, current to 1 Dec 2026.
 - [New 5 Nov 2026: organ-preservation pathway illustration]({{ '/dostarlimab-organ-preservation-pathway/' | relative_url }})
 
 ## Trial briefs {#trial-briefs}
+- [New 2 Dec 2026: teclistamab + daratumumab in relapsed myeloma (1–3 prior lines) — MajesTEC-3, with schedule planner]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }})
 - [New 30 Nov 2026: adjuvant pembrolizumab + belzutifan in clear-cell RCC — LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }})
 - [New 27 Nov 2026: post-neoadjuvant T-DXd for residual HER2+ early breast cancer — DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }})
 - [New 25 Nov 2026: perioperative durvalumab + FLOT in resectable gastric/GEJ adenocarcinoma — MATTERHORN]({{ '/durvalumab-flot-perioperative-gastric-gej-matterhorn/' | relative_url }})
@@ -103,6 +106,7 @@ A selection of recent articles and regulatory updates, current to 1 Dec 2026.
 - [Trial briefs, October 2026]({{ '/trial-briefs-october-2026/' | relative_url }})
 
 ## FDA approvals {#fda}
+- [New 2 Dec 2026: teclistamab + daratumumab in relapsed myeloma (1–3 prior lines) — MajesTEC-3, with schedule planner]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }})
 - [New 30 Nov 2026: adjuvant pembrolizumab + belzutifan in clear-cell RCC — LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }})
 - [New 27 Nov 2026: post-neoadjuvant T-DXd for residual HER2+ early breast cancer — DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }})
 - [New 25 Nov 2026: perioperative durvalumab + FLOT in resectable gastric/GEJ adenocarcinoma — MATTERHORN]({{ '/durvalumab-flot-perioperative-gastric-gej-matterhorn/' | relative_url }})

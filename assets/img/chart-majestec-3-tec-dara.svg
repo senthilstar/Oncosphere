@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc"><title id="title">MajesTEC-3: teclistamab plus daratumumab versus DPd or DVd</title><desc id="desc">Efficacy and safety rates and hazard ratios; time-split survival and competing-risk analyses are post hoc.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}.heading{font-size:23px;font-weight:700}.section{font-size:18px;font-weight:700}.label{font-size:14px}.small{font-size:12px}.muted{fill:#526b70}.value{font-size:14px;font-weight:700}</style><rect width="1200" height="760" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="40" y="48" class="heading" text-anchor="start">MajesTEC-3: teclistamab + daratumumab at myeloma relapse</text>
+<rect x="40" y="70" width="16" height="16" rx="3" fill="#126f70"/>
+<text x="64" y="83" class="label" text-anchor="start">Tec-Dara</text>
+<rect x="170" y="70" width="16" height="16" rx="3" fill="#a86b3b"/>
+<text x="194" y="83" class="label" text-anchor="start">DPd / DVd</text>
+<rect x="25" y="105" width="350" height="555" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="390" y="105" width="425" height="555" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="830" y="105" width="345" height="555" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="42" y="137" class="section" text-anchor="start">A · Efficacy (%)</text>
+<text x="42" y="157" class="small muted" text-anchor="start">Bars scaled 0–100%</text>
+<text x="42" y="195" class="value" text-anchor="start">36-month PFS</text>
+<rect x="42" y="205" width="196.0" height="24" rx="4" fill="#126f70"/>
+<text x="244.99" y="222" class="value" text-anchor="start">83.4%</text>
+<rect x="42" y="238" width="69.8" height="24" rx="4" fill="#a86b3b"/>
+<text x="118.795" y="255" class="value" text-anchor="start">29.7%</text>
+<text x="42" y="300" class="value" text-anchor="start">36-month OS</text>
+<rect x="42" y="310" width="195.8" height="24" rx="4" fill="#126f70"/>
+<text x="244.755" y="327" class="value" text-anchor="start">83.3%</text>
+<rect x="42" y="343" width="152.8" height="24" rx="4" fill="#a86b3b"/>
+<text x="201.75" y="360" class="value" text-anchor="start">65.0%</text>
+<text x="42" y="405" class="value" text-anchor="start">Complete response or better</text>
+<rect x="42" y="415" width="192.2" height="24" rx="4" fill="#126f70"/>
+<text x="241.23" y="432" class="value" text-anchor="start">81.8%</text>
+<rect x="42" y="448" width="75.4" height="24" rx="4" fill="#a86b3b"/>
+<text x="124.435" y="465" class="value" text-anchor="start">32.1%</text>
+<text x="42" y="510" class="value" text-anchor="start">MRD negative (10⁻⁵)</text>
+<rect x="42" y="520" width="137.2" height="24" rx="4" fill="#126f70"/>
+<text x="186.24" y="537" class="value" text-anchor="start">58.4%</text>
+<rect x="42" y="553" width="40.2" height="24" rx="4" fill="#a86b3b"/>
+<text x="89.185" y="570" class="value" text-anchor="start">17.1%</text>
+<text x="408" y="137" class="section" text-anchor="start">B · Hazard ratios (95% CI)</text>
+<text x="408" y="157" class="small muted" text-anchor="start">Log scale · below 1 favours Tec-Dara</text>
+<line x1="489.7" y1="180" x2="489.7" y2="602" stroke="#d8e5e2"/>
+<text x="489.67209434947864" y="625" class="small muted" text-anchor="middle">0.1</text>
+<line x1="554.3" y1="180" x2="554.3" y2="602" stroke="#d8e5e2"/>
+<text x="554.3441886989573" y="625" class="small muted" text-anchor="middle">0.2</text>
+<line x1="639.8" y1="180" x2="639.8" y2="602" stroke="#d8e5e2"/>
+<text x="639.8360471747393" y="625" class="small muted" text-anchor="middle">0.5</text>
+<line x1="704.5" y1="180" x2="704.5" y2="602" stroke="#d8e5e2" stroke-dasharray="5 4"/>
+<text x="704.508141524218" y="625" class="small muted" text-anchor="middle">1</text>
+<line x1="769.2" y1="180" x2="769.2" y2="602" stroke="#d8e5e2"/>
+<text x="769.1802358736966" y="625" class="small muted" text-anchor="middle">2</text>
+<text x="408" y="210" class="value" text-anchor="start">PFS</text>
+<text x="795" y="210" class="small" text-anchor="end">0.17 (0.12–0.23)</text>
+<line x1="506.7" y1="230" x2="567.4" y2="230" stroke="#126f70" stroke-width="3"/><circle cx="539.2" cy="230" r="5" fill="#126f70"/>
+<text x="408" y="276" class="value" text-anchor="start">OS</text>
+<text x="795" y="276" class="small" text-anchor="end">0.46 (0.32–0.65)</text>
+<line x1="598.2" y1="296" x2="664.3" y2="296" stroke="#126f70" stroke-width="3"/><circle cx="632.1" cy="296" r="5" fill="#126f70"/>
+<text x="408" y="342" class="value" text-anchor="start">OS first 10 months · post hoc</text>
+<text x="795" y="342" class="small" text-anchor="end">1.08 (0.64–1.81)</text>
+<line x1="662.9" y1="362" x2="759.9" y2="362" stroke="#126f70" stroke-width="3"/><circle cx="711.7" cy="362" r="5" fill="#126f70"/>
+<text x="408" y="408" class="value" text-anchor="start">OS after 10 months · post hoc</text>
+<text x="795" y="408" class="small" text-anchor="end">0.22 (0.13–0.38)</text>
+<line x1="514.2" y1="428" x2="614.2" y2="428" stroke="#126f70" stroke-width="3"/><circle cx="563.2" cy="428" r="5" fill="#126f70"/>
+<text x="408" y="474" class="value" text-anchor="start">Progression sHR · post hoc</text>
+<text x="795" y="474" class="small" text-anchor="end">0.10 (0.07–0.16)</text>
+<line x1="456.4" y1="494" x2="533.5" y2="494" stroke="#126f70" stroke-width="3"/><circle cx="489.7" cy="494" r="5" fill="#126f70"/>
+<text x="408" y="540" class="value" text-anchor="start">Non-relapse mortality sHR · post hoc</text>
+<text x="795" y="540" class="small" text-anchor="end">1.16 (0.69–1.98)</text>
+<line x1="669.9" y1="560" x2="768.2" y2="560" stroke="#126f70" stroke-width="3"/><circle cx="718.4" cy="560" r="5" fill="#126f70"/>
+<text x="848" y="137" class="section" text-anchor="start">C · Safety (%)</text>
+<text x="848" y="157" class="small muted" text-anchor="start">Bars scaled 0–100%</text>
+<text x="848" y="195" class="value" text-anchor="start">Grade 3–4 infection</text>
+<rect x="848" y="205" width="121.7" height="24" rx="4" fill="#126f70"/>
+<text x="976.725" y="222" class="value" text-anchor="start">54.1%</text>
+<rect x="848" y="238" width="97.7" height="24" rx="4" fill="#a86b3b"/>
+<text x="952.65" y="255" class="value" text-anchor="start">43.4%</text>
+<text x="848" y="300" class="value" text-anchor="start">Fatal infection</text>
+<rect x="848" y="310" width="10.3" height="24" rx="4" fill="#126f70"/>
+<text x="865.35" y="327" class="value" text-anchor="start">4.6%</text>
+<rect x="848" y="343" width="3.1" height="24" rx="4" fill="#a86b3b"/>
+<text x="858.15" y="360" class="value" text-anchor="start">1.4%</text>
+<text x="848" y="405" class="value" text-anchor="start">Hypogammaglobulinaemia</text>
+<rect x="848" y="415" width="189.0" height="24" rx="4" fill="#126f70"/>
+<text x="1044.0" y="432" class="value" text-anchor="start">84%</text>
+<rect x="848" y="448" width="135.0" height="24" rx="4" fill="#a86b3b"/>
+<text x="990.0" y="465" class="value" text-anchor="start">60%</text>
+<text x="848" y="510" class="value" text-anchor="start">CRS, any grade</text>
+<rect x="848" y="520" width="135.2" height="24" rx="4" fill="#126f70"/>
+<text x="990.225" y="537" class="value" text-anchor="start">60.1%</text>
+<text x="848" y="570" class="small muted" text-anchor="start">Control: n/a</text>
+<line x1="40" y1="680" x2="1160" y2="680" stroke="#d8e5e2"/>
+<text x="40" y="708" class="small muted" text-anchor="start">Sources: NEJM 2026; US prescribing information (Mar 2026); IMS 2026 post hoc; ASH 2025. Original chart by Oncosphere.</text>
+</svg>
