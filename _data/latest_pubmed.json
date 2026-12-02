@@ -213,22 +213,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43003064/"
   },
   {
-    "pmid": "42981976",
-    "title": "Engineering framework-derived carbon enables effective near-infrared photocatalytic hydrogen peroxide generation for cascade cancer therapy.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Lv W",
-      "Chen Z",
-      "Xie J",
-      "Wu S",
-      "Luo J",
-      "Xi J",
-      "Wang Y"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42981976/"
-  },
-  {
     "pmid": "43106884",
     "title": "Bizarre parasitic leiomyoma mimicking ovarian malignancy with severe hydroureteronephrosis in an 84-year-old woman: a case report.",
     "journal": "Case reports in women's health",
@@ -288,5 +272,21 @@
       "Zhuang B"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43013996/"
+  },
+  {
+    "pmid": "42977003",
+    "title": "Ethnopharmacological basis of Huangqin Tang in colorectal cancer: Repurposing a classical formula to overcome PD-1 resistance via lactylation blockade.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Feb 10",
+    "authors": [
+      "Song L",
+      "Zhang X",
+      "Liu A",
+      "Li X",
+      "Chen P",
+      "Liu X",
+      "Zeng A"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42977003/"
   }
 ]

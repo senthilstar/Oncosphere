@@ -1,82 +1,82 @@
 [
   {
-    "nct": "NCT07793253",
-    "title": "Phase 2 Study of Daraxonrasib in Recurrent KRAS-Mutant Biliary Tract Cancer",
-    "status": "RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT07793253"
+    "nct": "NCT07056946",
+    "title": "Supra Inguinal Fascia Iliaca Block Versus Ultrasound-guided Caudal Analgesia for Pediatrics Undergoing Anterior and Lateral Thigh Surgeries: A Randomized Controlled Trial",
+    "status": "ENROLLING_BY_INVITATION",
+    "phase": "NA",
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT07056946"
   },
   {
-    "nct": "NCT06967571",
-    "title": "Reconstruction With a Lawrence-Hunt Jejunal Pouch After Total Gastrectomy",
+    "nct": "NCT06129903",
+    "title": "Study Assessing the Effects of Early Psychiatric Referral on Mental Health and Quality of Life in People With Sarcoma",
     "status": "RECRUITING",
     "phase": "NA",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT06967571"
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT06129903"
   },
   {
-    "nct": "NCT07230639",
-    "title": "Node-Sparing Hypofractionated Radiotherapy Plus Chemotherapy and PD-1 Inhibitor in pMMR/MSS High-Risk Locally Advanced Colon Cancer: A Prospective, Randomized, Phase II Trial",
+    "nct": "NCT04198766",
+    "title": "Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist)",
+    "status": "RECRUITING",
+    "phase": "PHASE1, PHASE2",
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT04198766"
+  },
+  {
+    "nct": "NCT03539536",
+    "title": "Study of Telisotuzumab Vedotin (ABBV-399) in Participants With Previously Treated c-Met+ Non-Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "phase": "PHASE2",
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT03539536"
+  },
+  {
+    "nct": "NCT07283939",
+    "title": "Studying the PAGODA Algorithm for Chemotherapy Dose Changes to Prevent Unplanned Treatment Delays",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT07283939"
+  },
+  {
+    "nct": "NCT07605416",
+    "title": "Testing an Experimental Approach to Treat Patients With Plasma Cell Leukemia, The QUANTUM Trial",
     "status": "RECRUITING",
     "phase": "PHASE2",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT07230639"
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT07605416"
   },
   {
-    "nct": "NCT06846671",
-    "title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
+    "nct": "NCT05174169",
+    "title": "Colon Adjuvant Chemotherapy Based on Evaluation of Residual Disease",
+    "status": "RECRUITING",
+    "phase": "PHASE2, PHASE3",
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT05174169"
+  },
+  {
+    "nct": "NCT06561854",
+    "title": "Study Comparing Therapy for Advanced Relapsed/Refractory Multiple Myeloma With and Without Dexamethasone",
     "status": "RECRUITING",
     "phase": "PHASE3",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT06846671"
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT06561854"
   },
   {
-    "nct": "NCT05467800",
-    "title": "Study of Canakinumab in Patients With Myelofibrosis",
-    "status": "ACTIVE_NOT_RECRUITING",
+    "nct": "NCT02523014",
+    "title": "Vismodegib, FAK Inhibitor GSK2256098, Capivasertib, and Abemaciclib in Treating Patients With Progressive Meningiomas",
+    "status": "RECRUITING",
     "phase": "PHASE2",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT05467800"
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT02523014"
   },
   {
-    "nct": "NCT05567185",
-    "title": "A Study of Erdafitinib Intravesical Delivery System in Japanese Participants With Bladder Cancer",
-    "status": "COMPLETED",
-    "phase": "PHASE1",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT05567185"
-  },
-  {
-    "nct": "NCT06768489",
-    "title": "A Study of Ramantamig in Combination With Daratumumab With or Without Lenalidomide or of Single-agent JNJ-102299639 for Multiple Myeloma, Newly Diagnosed AL Amyloidosis, and High-risk Smoldering Multiple Myeloma or Ramantamig in Combination With Pomalidomide for Multiple Myeloma",
+    "nct": "NCT06973187",
+    "title": "A Study to Evaluate the Safety and Efficacy of Tacabrutideg (BGB-16673) Compared to Pirtobrutinib in Adults With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
     "status": "RECRUITING",
-    "phase": "PHASE1",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT06768489"
-  },
-  {
-    "nct": "NCT06167317",
-    "title": "Study of GS-0201 Alone and in Combination in Participants With Advanced Solid Tumors",
-    "status": "RECRUITING",
-    "phase": "PHASE1",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT06167317"
-  },
-  {
-    "nct": "NCT07489378",
-    "title": "NCI Childhood Cancer Data Initiative (CCDI) Led Pediatric, Adolescent, and Young Adult Rare Cancer Registry for Very Rare Solid Tumors",
-    "status": "RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT07489378"
-  },
-  {
-    "nct": "NCT06357377",
-    "title": "A Study of the Safety, Dosing, and Delivery of NEO100 in Patients With Pediatric Brain Tumors",
-    "status": "RECRUITING",
-    "phase": "PHASE1",
-    "updated": "2026-12-01",
-    "url": "https://clinicaltrials.gov/study/NCT06357377"
+    "phase": "PHASE3",
+    "updated": "2026-12-02",
+    "url": "https://clinicaltrials.gov/study/NCT06973187"
   }
 ]
