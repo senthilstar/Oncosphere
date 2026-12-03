@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Metastatic hormone-sensitive prostate cancer"
 display_date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 category: "First-line principles"
 audience: "clinicians"
 cover: "general"
@@ -89,6 +89,8 @@ sources:
     url: https://doi.org/10.1056/NEJMoa2107322
   - title: "PSMAfore — Lancet 2024"
     url: https://doi.org/10.1016/S0140-6736(24)01653-2
+  - title: "Talazoparib–enzalutamide HRR mHSPC approval — FDA 2026"
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive
 ---
 **Metastatic hormone-sensitive (castration-sensitive) prostate adenocarcinoma — first-line management**
 
@@ -137,9 +139,11 @@ sources:
 | Low volume, metachronous | ARPI doublet | Docetaxel gives no survival gain → avoid |
 | Age ≥75, frail or cardiometabolic risk | Receptor inhibitor doublet (apalutamide, enzalutamide, darolutamide) | Abiraterone with close monitoring |
 | BRCA2-mutated | ADT + niraparib–abiraterone | ARPI doublet or triplet |
+| HRR-gene-mutated (BRCA and other HRR genes; US) | ADT + talazoparib–enzalutamide (FDA 26 Oct 2026; TALAPRO-3) | ARPI doublet or triplet |
 | PTEN-deficient | ADT + capivasertib–abiraterone | ARPI doublet or triplet |
 | Branded ARPIs not accessible | ADT (orchiectomy acceptable) + generic abiraterone–prednisone | ADT + docetaxel for high volume |
 
+- 🧬 **HRR-mutated disease (TALAPRO-3, n=599; FDA approval 26 Oct 2026):** radiographic PFS not reached vs 45.8 months (HR 0.48; 95% CI 0.36–0.65); overall survival immature → a PFS-based approval, so weigh against doublet or triplet therapy and monitor for anaemia and MDS/AML. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive">[FDA 2026]</a>
 - → The age-based preference above is an inference: pooled receptor-inhibitor data by age were limited (35% of eligible participants). <a class="cite" href="https://doi.org/10.1016/S0140-6736(26)01483-2">[Lancet 2026]</a>
 - → An ARPI added to ADT improved overall survival in a six-trial individual-patient meta-analysis (HR 0.66), a 13% absolute 5-year gain, with no variation by ARPI class, docetaxel use or disease volume. <a class="cite" href="https://doi.org/10.1016/S0140-6736(26)01483-2">[Lancet 2026]</a>
 - 💊 **ADT backbone:** GnRH agonist, GnRH antagonist or bilateral orchiectomy; every ARPI label requires one of these concurrently. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-darolutamide-metastatic-castration-sensitive-prostate-cancer">[FDA 2025]</a> <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-capivasertib-abiraterone-and-prednisone-pten-deficient-androgen-pathway-modulation">[FDA 2026]</a>

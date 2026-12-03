@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Advanced hepatocellular carcinoma"
 display_date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-03
 category: "First-line principles"
 audience: "clinicians"
 cover: "gi"
@@ -23,10 +23,14 @@ sources:
     url: https://doi.org/10.1016/j.annonc.2024.02.005
   - title: "HIMALAYA 5-year — J Hepatol 2025"
     url: https://doi.org/10.1016/j.jhep.2025.03.033
+  - title: "HIMALAYA 7-year — Ann Oncol 2026 abstract"
+    url: https://doi.org/10.1016/j.annonc.2026.08.1974
   - title: "Tremelimumab Drug Trials Snapshot — FDA"
     url: https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-imjudo
   - title: "CheckMate 9DW — Lancet 2025"
     url: https://doi.org/10.1016/S0140-6736(25)00403-9
+  - title: "CheckMate 9DW 4-year follow-up — J Clin Oncol 2026 abstract"
+    url: https://doi.org/10.1200/jco.2026.44.2_suppl.lba479
   - title: "Nivolumab–ipilimumab HCC approval — FDA 2025"
     url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-nivolumab-ipilimumab-unresectable-or-metastatic-hepatocellular-carcinoma
   - title: "CARES-310 — Lancet 2023"
@@ -135,6 +139,7 @@ sources:
   - 🫀 OS: 16.43 vs 13.77 months (HR 0.78; 96.02% CI 0.65–0.93); 36-month OS 30.7% vs 20.2%. <a class="cite" href="https://doi.org/10.1056/EVIDoa2100070">[NEJM Evid 2022]</a>
   - 🫀 4-year OS 25.2% vs 15.1% (HR 0.78; 95% CI 0.67–0.92). <a class="cite" href="https://doi.org/10.1016/j.annonc.2024.02.005">[Ann Oncol 2024]</a>
   - 🫀 5-year OS 19.6% vs 9.4% (HR 0.76; 95% CI 0.65–0.89); 28.7% vs 12.7% with disease control. <a class="cite" href="https://doi.org/10.1016/j.jhep.2025.03.033">[J Hepatol 2025]</a>
+  - 🫀 7-year OS (conference abstract, Ann Oncol 2026; data cut-off 2 Mar 2026): HR 0.76 (95% CI 0.65–0.89); 84-month OS 14.0% vs 7.0%; 20.8% vs 9.4% with disease control; no new serious safety signals since the 5-year analysis. <a class="cite" href="https://doi.org/10.1016/j.annonc.2026.08.1974">[Ann Oncol 2026 abstract 1683P]</a>
   - ⏱️ PFS not improved: 3.8 vs 4.1 months (HR 0.90; 95% CI 0.77–1.05). <a class="cite" href="https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-imjudo">[FDA 2022]</a>
   - 🎯 ORR 20.1% vs 5.1%; median duration of response 22.3 vs 18.4 months. <a class="cite" href="https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-imjudo">[FDA 2022]</a>
 - 💊 Durvalumab alone: OS 16.56 months, non-inferior to sorafenib (HR 0.86; 95.67% CI 0.73–1.03). <a class="cite" href="https://doi.org/10.1056/EVIDoa2100070">[NEJM Evid 2022]</a>
@@ -155,6 +160,7 @@ sources:
   - 🫀 OS: 23.7 vs 20.6 months (HR 0.79; 95% CI 0.65–0.96); 24-month 49% vs 39%; 36-month 38% vs 24%. <a class="cite" href="https://doi.org/10.1016/S0140-6736(25)00403-9">[Lancet 2025]</a>
   - ⚠️ Early crossing: more deaths in the first 6 months (HR 1.65; 95% CI 1.12–2.43), then sustained benefit (HR 0.61; 95% CI 0.48–0.77). <a class="cite" href="https://doi.org/10.1016/S0140-6736(25)00403-9">[Lancet 2025]</a>
   - 🎯 ORR 36.1% vs 13.2% (blinded central review). <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-nivolumab-ipilimumab-unresectable-or-metastatic-hepatocellular-carcinoma">[FDA 2025]</a>
+  - 📈 4-year update (conference abstract, median follow-up 52.5 months): OS HR 0.78 (95% CI 0.65–0.93); median OS 23.7 vs 20.6 months; 48-month OS 31% vs 18%; complete responses 8% vs 2%; median duration of response 34.3 vs 12.9 months. <a class="cite" href="https://doi.org/10.1200/jco.2026.44.2_suppl.lba479">[J Clin Oncol 2026 abstract LBA479]</a>
 - ⚠️ Treatment-related grade 3–4 AEs 41% vs 42%; treatment-related deaths 12 vs 3 patients. <a class="cite" href="https://doi.org/10.1016/S0140-6736(25)00403-9">[Lancet 2025]</a>
 - 🧪 Weekly liver tests during the 4 combination doses; immune hepatitis vs tumour progression vs viral flare → check HBV DNA before steroids.
 
