@@ -25,6 +25,7 @@ Match therapy to tumour biology, clinical urgency, safety and sustainable access
 - [Recurrent/metastatic head and neck SCC]({{ '/first-line/recurrent-metastatic-head-and-neck-scc/' | relative_url }}) — Rule out salvage surgery or re-irradiation; test PD-L1 CPS and p16, then choose pembrolizumab alone, pembrolizumab with chemotherapy or a cetuximab regimen; low-cost Indian options.
 - [Metastatic hormone-sensitive prostate cancer]({{ '/first-line/metastatic-hormone-sensitive-prostate-cancer/' | relative_url }}) — Start ADT at once; classify by volume, timing and chemotherapy fitness, then add an ARPI or a triplet, prostate radiotherapy for low-volume de novo disease, and test BRCA2 and PTEN; generic abiraterone access in India.
 - [Metastatic castration-resistant prostate cancer]({{ '/first-line/metastatic-castration-resistant-prostate-cancer/' | relative_url }}) — Keep ADT; decide by prior ARPI or docetaxel, HRR/BRCA, MMR and PSMA PET; ARPI ± PARP inhibitor, docetaxel, 177Lu-PSMA-617, cabazitaxel or radium-223, sequenced by mechanism; generic options in India.
+- [Advanced ovarian cancer]({{ '/first-line/advanced-ovarian-cancer/' | relative_url }}) — Complete resection or neoadjuvant chemotherapy; carboplatin–paclitaxel ± bevacizumab; germline/tumour BRCA and HRD decide olaparib, olaparib + bevacizumab or niraparib maintenance; HIPEC in responding stage III; relapse sequencing by platinum-free interval; generic options in India.
 
 ## Related treatment reviews
 
