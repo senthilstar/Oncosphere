@@ -186,33 +186,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43008592/"
   },
   {
-    "pmid": "43003064",
-    "title": "Energy band tunable piezoelectric nanozyme heterojunction toward cancer synergistic catalytic therapy.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Yang J",
-      "Luo Y",
-      "Chen X",
-      "Zhang J",
-      "Zhang C",
-      "Zhang R",
-      "Cai W",
-      "Wu Q",
-      "Cui X",
-      "Wang S",
-      "Zhang Y",
-      "Li Y",
-      "Zhao Y",
-      "Cha Z",
-      "Shi L",
-      "Ma Y",
-      "Feng H",
-      "Luo Y"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43003064/"
-  },
-  {
     "pmid": "43106884",
     "title": "Bizarre parasitic leiomyoma mimicking ovarian malignancy with severe hydroureteronephrosis in an 84-year-old woman: a case report.",
     "journal": "Case reports in women's health",
@@ -288,5 +261,31 @@
       "Zeng A"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/42977003/"
+  },
+  {
+    "pmid": "43054192",
+    "title": "Releasing Immunosuppression in the Tumor: A Phase 1/2 Study of Arginase Inhibitor INCB001158 in Combination with Chemotherapy in Advanced Malignancies.",
+    "journal": "Journal of immunotherapy and precision oncology",
+    "pubdate": "2027 Feb",
+    "authors": [
+      "Naing A",
+      "Javle M",
+      "Cho M",
+      "Gbolahan O",
+      "Alkharabsheh O",
+      "Thistlethwaite F",
+      "Jungels C",
+      "Papadopoulos KP",
+      "Canon JL",
+      "McCune S",
+      "Gogov S",
+      "Cheng L",
+      "Dong Z",
+      "Gong X",
+      "Ioannidis S",
+      "Kristeleit R",
+      "Bridgewater J"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43054192/"
   }
 ]
