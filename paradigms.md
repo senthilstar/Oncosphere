@@ -13,8 +13,9 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 - [First-line systemic therapy](#first-line) · [Lung](#lung) · [Breast](#breast) · [GI](#gi) · [Bladder / GU](#bladder) · [Myeloma](#myeloma) · [Sarcoma](#sarcoma) · [Immunotherapy — dostarlimab](#immuno) · [Trial briefs](#trial-briefs) · [FDA approvals](#fda) · [Conferences](#conferences) · [What changed this week](#this-week)
 
 ## Recent updates {#this-week}
-A selection of recent articles and regulatory updates, current to 3 Dec 2026.
+A selection of recent articles and regulatory updates, current to 4 Dec 2026.
 
+- [HER2-mutant NSCLC after first line]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }}) — oral HER2 inhibitors and T-DXd offer options with distinct toxicities and sequencing uncertainties.
 - [MajesTEC-3]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }}) — teclistamab plus daratumumab improved survival at early myeloma relapse, with substantial infection risk.
 - [LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }}) — adding belzutifan to adjuvant pembrolizumab improved disease-free survival in clear-cell RCC, with greater toxicity and immature overall survival.
 - [DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }}) — post-neoadjuvant T-DXd improved invasive disease-free survival in high-risk residual HER2-positive early breast cancer.
@@ -54,6 +55,7 @@ A selection of recent articles and regulatory updates, current to 3 Dec 2026.
 - [First-line systemic therapy in advanced cancers]({{ '/first-line-systemic-therapy-in-advanced-cancers/' | relative_url }})
 
 ## Lung {#lung}
+- [New 4 Dec 2026: HER2-mutant NSCLC after first-line therapy — zongertinib, sevabertinib or T-DXd]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }})
 - [New 12 Nov 2026: stage IV lung adenocarcinoma — interactive evidence review (treatment algorithm, trials, drugs, India context)]({{ '/stage4-lung-adenocarcinoma/' | relative_url }})
 - [FLAURA2 — osimertinib + chemotherapy]({{ '/flaura-2-trial/' | relative_url }})
 - [New 9 Nov 2026: four phase 3 trials after osimertinib in EGFR-mutant NSCLC]({{ '/egfr-nsclc-after-osimertinib-2026-phase-3-options/' | relative_url }})
@@ -92,6 +94,7 @@ A selection of recent articles and regulatory updates, current to 3 Dec 2026.
 - [New 5 Nov 2026: organ-preservation pathway illustration]({{ '/dostarlimab-organ-preservation-pathway/' | relative_url }})
 
 ## Trial briefs {#trial-briefs}
+- [New 4 Dec 2026: HER2-mutant NSCLC after first-line therapy — zongertinib, sevabertinib or T-DXd]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }})
 - [New 2 Dec 2026: teclistamab + daratumumab in relapsed myeloma (1–3 prior lines) — MajesTEC-3, with schedule planner]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }})
 - [New 30 Nov 2026: adjuvant pembrolizumab + belzutifan in clear-cell RCC — LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }})
 - [New 27 Nov 2026: post-neoadjuvant T-DXd for residual HER2+ early breast cancer — DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }})
@@ -107,6 +110,7 @@ A selection of recent articles and regulatory updates, current to 3 Dec 2026.
 - [Trial briefs, October 2026]({{ '/trial-briefs-october-2026/' | relative_url }})
 
 ## FDA approvals {#fda}
+- [New 4 Dec 2026: HER2-mutant NSCLC after first-line therapy — zongertinib, sevabertinib or T-DXd]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }})
 - [New 2 Dec 2026: teclistamab + daratumumab in relapsed myeloma (1–3 prior lines) — MajesTEC-3, with schedule planner]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }})
 - [New 30 Nov 2026: adjuvant pembrolizumab + belzutifan in clear-cell RCC — LITESPARK-022]({{ '/belzutifan-pembrolizumab-adjuvant-renal-cell-carcinoma-litespark-022/' | relative_url }})
 - [New 27 Nov 2026: post-neoadjuvant T-DXd for residual HER2+ early breast cancer — DESTINY-Breast05]({{ '/trastuzumab-deruxtecan-residual-her2-early-breast-cancer-destiny-breast05/' | relative_url }})

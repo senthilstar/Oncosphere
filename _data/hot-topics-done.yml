@@ -153,5 +153,22 @@ topics:
       - https://www.jnj.com/innovativemedicine/emea/media-center/press-releases/european-commission-approves-johnson-johnsons-tecvayli-teclistamab-plus-daratumumab-for-relapsed-refractory-multiple-myeloma-offering-a-potential-new-standard-of-care
       - https://www.ema.europa.eu/en/medicines/human/EPAR/tecvayli
       - https://clinicaltrials.gov/study/NCT05083169
+  - slug: her2-mutant-nsclc-pretreated-zongertinib-sevabertinib
+    topic: HER2 (ERBB2)-mutant NSCLC after first-line therapy — zongertinib (Beamion LUNG-1), sevabertinib (SOHO-01), T-DXd (DESTINY-Lung02); FDA 2022/2025 approvals; first-line shifts as context
+    date_added: '2026-12-04'
+    page: /her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/
+    signal: Among the most-discussed thoracic oncology topics of the past year (two new oral HER2 TKIs approved, first-line expansions, DESTINY-Lung04); lung pages are the site's most-read; no dedicated page existed
+    primary_sources:
+    - https://www.nejm.org/doi/full/10.1056/NEJMoa2503704
+    - https://www.nejm.org/doi/full/10.1056/NEJMoa2511065
+    - https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations
+    - https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sevabertinib-non-squamous-non-small-cell-lung-cancer
+    - https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219042s001lbl.pdf
+    - https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219972s001lbl.pdf
+    - https://www.jto.org/article/S1556-0864(25)00981-5/fulltext
+    - https://pmc.ncbi.nlm.nih.gov/articles/PMC11299952/
+    - https://clinicaltrials.gov/study/NCT04886804
+    - https://clinicaltrials.gov/study/NCT05099172
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

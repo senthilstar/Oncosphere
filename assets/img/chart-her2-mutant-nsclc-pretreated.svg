@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc"><title id="title">HER2-mutant NSCLC after prior therapy</title><desc id="desc">Response with confidence intervals, progression-free survival and selected safety signals in separate cohorts.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}.heading{font-size:23px;font-weight:700}.section{font-size:17px;font-weight:700}.label{font-size:13px}.small{font-size:12px}.muted{fill:#526b70}.value{font-size:13px;font-weight:700}</style><rect width="1200" height="760" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="40" y="48" class="heading" text-anchor="start">HER2-mutant NSCLC after prior therapy</text>
+<text x="40" y="75" class="label muted" text-anchor="start">Single-arm cohorts; not head-to-head</text>
+<rect x="25" y="100" width="455" height="560" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="495" y="100" width="320" height="560" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="830" y="100" width="345" height="560" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="42" y="132" class="section" text-anchor="start">A · Objective response, previously treated (BICR)</text>
+<text x="42" y="153" class="small muted" text-anchor="start">Percent; whiskers show 95% confidence intervals</text>
+<text x="42" y="190" class="value" text-anchor="start">Zongertinib HER2-naive (n=75)</text>
+<rect x="42" y="210" width="262.7" height="23" rx="4" fill="#126f70"/><line x1="264.0" y1="221" x2="338.0" y2="221" stroke="#a86b3b" stroke-width="3"/><line x1="264.0" y1="215" x2="264.0" y2="227" stroke="#a86b3b" stroke-width="2"/><line x1="338.0" y1="215" x2="338.0" y2="227" stroke="#a86b3b" stroke-width="2"/>
+<text x="450" y="227" class="value" text-anchor="end">71%</text>
+<text x="42" y="277" class="value" text-anchor="start">Zongertinib post-ADC (n=31)</text>
+<rect x="42" y="297" width="177.6" height="23" rx="4" fill="#126f70"/><line x1="160.4" y1="308" x2="282.5" y2="308" stroke="#a86b3b" stroke-width="3"/><line x1="160.4" y1="302" x2="160.4" y2="314" stroke="#a86b3b" stroke-width="2"/><line x1="282.5" y1="302" x2="282.5" y2="314" stroke="#a86b3b" stroke-width="2"/>
+<text x="450" y="314" class="value" text-anchor="end">48%</text>
+<text x="42" y="364" class="value" text-anchor="start">Sevabertinib cohort D (n=81)</text>
+<rect x="42" y="384" width="236.8" height="23" rx="4" fill="#126f70"/><line x1="238.1" y1="395" x2="319.5" y2="395" stroke="#a86b3b" stroke-width="3"/><line x1="238.1" y1="389" x2="238.1" y2="401" stroke="#a86b3b" stroke-width="2"/><line x1="319.5" y1="389" x2="319.5" y2="401" stroke="#a86b3b" stroke-width="2"/>
+<text x="450" y="401" class="value" text-anchor="end">64%</text>
+<text x="42" y="451" class="value" text-anchor="start">Sevabertinib cohort E (n=55)</text>
+<rect x="42" y="471" width="140.6" height="23" rx="4" fill="#126f70"/><line x1="134.5" y1="482" x2="234.4" y2="482" stroke="#a86b3b" stroke-width="3"/><line x1="134.5" y1="476" x2="134.5" y2="488" stroke="#a86b3b" stroke-width="2"/><line x1="234.4" y1="476" x2="234.4" y2="488" stroke="#a86b3b" stroke-width="2"/>
+<text x="450" y="488" class="value" text-anchor="end">38%</text>
+<text x="42" y="538" class="value" text-anchor="start">T-DXd 5.4 mg/kg (n=102)</text>
+<rect x="42" y="558" width="185.0" height="23" rx="4" fill="#126f70"/><line x1="189.6" y1="569" x2="264.4" y2="569" stroke="#a86b3b" stroke-width="3"/><line x1="189.6" y1="563" x2="189.6" y2="575" stroke="#a86b3b" stroke-width="2"/><line x1="264.4" y1="563" x2="264.4" y2="575" stroke="#a86b3b" stroke-width="2"/>
+<text x="450" y="575" class="value" text-anchor="end">50.0%</text>
+<text x="512" y="132" class="section" text-anchor="start">B · Median PFS</text>
+<text x="512" y="153" class="small muted" text-anchor="start">Months</text>
+<text x="512" y="190" class="value" text-anchor="start">Zongertinib cohort 1</text>
+<rect x="512" y="210" width="210.8" height="23" rx="4" fill="#126f70"/>
+<text x="790" y="227" class="value" text-anchor="end">12.4</text>
+<text x="512" y="277" class="value" text-anchor="start">Zongertinib cohort 5</text>
+<rect x="512" y="297" width="115.6" height="23" rx="4" fill="#126f70"/>
+<text x="790" y="314" class="value" text-anchor="end">6.8</text>
+<text x="512" y="364" class="value" text-anchor="start">Sevabertinib D</text>
+<rect x="512" y="384" width="141.1" height="23" rx="4" fill="#126f70"/>
+<text x="790" y="401" class="value" text-anchor="end">8.3</text>
+<text x="512" y="451" class="value" text-anchor="start">Sevabertinib E</text>
+<rect x="512" y="471" width="93.5" height="23" rx="4" fill="#126f70"/>
+<text x="790" y="488" class="value" text-anchor="end">5.5</text>
+<text x="512" y="538" class="value" text-anchor="start">T-DXd</text>
+<rect x="512" y="558" width="170.0" height="23" rx="4" fill="#126f70"/>
+<text x="790" y="575" class="value" text-anchor="end">10.0</text>
+<text x="847" y="132" class="section" text-anchor="start">C · Safety signals</text>
+<text x="847" y="153" class="small muted" text-anchor="start">Any grade (%) · different populations</text>
+<text x="847" y="200" class="value" text-anchor="start">Issue</text>
+<text x="997" y="190" class="small" text-anchor="middle">Zonger-</text>
+<text x="997" y="205" class="small" text-anchor="middle">tinib</text>
+<text x="1060" y="190" class="small" text-anchor="middle">Sevaber-</text>
+<text x="1060" y="205" class="small" text-anchor="middle">tinib</text>
+<text x="1130" y="200" class="small" text-anchor="middle">T-DXd</text>
+<line x1="847" y1="228" x2="1155" y2="228" stroke="#d8e5e2"/>
+<text x="847" y="250" class="label" text-anchor="start">Diarrhoea</text>
+<text x="997" y="250" class="value" text-anchor="middle">54</text>
+<text x="1060" y="250" class="value" text-anchor="middle">89</text>
+<text x="1130" y="250" class="value" text-anchor="middle">—</text>
+<line x1="847" y1="303" x2="1155" y2="303" stroke="#d8e5e2"/>
+<text x="847" y="325" class="label" text-anchor="start">Hepatotoxicity</text>
+<text x="997" y="325" class="value" text-anchor="middle">27</text>
+<text x="1060" y="325" class="value" text-anchor="middle">29</text>
+<text x="1130" y="325" class="value" text-anchor="middle">—</text>
+<line x1="847" y1="378" x2="1155" y2="378" stroke="#d8e5e2"/>
+<text x="847" y="400" class="label" text-anchor="start">ILD</text>
+<text x="997" y="400" class="value" text-anchor="middle">2.1</text>
+<text x="1060" y="400" class="value" text-anchor="middle">1.4</text>
+<text x="1130" y="400" class="value" text-anchor="middle">14.9</text>
+<line x1="847" y1="453" x2="1155" y2="453" stroke="#d8e5e2"/>
+<text x="847" y="475" class="label" text-anchor="start">LVEF decrease</text>
+<text x="997" y="475" class="value" text-anchor="middle">6</text>
+<text x="1060" y="475" class="value" text-anchor="middle">0.3</text>
+<text x="1130" y="475" class="value" text-anchor="middle">—</text>
+<text x="847" y="570" class="small muted" text-anchor="start">TKI: US labels; T-DXd: DESTINY-Lung02</text>
+<text x="847" y="590" class="small muted" text-anchor="start">— = not reported in these sources</text>
+<line x1="40" y1="680" x2="1160" y2="680" stroke="#d8e5e2"/>
+<text x="40" y="708" class="small muted" text-anchor="start">Sources: NEJM 2025 (zongertinib; sevabertinib); JTO 2025 and ASCO 2024 (DESTINY-Lung02);</text>
+<text x="40" y="728" class="small muted" text-anchor="start">US prescribing information (2026). Original chart by Oncosphere.</text>
+</svg>

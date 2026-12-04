@@ -1,7 +1,7 @@
 ---
 title: "Camizestrant switch on ctDNA-detected ESR1 mutation: the SERENA-6 deep dive"
 cover: news
-updated: 2026-11-21
+updated: 2026-12-04
 category: Trials
 audience: clinicians
 summary: "SERENA-6 tests an endocrine switch at molecular progression before scans show progression; survival and the best timing of treatment remain uncertain."
@@ -45,7 +45,7 @@ Camizestrant is an oral selective oestrogen receptor degrader and antagonist. Th
 
 ## SERENA-6 design
 
-This randomised, double-blind, placebo-controlled trial enrolled patients with ER-positive, HER2-negative advanced breast cancer receiving first-line AI plus CDK4/6 inhibition for at least **6 months**, without progression. Blood was tested for ESR1 mutations every **2–3 months**; **3,256** patients were tested and **548** had a positive result by screening closure. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a>
+This randomised, double-blind, placebo-controlled trial enrolled patients with ER-positive, HER2-negative advanced breast cancer receiving first-line AI plus CDK4/6 inhibition for at least **6 months**, without progression. The trial ran at **264** centres in **23** countries. Blood was tested for ESR1 mutations every **2–3 months** with the Guardant360 CDx assay; **3,256** patients were tested and **548** had a positive result by screening closure. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a>
 
 Of those eligible without radiological progression, **315** were randomised: **157** switched to camizestrant and **158** continued anastrozole or letrozole, with the same CDK4/6 inhibitor maintained in both groups. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a>
 
@@ -59,8 +59,8 @@ The extended analysis, with median follow-up of **23.5 months** and a **2 Januar
 
 | Measure | Camizestrant switch versus continued AI |
 |---|---|
-| Updated investigator PFS | 16.8 versus 9.2 months; HR 0.45 (95% CI 0.34–0.59). <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a> |
-| Final PFS2 | 25.7 versus 19.1 months; HR 0.63 (95% CI 0.46–0.86). <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a> |
+| Updated investigator PFS (descriptive) | 16.8 (95% CI 14.7–19.4) versus 9.2 (7.2–9.7) months; HR 0.45 (95% CI 0.34–0.59). <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a> |
+| Final PFS2 | 25.7 (95% CI 20.4–30.3) versus 19.1 (16.8–21.0) months; HR 0.63 (95% CI 0.46–0.86); p=0.0037. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a> |
 | Later OS, immature | HR 0.87 (95% CI 0.57–1.30). <a class="cite" href="https://health.ec.europa.eu/document/download/eb0c1717-e076-458e-a17c-1db044afe0fe_en?filename=hta_jca_mp_202414_camizestrant_summary-report_en.pdf">[EU assessment 2026]</a> |
 | Interim global health status/QoL deterioration | 21.0 versus 6.4 months; HR 0.54 (95% CI 0.34–0.84). <a class="cite" href="https://www.nejm.org/doi/full/10.1056/NEJMoa2502929">[NEJM 2025]</a> |
 
@@ -75,7 +75,7 @@ The OS confidence interval includes no difference and clinically relevant effect
 
 ## Toxicity and practical safety
 
-In the extended analysis, grade **3–4** neutropenia was reported in **27% versus 17%**, and decreased neutrophil count in **23% versus 19%**; these are separately reported adverse-event terms. Serious adverse events occurred in **15% versus 19%**. Continue blood-count surveillance and assess fever promptly. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a>
+In the extended analysis, grade **3–4** neutropenia was reported in **27% versus 17%**, and decreased neutrophil count in **23% versus 19%**; these are separately reported adverse-event terms. Serious adverse events occurred in **15% versus 19%**. Investigators judged **one** death in the camizestrant group (sudden death) and **two** in the control group (sepsis; ileus) as possibly treatment-related. Continue blood-count surveillance and assess fever promptly. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42442380/">[Lancet Oncol 2026]</a>
 
 At the later cutoff, grade **≥3** adverse events occurred in **64.5% versus 52.9%**. Exposure durations and prior AI exposure differ, so crude rates need context. <a class="cite" href="https://health.ec.europa.eu/document/download/eb0c1717-e076-458e-a17c-1db044afe0fe_en?filename=hta_jca_mp_202414_camizestrant_summary-report_en.pdf">[EU assessment 2026]</a>
 
