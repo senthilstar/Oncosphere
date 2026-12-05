@@ -26,6 +26,8 @@ Match therapy to tumour biology, clinical urgency, safety and sustainable access
 - [Metastatic hormone-sensitive prostate cancer]({{ '/first-line/metastatic-hormone-sensitive-prostate-cancer/' | relative_url }}) — Start ADT at once; classify by volume, timing and chemotherapy fitness, then add an ARPI or a triplet, prostate radiotherapy for low-volume de novo disease, and test BRCA2 and PTEN; generic abiraterone access in India.
 - [Metastatic castration-resistant prostate cancer]({{ '/first-line/metastatic-castration-resistant-prostate-cancer/' | relative_url }}) — Keep ADT; decide by prior ARPI or docetaxel, HRR/BRCA, MMR and PSMA PET; ARPI ± PARP inhibitor, docetaxel, 177Lu-PSMA-617, cabazitaxel or radium-223, sequenced by mechanism; generic options in India.
 - [Advanced ovarian cancer]({{ '/first-line/advanced-ovarian-cancer/' | relative_url }}) — Complete resection or neoadjuvant chemotherapy; carboplatin–paclitaxel ± bevacizumab; germline/tumour BRCA and HRD decide olaparib, olaparib + bevacizumab or niraparib maintenance; HIPEC in responding stage III; relapse sequencing by platinum-free interval; generic options in India.
+- [Metastatic triple-negative breast cancer]({{ '/first-line/metastatic-triple-negative-breast-cancer/' | relative_url }}) — Re-biopsy; PD-L1 CPS (22C3), germline BRCA and HER2-low decide pembrolizumab with sacituzumab govitecan or chemotherapy (CPS ≥10), datopotamab deruxtecan or sacituzumab govitecan when immunotherapy is not an option, carboplatin or PARP inhibitor for BRCA carriers; sequencing by mechanism; generic options in India.
+- [Newly diagnosed multiple myeloma]({{ '/ndmm-frontline/' | relative_url }}) — SLiM-CRAB diagnosis, IMS/IMWG 2025 risk and frailty; anti-CD38 quadruplet → ASCT → lenalidomide-based maintenance if fit; Isa-VRd, D-VRd, D-Rd or dex-sparing D-R if transplant-ineligible; MRD, supportive care and India access tiers.
 
 ## Related treatment reviews
 
@@ -35,7 +37,6 @@ Match therapy to tumour biology, clinical urgency, safety and sustainable access
 - [Stage IV lung adenocarcinoma]({{ '/stage4-lung-adenocarcinoma/' | relative_url }}) — driver and PD-L1 testing; targeted therapy or immunotherapy-based systemic treatment.
 - [Newly diagnosed multiple myeloma: quadruplet therapy & MRD guide]({{ '/ndmm-quadruplet-therapy-mrd-guide/' | relative_url }}) — Anti-CD38 quadruplets by transplant eligibility and frailty, with MRD-guided maintenance.
 - [Stage IV NSCLC: first-line precision matrix]({{ '/stage-iv-nsclc-1l-precision-matrix/' | relative_url }}) — Wait for broad NGS, then match EGFR/ALK disease to targeted therapy and PD-L1 to the immunotherapy backbone.
-- [Newly diagnosed myeloma frontline]({{ '/ndmm-frontline/' | relative_url }}) — fitness, transplant eligibility, induction and maintenance.
 - [Testicular tumours]({{ '/testicular-tumors/' | relative_url }}) — histology, staging, risk and curative treatment pathways.
 - [First-line systemic therapy in advanced cancers]({{ '/first-line-systemic-therapy-in-advanced-cancers/' | relative_url }}) — histology and biomarkers, fitness, goals and access guide systemic treatment.
 
