@@ -1,82 +1,82 @@
 [
   {
-    "nct": "NCT07679269",
-    "title": "Roll-Over Study of Alpelisib (BYL719) for Continued Access and Long-Term Safety.",
-    "status": "RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT07679269"
-  },
-  {
-    "nct": "NCT07973589",
-    "title": "Effects of Postural Stabilization-Based Exercises on Postural Control, Balance, and Quality of Life After Lung Resection",
-    "status": "COMPLETED",
-    "phase": "NA",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT07973589"
-  },
-  {
-    "nct": "NCT07414433",
-    "title": "Discovery of Blood-Based Biomarkers of Response to TACE in Hepatocellular Carcinoma",
+    "nct": "NCT07796373",
+    "title": "Nemtabrutinib for Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Leukemia (SLL) Refractory to Covalent Bruton Tyrosine Kinase Inhibitor or Pirtobrutinib and Previously Treated With a BCL2 Inhibitor",
     "status": "NOT_YET_RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT07414433"
+    "phase": "PHASE2",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT07796373"
   },
   {
-    "nct": "NCT07363408",
-    "title": "Ivonescimab and ADG126, Alone, and in Combination With Leucovorin and Fluorouracil or FOLFIRI Regimen for the Treatment of Microsatellite Stable Advanced/Metastatic Colorectal Cancer",
+    "nct": "NCT04505254",
+    "title": "Acalabrutinib and Obinutuzumab for the Treatment of Chronic Lymphocytic Leukemia",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT04505254"
+  },
+  {
+    "nct": "NCT06487481",
+    "title": "Study of Preoperative Radiation Therapy in Participants With Resectable Recurrent Abdominal Adrenocortical Carcinoma",
     "status": "RECRUITING",
     "phase": "PHASE1",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT07363408"
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT06487481"
   },
   {
-    "nct": "NCT06925737",
-    "title": "A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001)",
-    "status": "RECRUITING",
-    "phase": "PHASE3",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT06925737"
-  },
-  {
-    "nct": "NCT07963553",
-    "title": "Timing Optimization of PD-1 Inhibitor Therapy After Short-Course Radiotherapy in MSS/pMMR Locally Advanced Rectal Cancer",
+    "nct": "NCT07715903",
+    "title": "Hepatic Artery Infusion of Carfilzomib in Participants With Liver Metastatic Disease Previously Treated With Hepatic Artery Infusion Pump Therapy",
     "status": "NOT_YET_RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT07963553"
+    "phase": "PHASE1",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT07715903"
   },
   {
-    "nct": "NCT06506838",
-    "title": "Anlotinib Combined With Doxorubicin and Radiotherapy as Neoadjuvant Treatment for Soft Tissue Sarcoma",
-    "status": "RECRUITING",
-    "phase": "PHASE4",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT06506838"
-  },
-  {
-    "nct": "NCT07368764",
-    "title": "The Suitability of Tience® for Treating Acne Scars",
-    "status": "COMPLETED",
-    "phase": "NA",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT07368764"
-  },
-  {
-    "nct": "NCT05025774",
-    "title": "Fitness and Lung Function Among Survivors of Heart Transplant, Leukemia and Infant BPD Through Exercise",
-    "status": "RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT05025774"
-  },
-  {
-    "nct": "NCT07310355",
-    "title": "68Ga-PSMA-0057 and 177Lu-PSMA-0057 in Patients With PSMA-Positive Metastatic Castration-Resistant Prostate Cancer",
+    "nct": "NCT06445972",
+    "title": "Substudy 06D: Combination Therapies in Second Line (2L) Gastroesophageal Adenocarcinoma (MK-3475-06D/Keymaker-U06)",
     "status": "RECRUITING",
     "phase": "PHASE1, PHASE2",
-    "updated": "2026-12-03",
-    "url": "https://clinicaltrials.gov/study/NCT07310355"
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT06445972"
+  },
+  {
+    "nct": "NCT05632809",
+    "title": "REStoring lymphoCytes Using NKTR-255* After chemoradiothErapy in Solid Tumors (RESCUE)",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT05632809"
+  },
+  {
+    "nct": "NCT07039916",
+    "title": "Study to Assess the Efficacy and Safety of IMVT-1402 in Participants With Mild to Severe Generalized Myasthenia Gravis",
+    "status": "RECRUITING",
+    "phase": "PHASE3",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT07039916"
+  },
+  {
+    "nct": "NCT05968326",
+    "title": "A Study of the Efficacy and Safety of Adjuvant Autogene Cevumeran Plus Atezolizumab and mFOLFIRINOX Versus mFOLFIRINOX Alone in Participants With Resected PDAC",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT05968326"
+  },
+  {
+    "nct": "NCT07342478",
+    "title": "ROCKET-CLL Global Phase 3 Study: Rocbrutinib vs Pirtobrutinib in cBTKi-Pretreated R/R CLL/SLL",
+    "status": "RECRUITING",
+    "phase": "PHASE3",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT07342478"
+  },
+  {
+    "nct": "NCT05862285",
+    "title": "A Rollover Study for Participants Previously Enrolled in a Genentech and/or F. Hoffman-La Roche Sponsored Study",
+    "status": "RECRUITING",
+    "phase": "PHASE3",
+    "updated": "2026-12-04",
+    "url": "https://clinicaltrials.gov/study/NCT05862285"
   }
 ]

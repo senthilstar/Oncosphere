@@ -165,27 +165,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43041607/"
   },
   {
-    "pmid": "43008592",
-    "title": "Bio-orthogonally functionalized biomimetic nanoreactors suppress lung cancer stem-like cells by triggering a self-amplifying endoplasmic reticulum-mitochondria stress loop.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Wang W",
-      "Zhang J",
-      "Li X",
-      "Mu S",
-      "Xiong Y",
-      "Shan G",
-      "Li P",
-      "Lu X",
-      "Pan X",
-      "Fang W",
-      "Wang R",
-      "He X"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43008592/"
-  },
-  {
     "pmid": "43106884",
     "title": "Bizarre parasitic leiomyoma mimicking ovarian malignancy with severe hydroureteronephrosis in an 84-year-old woman: a case report.",
     "journal": "Case reports in women's health",
@@ -198,6 +177,21 @@
       "Lataifeh I"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43106884/"
+  },
+  {
+    "pmid": "43063576",
+    "title": "HA-targeted UA/IR-780 nanoplatforms promote ROS-amplified mitochondrial apoptosis for enhanced chemo-photothermal therapy of breast cancer.",
+    "journal": "Biomaterials advances",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Kou Z",
+      "Zou J",
+      "Xu F",
+      "Wang Q",
+      "Yu B",
+      "Ma X"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43063576/"
   },
   {
     "pmid": "43062005",
@@ -247,45 +241,52 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43013996/"
   },
   {
-    "pmid": "42977003",
-    "title": "Ethnopharmacological basis of Huangqin Tang in colorectal cancer: Repurposing a classical formula to overcome PD-1 resistance via lactylation blockade.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Feb 10",
-    "authors": [
-      "Song L",
-      "Zhang X",
-      "Liu A",
-      "Li X",
-      "Chen P",
-      "Liu X",
-      "Zeng A"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42977003/"
-  },
-  {
-    "pmid": "43054192",
-    "title": "Releasing Immunosuppression in the Tumor: A Phase 1/2 Study of Arginase Inhibitor INCB001158 in Combination with Chemotherapy in Advanced Malignancies.",
-    "journal": "Journal of immunotherapy and precision oncology",
+    "pmid": "43135357",
+    "title": "The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study.",
+    "journal": "Lancet regional health. Americas",
     "pubdate": "2027 Feb",
     "authors": [
-      "Naing A",
-      "Javle M",
-      "Cho M",
-      "Gbolahan O",
-      "Alkharabsheh O",
-      "Thistlethwaite F",
-      "Jungels C",
-      "Papadopoulos KP",
-      "Canon JL",
-      "McCune S",
-      "Gogov S",
-      "Cheng L",
-      "Dong Z",
-      "Gong X",
-      "Ioannidis S",
-      "Kristeleit R",
-      "Bridgewater J"
+      "Pedroza-Torres A",
+      "Ramirez-Otero MA",
+      "Nuñez-Martinez PM",
+      "Fragoso-Ontiveros V",
+      "De la Fuente-Hernández MA",
+      "Mejía-Aguayo ML",
+      "Padua-Bracho A",
+      "Sosa-León R",
+      "Vidal-Millan S",
+      "Gallardo-Rincon D",
+      "Arriaga-Canon C",
+      "Arce-Salinas CH",
+      "Wegman-Ostrosky T",
+      "Arrieta-Rodríguez OG",
+      "Herrera-Montalvo LA",
+      "Alvarez-Gómez RM"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43054192/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135357/"
+  },
+  {
+    "pmid": "43135302",
+    "title": "Ribociclib plus siremadlin in patients with molecularly selected advanced solid tumors (MegaMOST): a multicentre, open-label, phase 2 platform trial.",
+    "journal": "The Lancet regional health. Europe",
+    "pubdate": "2027 Feb",
+    "authors": [
+      "Brahmi M",
+      "Tredan O",
+      "Dalban C",
+      "Gomez-Roca C",
+      "Saada-Bouzid E",
+      "Italiano A",
+      "Bertucci F",
+      "Le Cesne A",
+      "Cassier P",
+      "Treilleux I",
+      "Bidaux AS",
+      "Chabaud S",
+      "Perol D",
+      "Blay JY",
+      "Dufresne A"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135302/"
   }
 ]
