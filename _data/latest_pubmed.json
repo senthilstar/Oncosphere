@@ -241,6 +241,32 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43013996/"
   },
   {
+    "pmid": "43142169",
+    "title": "Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial.",
+    "journal": "The Lancet regional health. Europe",
+    "pubdate": "2027 Feb",
+    "authors": [
+      "Keil F",
+      "Riedl R",
+      "Schreil G",
+      "Weiss L",
+      "Schlick K",
+      "Sliwa T",
+      "Karthaus M",
+      "Seebacher A",
+      "Wöll E",
+      "Weiß H",
+      "Likar R",
+      "Mayrbäurl B",
+      "Andel J",
+      "Mavroudi C",
+      "Berghold A",
+      "Schuster J",
+      "Greil R"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142169/"
+  },
+  {
     "pmid": "43135357",
     "title": "The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study.",
     "journal": "Lancet regional health. Americas",
@@ -264,29 +290,5 @@
       "Alvarez-Gómez RM"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43135357/"
-  },
-  {
-    "pmid": "43135302",
-    "title": "Ribociclib plus siremadlin in patients with molecularly selected advanced solid tumors (MegaMOST): a multicentre, open-label, phase 2 platform trial.",
-    "journal": "The Lancet regional health. Europe",
-    "pubdate": "2027 Feb",
-    "authors": [
-      "Brahmi M",
-      "Tredan O",
-      "Dalban C",
-      "Gomez-Roca C",
-      "Saada-Bouzid E",
-      "Italiano A",
-      "Bertucci F",
-      "Le Cesne A",
-      "Cassier P",
-      "Treilleux I",
-      "Bidaux AS",
-      "Chabaud S",
-      "Perol D",
-      "Blay JY",
-      "Dufresne A"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43135302/"
   }
 ]
