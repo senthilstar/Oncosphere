@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Metastatic colorectal cancer"
 display_date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 category: "First-line principles"
 audience: "clinicians"
 cover: "gi"
@@ -35,6 +35,8 @@ sources:
     url: https://doi.org/10.1038/s41591-024-03443-3
   - title: "BREAKWATER approval — FDA 2026"
     url: https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-encorafenib-metastatic-colorectal-cancer-braf-v600e-mutation
+  - title: "BREAKWATER FOLFIRI cohort PFS and OS — ASCO 2026 abstract LBA3503"
+    url: https://doi.org/10.1200/JCO.2026.44.17_suppl.LBA3503
   - title: "PARADIGM — JAMA 2023"
     url: https://doi.org/10.1001/jama.2023.4428
   - title: "FIRE-3 — Br J Cancer 2021"
@@ -260,6 +262,7 @@ sources:
 
 - 🎯 Earlier primary response analysis, first 110 per arm: ORR 60.9% vs 40.0%; median response duration 13.9 vs 11.1 months. <a class="cite" href="https://doi.org/10.1038/s41591-024-03443-3">[Nat Med 2025]</a>
 - 💊 FDA analysis: n=236 vs 243; encorafenib 300 mg daily with cetuximab and fluorouracil-based chemotherapy; FOLFIRI cohort ORR 64% vs 39%. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-encorafenib-metastatic-colorectal-cancer-braf-v600e-mutation">[FDA 2026]</a>
+- 🧪 **FOLFIRI cohort (Cohort 3, n=147; ASCO 2026):** encorafenib–cetuximab + FOLFIRI vs FOLFIRI ± bevacizumab → ORR 64.4% vs 39.2%; PFS 15.2 vs 8.3 months, HR 0.44 (95% CI 0.27–0.70); OS HR 0.56 (0.34–0.94), 18-month OS 72.0% vs 54.5%; grade 3–4 TEAEs 70% vs 81% → irinotecan is an acceptable chemotherapy partner when oxaliplatin is unsuitable. <a class="cite" href="https://doi.org/10.1200/JCO.2026.44.17_suppl.LBA3503">[ASCO 2026 LBA3503]</a>
 - ⚠️ Monitor rash, diarrhoea, neuropathy, cytopenias and interactions.
 
 **🔑 Key insights**

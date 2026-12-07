@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Gallbladder / biliary cancer"
 display_date: 2026-11-14
-updated: 2026-11-21
+updated: 2026-12-07
 category: "First-line principles"
 audience: "clinicians"
 cover: "gi"
@@ -63,6 +63,10 @@ sources:
     url: https://jamanetwork.com/journals/jamaoncology/fullarticle/2802825
   - title: "DESTINY-PanTumor02 biliary analysis — ESMO Open 2026"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13452304/
+  - title: "Lirafugratinib FGFR2 cholangiocarcinoma approval (REFOCUS) — FDA, 23 Sep 2026"
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic
+  - title: "Zenocutuzumab NRG1-fusion cholangiocarcinoma approval (eNRGy) — FDA, 8 May 2026"
+    url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-zenocutuzumab-zbco-advanced-unresectable-or-metastatic-cholangiocarcinoma
 ---
 **Advanced gallbladder and biliary cancer — first-line management**
 
@@ -259,6 +263,10 @@ sources:
 - ⚠️ Grade 3 treatment-related hyperphosphataemia 30%; monitor phosphate, nails/skin and retinal symptoms. <a class="cite" href="https://doi.org/10.1056/NEJMoa2206834">[N Engl J Med 2023]</a>
 
 
+**📊 REFOCUS: Lirafugratinib (FDA 23 Sep 2026)**
+
+- Single-arm; n=116 FGFR-inhibitor-naïve, previously treated cholangiocarcinoma with FGFR2 fusion or other rearrangement; lirafugratinib 70 mg orally daily → ORR 46% (95% CI 36–55); median DOR 11.8 months (7.5–13.0). Warnings: ocular toxicity, hyperphosphataemia/soft-tissue mineralisation. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-lirafugratinib-previously-treated-unresectable-locally-advanced-or-metastatic">[FDA 2026]</a>
+
 - A generic FGFR mutation does not reproduce FGFR2 fusion eligibility. Baseline/serial ophthalmic assessment, phosphate management and drug-interaction review are essential. <a class="cite" href="https://doi.org/10.1056/NEJMoa2206834">[N Engl J Med 2023]</a>
 - These later-line results do not establish a first-line gallbladder strategy.
 
@@ -279,6 +287,7 @@ sources:
 
 - MSI-H/dMMR or TMB-high → consider checkpoint treatment within indication; benefit after progression on a prior checkpoint agent is uncertain.
 - 🧬 BRAF V600E → dabrafenib + trametinib; NTRK fusion → larotrectinib or entrectinib; RET fusion → selpercatinib (tumour-agnostic indications, where eligible). KRAS G12C → emerging targeted strategies or trial. BRCA1/2, PALB2, ATM/HRD, ALK/ROS1 fusions and MET amplification → molecular tumour board; trial preferred. <a class="cite" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11410730/">[ESMO Open 2024]</a>
+- 🧬 **NRG1 fusion (rare) → zenocutuzumab** after prior systemic therapy (FDA 8 May 2026): eNRGy cholangiocarcinoma cohort, 19 evaluable → confirmed ORR 36.8% (95% CI 16.3–61.6), DOR 2.8–12.9 months; 750 mg IV every 2 weeks; warnings include ILD and left-ventricular dysfunction. Include NRG1 fusions in RNA-based profiling. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-zenocutuzumab-zbco-advanced-unresectable-or-metastatic-cholangiocarcinoma">[FDA 2026]</a>
 - 🔁 At progression or when access is limited → clinical trial enrolment is a valid option at every line.
 
 **🔑 Key insights**

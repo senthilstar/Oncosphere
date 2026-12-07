@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Medullary thyroid cancer"
 display_date: 2026-11-14
-updated: 2026-11-21
+updated: 2026-12-07
 category: "First-line principles"
 audience: "clinicians"
 cover: "paradigm"
@@ -25,6 +25,8 @@ sources:
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10652291/
   - title: "LIBRETTO-001 safety — Oncologist 2024"
     url: https://academic.oup.com/oncolo/article/29/12/1068/7849621
+  - title: "LIBRETTO-531 final OS, PFS and PFS2 — ESMO 2026 abstract 4208O (Ann Oncol)"
+    url: https://www.annalsofoncology.org/article/S0923-7534(26)05956-9/fulltext
   - title: "LIBRETTO-531 final survival — FDA 2026"
     url: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018%2C218160Orig1s009ltr.pdf
   - title: "Selpercatinib prescribing information — FDA 2026"
@@ -98,7 +100,7 @@ sources:
 - 🎯 **Response and treatment persistence:** ORR 69.4% vs 38.8%; complete response 11.9% vs 4.1%; treatment-failure-free survival HR 0.25 (95% CI 0.15–0.42). <a class="cite" href="https://doi.org/10.1056/NEJMoa2309719">[NEJM 2023]</a>
 - ⚠️ Grade ≥3 AEs 52.8% vs 76.3%; dose reductions 38.9% vs 77.3%; discontinuation for AEs 4.7% vs 26.8%. <a class="cite" href="https://doi.org/10.1056/NEJMoa2309719">[NEJM 2023]</a>
 - 📊 Later analysis → PFS HR 0.202 (95% CI 0.128–0.320); ORR 82.4% vs 43.9%. Earlier OS HR 0.275 (95% CI 0.124–0.608) was based on 26 deaths. <a class="cite" href="https://www.pmda.go.jp/drugs/2026/P20260701001/530471000_30300AMX00448_B100_1.pdf">[PMDA 2026]</a>
-- 🫀 Final OS results are now available (updated: final analysis supersedes the earlier immature analysis); FDA accepted the final survival update. The approval letter does not provide the final effect estimate. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018%2C218160Orig1s009ltr.pdf">[FDA 2026]</a>
+- 🫀 **Final OS (ESMO 2026, data cut-off 12 Jan 2026, median follow-up 45 months):** 3-year OS 92% vs 75%, HR 0.34 (95% CI 0.19–0.59); 3-year PFS 75% vs 25%, HR 0.21 (0.14–0.30); 3-year PFS2 91% vs 60%, HR 0.23 (0.13–0.40); 44% of progressing control patients crossed over. Grade ≥3 TEAEs 69% vs 81%; dose reductions 52% vs 82%; discontinuations 8% vs 32%. Supersedes the earlier immature OS estimate; FDA accepted the final survival update into the label (Nov 2026). <a class="cite" href="https://www.annalsofoncology.org/article/S0923-7534(26)05956-9/fulltext">[ESMO 2026 4208O]</a> <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213246Orig1s018%2C218160Orig1s009ltr.pdf">[FDA 2026]</a>
 - The trial establishes a first-line preference when systemic therapy is needed; it does not justify treating an asymptomatic mutation carrier or indolent biochemical-only recurrence.
 
 ## 4️⃣ Selective RET Inhibition Unavailable — Choose an Appropriate Multikinase Drug
