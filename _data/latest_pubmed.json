@@ -225,6 +225,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
   },
   {
+    "pmid": "43038949",
+    "title": "Carrier-free self-assembled matrine-quercetin nanoparticles for synergistic therapy of cervical cancer.",
+    "journal": "Biomaterials advances",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Zhang A",
+      "Ma Y",
+      "Liu J",
+      "Guo Y",
+      "Mei Y",
+      "Tong D",
+      "Wang Y"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43038949/"
+  },
+  {
     "pmid": "43013996",
     "title": "Targeted liquid biopsy using CEUS to facilitate the release of ctDNA in colorectal liver metastasis.",
     "journal": "Ultrasonics",
@@ -241,54 +257,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43013996/"
   },
   {
-    "pmid": "43142169",
-    "title": "Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial.",
-    "journal": "The Lancet regional health. Europe",
-    "pubdate": "2027 Feb",
+    "pmid": "43057494",
+    "title": "Total flavonoids from Gleditsiae Spina inhibit JAK2/STAT3-mediated PD-L1 to suppress liver cancer immune escape.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Feb 28",
     "authors": [
-      "Keil F",
-      "Riedl R",
-      "Schreil G",
-      "Weiss L",
-      "Schlick K",
-      "Sliwa T",
-      "Karthaus M",
-      "Seebacher A",
-      "Wöll E",
-      "Weiß H",
-      "Likar R",
-      "Mayrbäurl B",
-      "Andel J",
-      "Mavroudi C",
-      "Berghold A",
-      "Schuster J",
-      "Greil R"
+      "Yu Y",
+      "Tang Y",
+      "Jiang X",
+      "Wang H",
+      "Sun Z",
+      "Yang X",
+      "Li W",
+      "Zhang Q",
+      "Cui W"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43142169/"
-  },
-  {
-    "pmid": "43135357",
-    "title": "The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study.",
-    "journal": "Lancet regional health. Americas",
-    "pubdate": "2027 Feb",
-    "authors": [
-      "Pedroza-Torres A",
-      "Ramirez-Otero MA",
-      "Nuñez-Martinez PM",
-      "Fragoso-Ontiveros V",
-      "De la Fuente-Hernández MA",
-      "Mejía-Aguayo ML",
-      "Padua-Bracho A",
-      "Sosa-León R",
-      "Vidal-Millan S",
-      "Gallardo-Rincon D",
-      "Arriaga-Canon C",
-      "Arce-Salinas CH",
-      "Wegman-Ostrosky T",
-      "Arrieta-Rodríguez OG",
-      "Herrera-Montalvo LA",
-      "Alvarez-Gómez RM"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43135357/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057494/"
   }
 ]
