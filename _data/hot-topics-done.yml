@@ -170,5 +170,20 @@ topics:
     - https://clinicaltrials.gov/study/NCT04886804
     - https://clinicaltrials.gov/study/NCT05099172
 
+  - slug: keynote-689-perioperative-pembrolizumab-hnscc
+    topic: "Perioperative pembrolizumab in resectable locally advanced HNSCC — KEYNOTE-689 (NEJM 2025; FDA 12 Jun 2025; EU 24 Oct 2025), with adjuvant nivolumab + cisplatin-RT (NIVOPOST-OP, Lancet 2026) as context"
+    date_added: '2026-12-07'
+    page: /perioperative-pembrolizumab-resectable-head-and-neck-cancer-keynote-689/
+    signal: "Sustained interest across the past year in perioperative immunotherapy for head and neck cancer (KEYNOTE-689 and NIVOPOST-OP); oral-cavity-dominant trial highly relevant to Indian readers; no page existed"
+    primary_sources:
+    - https://www.nejm.org/doi/full/10.1056/NEJMoa2415434
+    - https://www.fda.gov/drugs/cancer-approvals/fda-approves-neoadjuvant-and-adjuvant-pembrolizumab-resectable-locally-advanced-head-and-neck
+    - https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125514s178lbl.pdf
+    - https://www.ema.europa.eu/en/documents/variation-report/keytruda-vr-0000245108-epar-assessment-report-variation_en.pdf
+    - https://scottishmedicines.org.uk/media/10640/pembrolizumab-keytruda-final-aug-2026-for-website.pdf
+    - "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)01850-1/fulltext"
+    - https://clinicaltrials.gov/study/NCT03765918
+    - https://clinicaltrials.gov/study/NCT03576417
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc"><title id="title">KEYNOTE-689 perioperative pathway and results</title><desc id="desc">Treatment pathways and separate trial results for KEYNOTE-689 and NIVOPOST-OP.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}.heading{font-size:23px;font-weight:700}.section{font-size:17px;font-weight:700}.label{font-size:13px}.small{font-size:12px}.muted{fill:#526b70}.value{font-size:13px;font-weight:700}</style><rect width="1200" height="760" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="32" y="43" class="heading" text-anchor="start">KEYNOTE-689 · perioperative treatment and results</text>
+<text x="32" y="76" class="section" text-anchor="start">Treatment pathway</text>
+<text x="270" y="100" class="small muted" text-anchor="middle">Randomisation</text>
+<text x="500" y="100" class="small muted" text-anchor="middle">Week 6 surgery</text>
+<text x="690" y="100" class="small muted" text-anchor="middle">Adjuvant phase</text>
+<text x="990" y="100" class="small muted" text-anchor="middle">Maintenance · up to about one year</text>
+<line x1="190" y1="108" x2="1160" y2="108" stroke="#a9c1bd" stroke-width="2"/>
+<text x="32" y="134" class="small" text-anchor="start">KEYNOTE-689</text>
+<text x="32" y="150" class="small muted" text-anchor="start">pembrolizumab arm</text>
+<line x1="200" y1="143" x2="1160" y2="143" stroke="#a9c1bd" stroke-width="2"/>
+<text x="32" y="194" class="small" text-anchor="start">KEYNOTE-689</text>
+<text x="32" y="210" class="small muted" text-anchor="start">standard care</text>
+<line x1="200" y1="203" x2="1160" y2="203" stroke="#a9c1bd" stroke-width="2"/>
+<text x="32" y="254" class="small" text-anchor="start">NIVOPOST-OP</text>
+<text x="32" y="270" class="small muted" text-anchor="start">resected, high-risk</text>
+<line x1="200" y1="263" x2="1160" y2="263" stroke="#a9c1bd" stroke-width="2"/>
+<rect x="205" y="120" width="210" height="46" rx="8" fill="#e3f1ed" stroke="#d8e5e2"/>
+<text x="310.0" y="140" class="small" text-anchor="middle">Pembrolizumab ×2</text>
+<text x="310.0" y="156" class="small" text-anchor="middle">(neoadjuvant)</text>
+<rect x="447" y="120" width="100" height="46" rx="8" fill="#f4e9de" stroke="#d8e5e2"/>
+<text x="497.0" y="140" class="small" text-anchor="middle">Surgery</text>
+<rect x="570" y="120" width="270" height="46" rx="8" fill="#e3f1ed" stroke="#d8e5e2"/>
+<text x="705.0" y="140" class="small" text-anchor="middle">RT ± cisplatin*</text>
+<text x="705.0" y="156" class="small" text-anchor="middle">+ pembrolizumab ×3</text>
+<rect x="865" y="120" width="250" height="46" rx="8" fill="#e3f1ed" stroke="#d8e5e2"/>
+<text x="990.0" y="140" class="small" text-anchor="middle">Pembrolizumab ×12</text>
+<rect x="205" y="180" width="210" height="46" rx="8" fill="#f2f5f4" stroke="#d8e5e2"/>
+<text x="310.0" y="200" class="small" text-anchor="middle">No neoadjuvant</text>
+<rect x="447" y="180" width="100" height="46" rx="8" fill="#f4e9de" stroke="#d8e5e2"/>
+<text x="497.0" y="200" class="small" text-anchor="middle">Surgery</text>
+<rect x="570" y="180" width="270" height="46" rx="8" fill="#f2f5f4" stroke="#d8e5e2"/>
+<text x="705.0" y="200" class="small" text-anchor="middle">RT ± cisplatin*</text>
+<rect x="205" y="240" width="120" height="46" rx="8" fill="#f4e9de" stroke="#d8e5e2"/>
+<text x="265.0" y="260" class="small" text-anchor="middle">Surgery</text>
+<rect x="345" y="240" width="180" height="46" rx="8" fill="#e3f1ed" stroke="#d8e5e2"/>
+<text x="435.0" y="260" class="small" text-anchor="middle">Nivolumab 240 mg</text>
+<rect x="545" y="240" width="290" height="46" rx="8" fill="#e3f1ed" stroke="#d8e5e2"/>
+<text x="690.0" y="260" class="small" text-anchor="middle">Cisplatin-RT 66 Gy</text>
+<text x="690.0" y="276" class="small" text-anchor="middle">+ nivolumab ×3</text>
+<rect x="855" y="240" width="260" height="46" rx="8" fill="#e3f1ed" stroke="#d8e5e2"/>
+<text x="985.0" y="260" class="small" text-anchor="middle">Nivolumab ×6</text>
+<text x="32" y="310" class="small muted" text-anchor="start">*cisplatin if margins &lt;1 mm or extranodal extension</text>
+<text x="32" y="345" class="section" text-anchor="start">Key results</text>
+<rect x="25" y="360" width="430" height="290" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="470" y="360" width="330" height="290" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="815" y="360" width="360" height="290" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="42" y="387" class="section" text-anchor="start">A · Median EFS (months)</text>
+<text x="42" y="407" class="small muted" text-anchor="start">Pembrolizumab / standard care</text>
+<text x="42" y="435" class="value" text-anchor="start">ITT</text>
+<text x="435" y="435" class="small" text-anchor="end">HR 0.73</text>
+<rect x="125" y="422" width="155.4" height="14" rx="3" fill="#126f70"/>
+<text x="315" y="433" class="small" text-anchor="start">51.8</text>
+<rect x="125" y="441" width="91.2" height="14" rx="3" fill="#a86b3b"/>
+<text x="315" y="452" class="small" text-anchor="start">30.4</text>
+<text x="42" y="500" class="value" text-anchor="start">CPS ≥1</text>
+<text x="435" y="500" class="small" text-anchor="end">HR 0.70</text>
+<rect x="125" y="487" width="179.1" height="14" rx="3" fill="#126f70"/>
+<text x="315" y="498" class="small" text-anchor="start">59.7</text>
+<rect x="125" y="506" width="88.8" height="14" rx="3" fill="#a86b3b"/>
+<text x="315" y="517" class="small" text-anchor="start">29.6</text>
+<text x="42" y="565" class="value" text-anchor="start">CPS ≥10</text>
+<text x="435" y="565" class="small" text-anchor="end">HR 0.66</text>
+<rect x="125" y="552" width="179.1" height="14" rx="3" fill="#126f70"/>
+<text x="315" y="563" class="small" text-anchor="start">59.7</text>
+<rect x="125" y="571" width="80.7" height="14" rx="3" fill="#a86b3b"/>
+<text x="315" y="582" class="small" text-anchor="start">26.9</text>
+<text x="487" y="387" class="section" text-anchor="start">B · Major pathological response</text>
+<text x="487" y="407" class="small muted" text-anchor="start">Pembrolizumab / standard care (%)</text>
+<text x="487" y="445" class="value" text-anchor="start">ITT</text>
+<rect x="575" y="431" width="84.6" height="18" rx="3" fill="#126f70"/>
+<text x="720" y="445" class="value" text-anchor="start">9.4 / 0</text>
+<text x="487" y="510" class="value" text-anchor="start">CPS ≥1</text>
+<rect x="575" y="496" width="88.2" height="18" rx="3" fill="#126f70"/>
+<text x="720" y="510" class="value" text-anchor="start">9.8 / 0</text>
+<text x="487" y="575" class="value" text-anchor="start">CPS ≥10</text>
+<rect x="575" y="561" width="123.3" height="18" rx="3" fill="#126f70"/>
+<text x="720" y="575" class="value" text-anchor="start">13.7 / 0</text>
+<text x="832" y="387" class="section" text-anchor="start">C · NIVOPOST-OP</text>
+<text x="832" y="407" class="small muted" text-anchor="start">3-year disease-free survival (%)</text>
+<text x="832" y="455" class="small" text-anchor="start">Nivolumab + cisplatin-RT</text>
+<rect x="832" y="465" width="252.4" height="20" rx="4" fill="#126f70"/>
+<text x="1148" y="481" class="value" text-anchor="end">63.1</text>
+<text x="832" y="515" class="small" text-anchor="start">Cisplatin-RT</text>
+<rect x="832" y="525" width="210.0" height="20" rx="4" fill="#a86b3b"/>
+<text x="1148" y="541" class="value" text-anchor="end">52.5</text>
+<text x="832" y="585" class="value" text-anchor="start">HR 0.76</text>
+<text x="32" y="676" class="label" text-anchor="start">Different trials, populations and end points; not head-to-head</text>
+<text x="32" y="708" class="small muted" text-anchor="start">Sources: NEJM 2025; US prescribing information; EMA assessment report 2025;</text>
+<text x="32" y="728" class="small muted" text-anchor="start">Lancet 2026 (NIVOPOST-OP). Original infographic by Oncosphere.</text>
+</svg>
