@@ -179,6 +179,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43106884/"
   },
   {
+    "pmid": "43072031",
+    "title": "Au-Pd-rGO nanocomposite-based Impedimetric biosensor integrated with spiral microfluidics for hydrodynamic enrichment and detection of colorectal cancer cells.",
+    "journal": "Bioelectrochemistry (Amsterdam, Netherlands)",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Ghosh D",
+      "Jaiswal N",
+      "Har C",
+      "Mandal S",
+      "Sen S",
+      "Chanda N"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072031/"
+  },
+  {
     "pmid": "43063576",
     "title": "HA-targeted UA/IR-780 nanoplatforms promote ROS-amplified mitochondrial apoptosis for enhanced chemo-photothermal therapy of breast cancer.",
     "journal": "Biomaterials advances",
@@ -255,23 +270,5 @@
       "Zhuang B"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43013996/"
-  },
-  {
-    "pmid": "43057494",
-    "title": "Total flavonoids from Gleditsiae Spina inhibit JAK2/STAT3-mediated PD-L1 to suppress liver cancer immune escape.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Feb 28",
-    "authors": [
-      "Yu Y",
-      "Tang Y",
-      "Jiang X",
-      "Wang H",
-      "Sun Z",
-      "Yang X",
-      "Li W",
-      "Zhang Q",
-      "Cui W"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43057494/"
   }
 ]
