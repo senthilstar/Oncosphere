@@ -1,82 +1,82 @@
 [
   {
-    "nct": "NCT01266044",
-    "title": "Controlled Trial Of Acupuncture To Prevent Radiation-Induced Xerostomia",
+    "nct": "NCT03798678",
+    "title": "CB-839 HCl in Combination With Carfilzomib and Dexamethasone in Treating Patients With Recurrent or Refractory Multiple Myeloma",
     "status": "ACTIVE_NOT_RECRUITING",
-    "phase": "PHASE3",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT01266044"
-  },
-  {
-    "nct": "NCT03805919",
-    "title": "Men at High Genetic Risk for Prostate Cancer",
-    "status": "RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT03805919"
-  },
-  {
-    "nct": "NCT07127874",
-    "title": "A Study of PHN-012 in Patients With Advanced Solid Tumors",
-    "status": "RECRUITING",
     "phase": "PHASE1",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT07127874"
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT03798678"
   },
   {
-    "nct": "NCT06684899",
-    "title": "Optimizing Cytokine-Induced Killer Cells in Glioblastoma Patients",
+    "nct": "NCT06303193",
+    "title": "Pacritinib, a Kinase Inhibitor of CSF1R, IRAK1, JAK2, and FLT3, in Adults and Pediatric Participants 12 Years of Age or Older With Myelodysplastic Syndromes or Myelodysplastic/Myeloproliferative Neoplasms",
+    "status": "RECRUITING",
+    "phase": "PHASE1, PHASE2",
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT06303193"
+  },
+  {
+    "nct": "NCT04216290",
+    "title": "A Study of Chemotherapy and Radiation Therapy Compared to Chemotherapy and Radiation Therapy Plus MEDI4736 (Durvalumab) Immunotherapy for Bladder Cancer Which Has Spread to the Lymph Nodes, INSPIRE Trial",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT04216290"
+  },
+  {
+    "nct": "NCT06997497",
+    "title": "A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012)",
+    "status": "RECRUITING",
+    "phase": "PHASE3",
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT06997497"
+  },
+  {
+    "nct": "NCT06672120",
+    "title": "Exercise in Triple- Negative Breast Cancer",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT06672120"
+  },
+  {
+    "nct": "NCT04945317",
+    "title": "ROSE for Improved Molecular Marker Testing Via EBUS",
+    "status": "ENROLLING_BY_INVITATION",
+    "phase": "NA",
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT04945317"
+  },
+  {
+    "nct": "NCT03992352",
+    "title": "Composite Health Assessment Risk Model (CHARM) for Older Adults (BMT CTN 1704)",
     "status": "COMPLETED",
     "phase": "Not applicable",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT06684899"
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT03992352"
   },
   {
-    "nct": "NCT06393738",
-    "title": "A Study of ARV-393 in Relapsed/Refractory Non-Hodgkin Lymphoma.",
-    "status": "RECRUITING",
-    "phase": "PHASE1",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT06393738"
+    "nct": "NCT07902921",
+    "title": "STAR0602 With Nivolumab in Non Small Cell Lung Cancer and in Metastatic Castrate-Resistant Prostate Cancer, and STAR0602 Alone in Thymic Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "PHASE1, PHASE2",
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT07902921"
   },
   {
-    "nct": "NCT06927947",
-    "title": "Navigation Interventions to Improve Cascade Genetic Testing Among Relatives of Patients With Hereditary Cancer Syndromes",
-    "status": "TERMINATED",
-    "phase": "NA",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT06927947"
-  },
-  {
-    "nct": "NCT07348393",
-    "title": "A Phase 2, Single Arm Multicenter, Study Testing Mezigdomide, Carfilzomib, and Dexamethasone (480Kd) in Participants With Relapsed or Refractory Multiple Myeloma (RRMM)",
+    "nct": "NCT06194656",
+    "title": "Clinical Trial of SIBP-03 in Patients With Head and Neck Squamous Cell Carcinoma",
     "status": "RECRUITING",
     "phase": "PHASE2",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT07348393"
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT06194656"
   },
   {
-    "nct": "NCT04728893",
-    "title": "Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)",
-    "status": "RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT04728893"
-  },
-  {
-    "nct": "NCT07230509",
-    "title": "Pancreatic Parenchymal Injection of N-butyl-2-cyanoacrylate",
-    "status": "RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT07230509"
-  },
-  {
-    "nct": "NCT05836571",
-    "title": "Testing Ipilimumab and Nivolumab Combination With or Without Cabozantinib in People >= 18 Years Old With Advanced Soft Tissue Sarcoma",
+    "nct": "NCT05091567",
+    "title": "A Phase III, Open-Label Study of Maintenance Lurbinectedin in Combination With Atezolizumab Compared With Atezolizumab in Participants With Extensive-Stage Small-Cell Lung Cancer",
     "status": "ACTIVE_NOT_RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-07",
-    "url": "https://clinicaltrials.gov/study/NCT05836571"
+    "phase": "PHASE3",
+    "updated": "2026-12-08",
+    "url": "https://clinicaltrials.gov/study/NCT05091567"
   }
 ]
