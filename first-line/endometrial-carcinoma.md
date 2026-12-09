@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Endometrial carcinoma"
 display_date: 2026-11-14
-updated: 2026-11-23
+updated: 2026-12-09
 category: "First-line principles"
 audience: "clinicians"
 cover: "paradigm"
@@ -11,6 +11,8 @@ description: "Use molecular classification, especially MMR, to choose systemic t
 summary: "Use molecular classification, especially MMR, to choose systemic therapy for advanced or recurrent endometrial cancer."
 tldr: "MMR status should be available when advanced endometrial cancer treatment is chosen. Chemotherapy with checkpoint blockade is central for dMMR disease; pMMR decisions need closer attention to benefit, toxicity and access."
 sources:
+  - title: "KEYNOTE-C93 pembrolizumab vs carboplatin–paclitaxel in dMMR endometrial cancer — Lancet 2026"
+    url: https://doi.org/10.1016/S0140-6736(26)02095-7
   - title: "KEYNOTE-775 — FDA label 2024"
     url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/206947s031lbl.pdf
   - title: "NRG-GY018 — FDA label 2026"
@@ -138,6 +140,14 @@ sources:
 ## 4️⃣ Preferred Therapy Unsuitable — Choose an Alternative
 
 - 💊 If checkpoint therapy is contraindicated or inaccessible → carboplatin–paclitaxel; low-volume indolent receptor-positive disease → consider endocrine therapy.
+
+**📊 KEYNOTE-C93/GOG-3064/ENGOT-en15: Pembrolizumab Alone vs Carboplatin–Paclitaxel in dMMR Disease**
+
+- **Study design:** phase 3, open-label; n=299; inoperable stage III–IV, advanced or recurrent dMMR endometrial cancer; pembrolizumab 400 mg every 6 weeks (up to 18 cycles) vs carboplatin AUC 5–6 + paclitaxel 175 mg/m² every 3 weeks × 6; co-primary PFS (blinded central review) and OS; prespecified interim (24 Apr 2026). <a class="cite" href="https://doi.org/10.1016/S0140-6736(26)02095-7">[Lancet 2026]</a>
+- 📈 **PFS:** median 38.2 months (95% CI 17.9–not reached) vs 8.4 months (6.8–10.4); HR 0.57 (95% CI 0.42–0.79). 12-month PFS 67% vs 40%; 36-month PFS 53% vs 30%. <a class="cite" href="https://doi.org/10.1016/S0140-6736(26)02095-7">[Lancet 2026]</a>
+- 🏆 **OS:** interim criterion not met (medians not reached); HR 0.77 (95% CI 0.52–1.15). <a class="cite" href="https://doi.org/10.1016/S0140-6736(26)02095-7">[Lancet 2026]</a>
+- ⚠️ **Toxicity:** grade ≥3 treatment-related adverse events 18% vs 51%; discontinuation for treatment-related adverse events 9% vs 15%. <a class="cite" href="https://doi.org/10.1016/S0140-6736(26)02095-7">[Lancet 2026]</a>
+- ⚖️ **Interpretation:** a chemotherapy-free option for dMMR disease, but the comparator was chemotherapy alone, not the current standard of pembrolizumab– or dostarlimab–chemotherapy → does not replace chemo-immunotherapy; consider when chemotherapy is unsuitable or declined. <a class="cite" href="https://doi.org/10.1016/S0140-6736(26)02095-7">[Lancet 2026]</a>
 
 **🔑 Key insights**
 
