@@ -185,5 +185,20 @@ topics:
     - https://clinicaltrials.gov/study/NCT03765918
     - https://clinicaltrials.gov/study/NCT03576417
 
+  - slug: neladalkib-alkove-1-alk-nsclc-pretreated
+    topic: "Neladalkib in ALK-positive NSCLC after alectinib or after ≥2 ALK TKIs + platinum — ALKOVE-1 (FDA accelerated approval 17 Nov 2026; ASCO 2026), with lorlatinib sequencing context"
+    date_added: '2026-12-09'
+    page: /neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/
+    signal: "Among the most-discussed thoracic oncology approvals of the past year (fourth-generation ALK inhibitor, company acquisition, sequencing debate after alectinib and lorlatinib); lung pages are the site's most-read; only a short news paragraph existed"
+    primary_sources:
+      - https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk
+      - https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220936s000lbl.pdf
+      - https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.8503
+      - https://clinicaltrials.gov/study/NCT05384626
+      - https://clinicaltrials.gov/study/NCT06765109
+      - https://pubmed.ncbi.nlm.nih.gov/30413378/
+      - https://pubmed.ncbi.nlm.nih.gov/38819031/
+      - https://pubmed.ncbi.nlm.nih.gov/27432227/
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

@@ -1,7 +1,7 @@
 ---
 title: "Adjuvant pembrolizumab plus belzutifan after nephrectomy for clear-cell RCC: the LITESPARK-022 deep dive"
 cover: bladder
-updated: 2026-11-30
+updated: 2026-12-09
 category: Trials
 audience: clinicians
 summary: "Adding belzutifan to adjuvant pembrolizumab improved disease-free survival after surgery for clear-cell renal cell carcinoma, with more toxicity and immature overall survival."
@@ -10,6 +10,8 @@ tldr: "Belzutifan plus pembrolizumab improved disease-free survival against pemb
 sources:
   - title: "LITESPARK-022 — NEJM 2026"
     url: https://www.nejm.org/doi/full/10.1056/NEJMoa2518245
+  - title: "LITESPARK-022 — PubMed 42384869"
+    url: https://pubmed.ncbi.nlm.nih.gov/42384869/
   - title: "LITESPARK-022 — ASCO GU 2026"
     url: https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.LBA418
   - title: "LITESPARK-022 — ASCO Daily News 2026"
@@ -51,11 +53,13 @@ The reported baseline intermediate-high to high-risk proportion was **84.6% vers
 
 ## Results: disease-free survival
 
+Data were cut on **23 Aug 2025**, a median of **28.4 months** (range **15.0–40.1**) after randomisation. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42384869/">[NEJM 2026, PubMed]</a>
+
 There were **186 versus 246** DFS events. The DFS HR was **0.72 (95% CI 0.59–0.87; P=0.0003)**. At **24 months**, estimated DFS was **80.7% (77.7–83.2)** versus **73.7% (70.6–76.6)**; median DFS was not reached in either group. The curves separated early and remained apart after treatment ended. This is an estimate of disease-free status at a landmark, not a guarantee of cure or an individual forecast. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma">[FDA 2026]</a> <a class="cite" href="https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.LBA418">[ASCO GU 2026]</a> <a class="cite" href="https://dailynews.ascopubs.org/do/litespark-022-results-show-dfs-benefit-support-addition-belzutifan-adjuvant">[ASCO Daily News 2026]</a>
 
 ## Overall survival: immature
 
-At interim analysis, **87** deaths had occurred: **38 versus 49**, HR **0.78 (0.51–1.19)**. Only **29% of the 300** events required for the final OS analysis had accrued; estimated **24-month OS was 96.2% versus 95.7%**. **An OS benefit over pembrolizumab alone has not yet been shown.** KEYNOTE-564 established an OS benefit for pembrolizumab versus placebo; that different comparison cannot establish the extra effect of belzutifan. <a class="cite" href="https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.LBA418">[ASCO GU 2026]</a> <a class="cite" href="https://dailynews.ascopubs.org/do/litespark-022-results-show-dfs-benefit-support-addition-belzutifan-adjuvant">[ASCO Daily News 2026]</a> <a class="cite" href="https://www.nejm.org/doi/full/10.1056/NEJMoa2518245">[NEJM 2026]</a>
+At interim analysis, **87** deaths had occurred: **38 versus 49**, HR **0.78 (0.51–1.19)**; two-sided **P=0.24**. Only **29% of the 300** events required for the final OS analysis had accrued; estimated **24-month OS was 96.2% versus 95.7%**. **An OS benefit over pembrolizumab alone has not yet been shown.** KEYNOTE-564 established an OS benefit for pembrolizumab versus placebo; that different comparison cannot establish the extra effect of belzutifan. <a class="cite" href="https://ascopubs.org/doi/10.1200/JCO.2026.44.7_suppl.LBA418">[ASCO GU 2026]</a> <a class="cite" href="https://dailynews.ascopubs.org/do/litespark-022-results-show-dfs-benefit-support-addition-belzutifan-adjuvant">[ASCO Daily News 2026]</a> <a class="cite" href="https://www.nejm.org/doi/full/10.1056/NEJMoa2518245">[NEJM 2026]</a>
 
 | Endpoint | Pembro + belzutifan | Pembro + placebo | Effect | Source |
 |---|---|---|---|---|
@@ -93,6 +97,8 @@ Check haemoglobin and oxygen saturation before treatment and periodically therea
 | Adjuvant haemoglobin **<9 g/dL** or transfusion indicated | Withhold until **≥9 g/dL**; resume at the same or reduced dose, or discontinue. Life-threatening anaemia warrants withholding until recovery, then reduced dose or discontinuation. |
 | Exercise SpO2 **<88%** | Consider withholding until resolved; resume at the same or reduced dose, or discontinue as appropriate. |
 | Resting SpO2 **<88%**, PaO2 **≤55 mmHg**, or urgent intervention | Withhold; resume at a reduced dose or discontinue. Permanently discontinue for life-threatening or recurrent symptomatic hypoxia. |
+
+**Approved dosing (US):** belzutifan **120 mg** orally once daily for up to **54 weeks**, with pembrolizumab **200 mg every 3 weeks** or **400 mg every 6 weeks** intravenously for up to **12 months**; the subcutaneous pembrolizumab–berahyaluronidase alternative is **395 mg/4,800 units every 3 weeks** or **790 mg/9,600 units every 6 weeks**. Each continues only until recurrence or unacceptable toxicity. The review ran under Project Orbis with Australia's TGA and Health Canada, whose reviews were still ongoing at the time of the FDA decision. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma">[FDA 2026]</a>
 
 The adjuvant haemoglobin threshold is higher than the **8 g/dL** threshold used for other indications. Dose reductions proceed **120 → 80 → 40 mg → stop** if further reduction is required. The label carries a boxed embryo-fetal toxicity warning: verify pregnancy status as applicable and use effective non-hormonal contraception, because belzutifan can make some hormonal contraceptives ineffective. <a class="cite" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13e15ee0-d679-4fa9-9430-e2e2170474da">[DailyMed 2026]</a>
 

@@ -15,6 +15,7 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 ## Recent updates {#this-week}
 A selection of recent articles and regulatory updates, current to 9 Dec 2026.
 
+- [Neladalkib after ALK inhibitors]({{ '/neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/' | relative_url }}) — ALKOVE-1 response, monitoring and sequencing after prior ALK inhibitors.
 - [KEYNOTE-689]({{ '/perioperative-pembrolizumab-resectable-head-and-neck-cancer-keynote-689/' | relative_url }}) — perioperative pembrolizumab improved event-free survival in resectable head and neck cancer.
 - [HER2-mutant NSCLC after first line]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }}) — oral HER2 inhibitors and T-DXd offer options with distinct toxicities and sequencing uncertainties.
 - [MajesTEC-3]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }}) — teclistamab plus daratumumab improved survival at early myeloma relapse, with substantial infection risk.
@@ -60,6 +61,7 @@ A selection of recent articles and regulatory updates, current to 9 Dec 2026.
 
 ## Lung {#lung}
 - [First-line extensive-stage small-cell lung cancer]({{ '/first-line/extensive-stage-small-cell-lung-cancer/' | relative_url }})
+- [New 9 Dec 2026: ALK-positive NSCLC after alectinib or lorlatinib — neladalkib (ALKOVE-1)]({{ '/neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/' | relative_url }})
 - [New 4 Dec 2026: HER2-mutant NSCLC after first-line therapy — zongertinib, sevabertinib or T-DXd]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }})
 - [New 12 Nov 2026: stage IV lung adenocarcinoma — interactive evidence review (treatment algorithm, trials, drugs, India context)]({{ '/stage4-lung-adenocarcinoma/' | relative_url }})
 - [FLAURA2 — osimertinib + chemotherapy]({{ '/flaura-2-trial/' | relative_url }})
@@ -101,6 +103,7 @@ A selection of recent articles and regulatory updates, current to 9 Dec 2026.
 - [New 5 Nov 2026: organ-preservation pathway illustration]({{ '/dostarlimab-organ-preservation-pathway/' | relative_url }})
 
 ## Trial briefs {#trial-briefs}
+- [New 9 Dec 2026: ALK-positive NSCLC after alectinib or lorlatinib — neladalkib (ALKOVE-1)]({{ '/neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/' | relative_url }})
 - [New 7 Dec 2026: KEYNOTE-689 — perioperative pembrolizumab for resectable head and neck cancer]({{ '/perioperative-pembrolizumab-resectable-head-and-neck-cancer-keynote-689/' | relative_url }})
 - [New 4 Dec 2026: HER2-mutant NSCLC after first-line therapy — zongertinib, sevabertinib or T-DXd]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }})
 - [New 2 Dec 2026: teclistamab + daratumumab in relapsed myeloma (1–3 prior lines) — MajesTEC-3, with schedule planner]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }})
@@ -118,6 +121,7 @@ A selection of recent articles and regulatory updates, current to 9 Dec 2026.
 - [Trial briefs, October 2026]({{ '/trial-briefs-october-2026/' | relative_url }})
 
 ## FDA approvals {#fda}
+- [New 9 Dec 2026: ALK-positive NSCLC after alectinib or lorlatinib — neladalkib (ALKOVE-1)]({{ '/neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/' | relative_url }})
 - [New 7 Dec 2026: KEYNOTE-689 — perioperative pembrolizumab for resectable head and neck cancer]({{ '/perioperative-pembrolizumab-resectable-head-and-neck-cancer-keynote-689/' | relative_url }})
 - [New 4 Dec 2026: HER2-mutant NSCLC after first-line therapy — zongertinib, sevabertinib or T-DXd]({{ '/her2-mutant-nsclc-after-first-line-zongertinib-sevabertinib-t-dxd/' | relative_url }})
 - [New 2 Dec 2026: teclistamab + daratumumab in relapsed myeloma (1–3 prior lines) — MajesTEC-3, with schedule planner]({{ '/teclistamab-daratumumab-relapsed-myeloma-majestec-3/' | relative_url }})
