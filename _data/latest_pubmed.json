@@ -84,27 +84,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43063630/"
   },
   {
-    "pmid": "43056876",
-    "title": "NIR-II thermoelectric nanoplatform for metabolic reprogramming-enhanced cuproptosis in uterine tumors.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Lu X",
-      "Zhang L",
-      "Yi R",
-      "Wang J",
-      "Sheng Y",
-      "Xu C",
-      "Huang J",
-      "Ding X",
-      "Shen Y",
-      "Chen L",
-      "Chen Y",
-      "Wang Y"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43056876/"
-  },
-  {
     "pmid": "43044505",
     "title": "Reprogramming tumor-associated macrophages through TLR4 N-glycosylation: A GnT-V mRNA delivery strategy to improve PD-1 inhibitor responsiveness.",
     "journal": "Biomaterials",
@@ -165,6 +144,81 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43041607/"
   },
   {
+    "pmid": "43118798",
+    "title": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia using machine learning.",
+    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+    "pubdate": "2027 Mar 5",
+    "authors": [
+      "Talukdar PJ",
+      "Banerjee S",
+      "Das SK",
+      "Pal M",
+      "Paul RR",
+      "Lahiri P",
+      "Lahiri B"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43118798/"
+  },
+  {
+    "pmid": "43067292",
+    "title": "Novel ICT-based fluorescent probes for β-galactosidase detection and imaging in ovarian cancer cells.",
+    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+    "pubdate": "2027 Mar 5",
+    "authors": [
+      "Gao J",
+      "Cao J",
+      "Liang S",
+      "Yu X",
+      "Wang L"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43067292/"
+  },
+  {
+    "pmid": "43019920",
+    "title": "Plasma ATR-FTIR spectroscopy combined with machine learning for early classification of response to neoadjuvant endocrine therapy: exploratory results from the ANNE trial.",
+    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+    "pubdate": "2027 Mar 5",
+    "authors": [
+      "Silva ATF",
+      "Guimaraes VS",
+      "da Silva Oliveira I",
+      "Teixeira GR",
+      "Lacerda DC",
+      "de Oliveira-Junior I",
+      "Watanabe AHU",
+      "Onari N",
+      "Paiva BSR",
+      "de Almeida Maia M",
+      "de Paiva Maia YC",
+      "Paiva CE"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43019920/"
+  },
+  {
+    "pmid": "43157126",
+    "title": "Timely broad genomic profiling is associated with increased delivery of matched therapy in advanced NSCLC: a nationwide real-world study from Brazil.",
+    "journal": "Lancet regional health. Americas",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Araújo BJ",
+      "Paes RD",
+      "Negrete CL",
+      "Correa NP",
+      "Koyama FC",
+      "Vieira de Assis J",
+      "de Bustamante Fernandes C",
+      "Mathias C",
+      "Laloni MT",
+      "Zimmer Gelatti AC",
+      "Montella T",
+      "Ferreira CG",
+      "William WN Jr",
+      "de Castro Junior G",
+      "Dienstmann R"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/"
+  },
+  {
     "pmid": "43106884",
     "title": "Bizarre parasitic leiomyoma mimicking ovarian malignancy with severe hydroureteronephrosis in an 84-year-old woman: a case report.",
     "journal": "Case reports in women's health",
@@ -221,54 +275,5 @@
       "Ni Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43062005/"
-  },
-  {
-    "pmid": "43061995",
-    "title": "Hydrogen sulfide in colorectal cancer: mechanisms, roles, and therapeutic potential.",
-    "journal": "Medical gas research",
-    "pubdate": "2027 Mar-Apr 01",
-    "authors": [
-      "Li HT",
-      "Chen Y",
-      "Hua JQ",
-      "Jiang ZY",
-      "Xu YT",
-      "Fu XY",
-      "Li SW",
-      "Zhou Y"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
-  },
-  {
-    "pmid": "43038949",
-    "title": "Carrier-free self-assembled matrine-quercetin nanoparticles for synergistic therapy of cervical cancer.",
-    "journal": "Biomaterials advances",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Zhang A",
-      "Ma Y",
-      "Liu J",
-      "Guo Y",
-      "Mei Y",
-      "Tong D",
-      "Wang Y"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43038949/"
-  },
-  {
-    "pmid": "43013996",
-    "title": "Targeted liquid biopsy using CEUS to facilitate the release of ctDNA in colorectal liver metastasis.",
-    "journal": "Ultrasonics",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Lin K",
-      "Zhang N",
-      "Qiao B",
-      "Zhao J",
-      "Yang D",
-      "Xie X",
-      "Zhuang B"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43013996/"
   }
 ]
