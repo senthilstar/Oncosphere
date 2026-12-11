@@ -200,5 +200,20 @@ topics:
       - https://pubmed.ncbi.nlm.nih.gov/38819031/
       - https://pubmed.ncbi.nlm.nih.gov/27432227/
 
+  - slug: zidesamtinib-arros-1-ros1-nsclc-pretreated
+    topic: "Zidesamtinib (Jideytro) in ROS1-positive NSCLC after a prior ROS1 TKI — ARROS-1 (FDA approval 22 Jul 2026; WCLC 2025 pivotal data; WCLC 2026 TKI-naive cohort as context)"
+    date_added: '2026-12-11'
+    page: /zidesamtinib-ros1-positive-nsclc-after-prior-tki-arros-1/
+    signal: "One of the most-discussed thoracic approvals of the past year (TRK-sparing ROS1 inhibitor, G2032R and brain activity, sequencing after repotrectinib/taletrectinib); lung pages remain the site's most-read; no dedicated page existed"
+    primary_sources:
+      - https://www.fda.gov/drugs/cancer-approvals/fda-approves-zidesamtinib-ros1-positive-non-small-cell-lung-cancer
+      - https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220185s000lbl.pdf
+      - https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220185Orig1s000Approv.pdf
+      - https://doi.org/10.1016/j.jtho.2025.09.018
+      - https://clinicaltrials.gov/study/NCT05118789
+      - https://www.nejm.org/doi/full/10.1056/NEJMoa2302299
+      - https://doi.org/10.1200/JCO-25-00275
+      - https://pubmed.ncbi.nlm.nih.gov/31669155/
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

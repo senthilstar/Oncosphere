@@ -1,7 +1,7 @@
 ---
 title: "Ivonescimab after EGFR TKI: FDA complete response letter, and why the evidence fell short"
 cover: lung
-updated: 2026-11-30
+updated: 2026-12-11
 category: Perspective
 audience: clinicians
 summary: "The FDA declined the ivonescimab plus chemotherapy application after EGFR TKI therapy, citing the trial's regional data, efficacy and added toxicity. Its published letter recommends a new multiregional trial."
@@ -22,6 +22,10 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/42929693/
   - title: "HERON-Lung01 — Lancet Oncology 2026"
     url: https://pubmed.ncbi.nlm.nih.gov/42933457/
+  - title: "HARMONi-3 squamous cohort — sponsor topline release, 30 Nov 2026"
+    url: https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm
+  - title: "HARMONi-10 — sponsor trial-start release, 18 Nov 2026"
+    url: https://www.sec.gov/Archives/edgar/data/1599298/000159929826000094/a2026_prx111xxharmoni-10.htm
 ---
 The FDA's **13 November 2026 complete response letter (CRL)** declined the application for **ivonescimab**, a PD-1 × VEGF bispecific antibody, with platinum-containing chemotherapy after EGFR TKI therapy in advanced NSCLC; the sponsor announced the decision on 15 November. <a class="cite" href="https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf">[FDA 2026]</a> <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm">[Sponsor 2026]</a> A CRL means the application cannot be approved in its present form; it is not a safety withdrawal.
 
@@ -50,6 +54,11 @@ The later sponsor-reported OS estimate is hypothesis-generating; it does not cha
 - **Read the whole decision.** Both the generalisability of the PFS evidence and the balance of benefit against toxicity influenced the FDA's decision, alongside the missed OS test. <a class="cite" href="https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf">[FDA 2026]</a>
 - **Compare like populations.** HERON-Lung01 reported a PFS benefit for a HER3-directed antibody–drug conjugate after EGFR TKI therapy; SAFFRON showed PFS and OS benefit with osimertinib–savolitinib in patients selected for MET overexpression, amplification or both after osimertinib. These results do not establish the benefit of ivonescimab. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42933457/">[Lancet Oncol 2026]</a> <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42929693/">[NEJM 2026]</a> See our [post-osimertinib comparison]({{ '/egfr-nsclc-after-osimertinib-2026-phase-3-options/' | relative_url }}).
 - **Other settings remain under study.** This decision concerns the submitted post-TKI application, not every ivonescimab programme. <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm">[Sponsor 2026]</a>
+
+## Since the decision (update, 11 Dec 2026)
+- **A multiregional trial in a different setting.** On 30 November the sponsor reported topline results from the squamous cohort (603 patients) of HARMONi-3, a double-blind trial run in North America, Europe and Asia comparing first-line ivonescimab plus chemotherapy with pembrolizumab plus chemotherapy. Independently reviewed PFS was the first of two primary endpoints to read out: HR 0.70, with median PFS 4.0 months longer, and the sponsor described the effect as consistent in Asian and Western patients. Overall survival, the other primary endpoint, showed only a favourable trend at an interim look, and no survival figures were released. <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm">[Sponsor 2026]</a>
+- **Toxicity again needs weighing.** Serious adverse events attributed to the antibody were 30.6% with ivonescimab vs 23.1% with pembrolizumab; deaths attributed to the antibody were 5.1% (15 patients) vs 4.1% (12 patients). These are sponsor-reported topline numbers, not yet peer reviewed or presented in full. <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm">[Sponsor 2026]</a>
+- **What it does and does not answer.** The design addresses the regional-applicability concern raised in the letter, but it concerns untreated squamous disease and does not change the evidence for the EGFR-mutant, post-TKI setting, where the FDA asked for a new multiregional trial. The sponsor has said it will discuss the data with regulators; it has also started HARMONi-10, comparing ivonescimab with durvalumab as consolidation after chemoradiation for unresectable stage III NSCLC, with PFS as the primary endpoint. <a class="cite" href="https://download.open.fda.gov/crl/CRL_BLA761524_20261113.pdf">[FDA 2026]</a> <a class="cite" href="https://www.sec.gov/Archives/edgar/data/1599298/000159929826000094/a2026_prx111xxharmoni-10.htm">[Sponsor 2026]</a>
 
 {% include india.html text="For EGFR-mutant NSCLC progressing on osimertinib, consider a **repeat biopsy or liquid biopsy** for resistance mechanisms, including MET amplification; tissue biopsy can also assess histological transformation. **Platinum–pemetrexed** remains a practical treatment option, with bevacizumab where appropriate and affordable. Check current CDSCO status and local availability before prescribing ivonescimab. The FDA decision underscores the need to weigh survival, disease control and added toxicity before changing practice. **Opinion.**" %}
 

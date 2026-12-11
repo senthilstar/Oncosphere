@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc"><title id="title">ROS1-positive NSCLC after prior ROS1 inhibitors</title><desc id="desc">Zidesamtinib response by subgroup, other ROS1 inhibitor context, and label monitoring.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}.heading{font-size:23px;font-weight:700}.section{font-size:16px;font-weight:700}.label{font-size:13px}.small{font-size:12px}.muted{fill:#526b70}.value{font-size:13px;font-weight:700}</style><rect width="1200" height="760" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="40" y="48" class="heading" text-anchor="start">ROS1-positive NSCLC after prior ROS1 inhibitors</text>
+<text x="40" y="75" class="label muted" text-anchor="start">Single-arm data; not head-to-head</text>
+<rect x="25" y="100" width="635" height="560" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="675" y="100" width="500" height="265" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="675" y="380" width="500" height="280" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="42" y="132" class="section" text-anchor="start">A · Zidesamtinib (ARROS-1): response by subgroup (BICR)</text>
+<text x="42" y="153" class="small muted" text-anchor="start">Percent; whiskers show 95% confidence intervals</text>
+<text x="42" y="180" class="value" text-anchor="start">All pretreated (n=117)</text>
+<rect x="42" y="190" width="193.6" height="18" rx="4" fill="#126f70"/>
+<line x1="191.6" y1="199" x2="275.2" y2="199" stroke="#a86b3b" stroke-width="3"/><line x1="191.6" y1="193" x2="191.6" y2="205" stroke="#a86b3b" stroke-width="2"/><line x1="275.2" y1="193" x2="275.2" y2="205" stroke="#a86b3b" stroke-width="2"/>
+<text x="630" y="205" class="value" text-anchor="end">44% (34–53)</text>
+<text x="42" y="245" class="value" text-anchor="start">One prior TKI (n=59)</text>
+<rect x="42" y="255" width="215.6" height="18" rx="4" fill="#126f70"/>
+<line x1="200.4" y1="264" x2="319.2" y2="264" stroke="#a86b3b" stroke-width="3"/><line x1="200.4" y1="258" x2="200.4" y2="270" stroke="#a86b3b" stroke-width="2"/><line x1="319.2" y1="258" x2="319.2" y2="270" stroke="#a86b3b" stroke-width="2"/>
+<text x="630" y="270" class="value" text-anchor="end">49% (36–63)</text>
+<text x="42" y="310" class="value" text-anchor="start">At least 2 prior TKIs (n=58)</text>
+<rect x="42" y="320" width="167.2" height="18" rx="4" fill="#126f70"/>
+<line x1="156.4" y1="329" x2="270.8" y2="329" stroke="#a86b3b" stroke-width="3"/><line x1="156.4" y1="323" x2="156.4" y2="335" stroke="#a86b3b" stroke-width="2"/><line x1="270.8" y1="323" x2="270.8" y2="335" stroke="#a86b3b" stroke-width="2"/>
+<text x="630" y="335" class="value" text-anchor="end">38% (26–52)</text>
+<text x="42" y="375" class="value" text-anchor="start">G2032R (n=26)</text>
+<rect x="42" y="385" width="237.6" height="18" rx="4" fill="#126f70"/>
+<line x1="187.2" y1="394" x2="363.2" y2="394" stroke="#a86b3b" stroke-width="3"/><line x1="187.2" y1="388" x2="187.2" y2="400" stroke="#a86b3b" stroke-width="2"/><line x1="363.2" y1="388" x2="363.2" y2="400" stroke="#a86b3b" stroke-width="2"/>
+<text x="630" y="400" class="value" text-anchor="end">54% (33–73)</text>
+<text x="42" y="440" class="value" text-anchor="start">Intracranial, measurable (n=50)</text>
+<rect x="42" y="450" width="211.2" height="18" rx="4" fill="#126f70"/>
+<line x1="191.6" y1="459" x2="319.2" y2="459" stroke="#a86b3b" stroke-width="3"/><line x1="191.6" y1="453" x2="191.6" y2="465" stroke="#a86b3b" stroke-width="2"/><line x1="319.2" y1="453" x2="319.2" y2="465" stroke="#a86b3b" stroke-width="2"/>
+<text x="630" y="465" class="value" text-anchor="end">48% (34–63)</text>
+<text x="42" y="505" class="value" text-anchor="start">After repotrectinib (n=17) · small n</text>
+<rect x="42" y="515" width="206.8" height="18" rx="4" fill="#126f70"/>
+<text x="630" y="530" class="value" text-anchor="end">47%</text>
+<text x="42" y="570" class="value" text-anchor="start">After taletrectinib (n=7) · small n</text>
+<rect x="42" y="580" width="189.2" height="18" rx="4" fill="#126f70"/>
+<text x="630" y="595" class="value" text-anchor="end">43%</text>
+<text x="692" y="132" class="section" text-anchor="start">B · Context: other ROS1 TKIs after a prior TKI</text>
+<text x="692" y="167" class="value" text-anchor="start">Lorlatinib after crizotinib (n=40)</text>
+<rect x="692" y="175" width="105.0" height="18" rx="4" fill="#126f70"/>
+<text x="1155" y="190" class="value" text-anchor="end">35%</text>
+<text x="692" y="220" class="value" text-anchor="start">Repotrectinib after 1 TKI, no chemo (n=56)</text>
+<rect x="692" y="228" width="114.0" height="18" rx="4" fill="#126f70"/>
+<text x="1155" y="243" class="value" text-anchor="end">38%</text>
+<text x="692" y="273" class="value" text-anchor="start">Taletrectinib, TKI-pretreated (n=113)</text>
+<rect x="692" y="281" width="167.4" height="18" rx="4" fill="#126f70"/>
+<text x="1155" y="296" class="value" text-anchor="end">55.8%</text>
+<text x="692" y="342" class="small muted" text-anchor="start">Different trials, eras and eligibility</text>
+<text x="692" y="412" class="section" text-anchor="start">C · Label monitoring</text>
+<text x="692" y="452" class="label" text-anchor="start">• Baseline CPK, ECG, electrolytes, lipase/amylase</text>
+<text x="692" y="490" class="label" text-anchor="start">• CPK every 2 weeks × 1 month, then every 1–2 months</text>
+<text x="692" y="528" class="label" text-anchor="start">• ECG/electrolytes periodically (QTc)</text>
+<text x="692" y="566" class="label" text-anchor="start">• Watch CNS effects, mood, pneumonitis</text>
+<text x="692" y="604" class="label" text-anchor="start">• Avoid strong/moderate CYP3A inhibitors and inducers</text>
+<line x1="40" y1="680" x2="1160" y2="680" stroke="#d8e5e2"/>
+<text x="40" y="708" class="small muted" text-anchor="start">Sources: US prescribing information (7/2026); WCLC 2025 ARROS-1; NEJM 2024;</text>
+<text x="40" y="728" class="small muted" text-anchor="start">JCO 2025; Lancet Oncol 2019. Original chart by Oncosphere.</text>
+</svg>
