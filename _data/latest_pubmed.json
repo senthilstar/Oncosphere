@@ -248,21 +248,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43072031/"
   },
   {
-    "pmid": "43063576",
-    "title": "HA-targeted UA/IR-780 nanoplatforms promote ROS-amplified mitochondrial apoptosis for enhanced chemo-photothermal therapy of breast cancer.",
-    "journal": "Biomaterials advances",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Kou Z",
-      "Zou J",
-      "Xu F",
-      "Wang Q",
-      "Yu B",
-      "Ma X"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43063576/"
-  },
-  {
     "pmid": "43062005",
     "title": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis in head and neck squamous cell carcinoma: integrative bulk and single-cell transcriptomic profiling.",
     "journal": "Medical gas research",
@@ -275,5 +260,22 @@
       "Ni Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43062005/"
+  },
+  {
+    "pmid": "43061995",
+    "title": "Hydrogen sulfide in colorectal cancer: mechanisms, roles, and therapeutic potential.",
+    "journal": "Medical gas research",
+    "pubdate": "2027 Mar-Apr 01",
+    "authors": [
+      "Li HT",
+      "Chen Y",
+      "Hua JQ",
+      "Jiang ZY",
+      "Xu YT",
+      "Fu XY",
+      "Li SW",
+      "Zhou Y"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
   }
 ]
