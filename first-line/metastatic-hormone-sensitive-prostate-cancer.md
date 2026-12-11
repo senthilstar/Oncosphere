@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Metastatic hormone-sensitive prostate cancer"
 display_date: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-11
 category: "First-line principles"
 audience: "clinicians"
 cover: "general"
@@ -41,6 +41,8 @@ sources:
     url: https://doi.org/10.1056/NEJMoa1903835
   - title: "ENZAMET final analysis — Lancet Oncol 2023"
     url: https://doi.org/10.1016/S1470-2045(23)00063-3
+  - title: "PEACE-1 long-term overall survival — ESMO 2026 2215O (Ann Oncol)"
+    url: https://www.annalsofoncology.org/article/S0923-7534(26)04001-9/fulltext
   - title: "PEACE-1 abiraterone — Lancet 2022"
     url: https://doi.org/10.1016/S0140-6736(22)00367-1
   - title: "PEACE-1 prostate radiotherapy — Lancet 2024"
@@ -257,6 +259,7 @@ sources:
 - 🫀 All patients: radiographic PFS HR 0.54 (99.9% CI 0.41–0.71); OS HR 0.82 (95.1% CI 0.69–0.98). <a class="cite" href="https://doi.org/10.1016/S0140-6736(22)00367-1">[Lancet 2022]</a>
 - 🫀 ADT + docetaxel population (n=355 per group): radiographic PFS HR 0.50 (99.9% CI 0.34–0.71); OS HR 0.75 (95.1% CI 0.59–0.95). <a class="cite" href="https://doi.org/10.1016/S0140-6736(22)00367-1">[Lancet 2022]</a>
 - ⚠️ Grade ≥3 events 63% vs 52%; hypertension 22% vs 13%; no rise in neutropenia, febrile neutropenia, fatigue or neuropathy. <a class="cite" href="https://doi.org/10.1016/S0140-6736(22)00367-1">[Lancet 2022]</a>
+- 🆕 **Long-term OS (median follow-up 7.7 years):** abiraterone OS HR 0.75 (95% CI 0.65–0.87); median OS 5.7 years (ADT-based care + abiraterone) vs 4.6 years. ADT + docetaxel subgroup (n=710): triplet vs doublet HR 0.68 (0.56–0.82), median OS 6.2 vs 4.4 years, 8-year OS 40.3% vs 27.1%; high volume HR 0.68 (0.54–0.85), 8-year OS 38% vs 20%; low volume HR 0.74 (0.52–1.05) (interaction p=0.56). Updates the 2022 HRs above. <a class="cite" href="https://www.annalsofoncology.org/article/S0923-7534(26)04001-9/fulltext">[ESMO 2026 2215O]</a>
 
 **📊 STAMPEDE: Abiraterone + Enzalutamide ✨**
 

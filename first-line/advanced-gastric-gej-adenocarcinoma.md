@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Advanced gastric / GEJ adenocarcinoma"
 display_date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-11
 category: "First-line principles"
 audience: "clinicians"
 cover: "gi"
@@ -39,6 +39,8 @@ sources:
     url: https://doi.org/10.1016/S0140-6736(23)02033-0
   - title: "KEYNOTE-811 FDA approval summary — Clin Cancer Res 2026"
     url: https://doi.org/10.1158/1078-0432.CCR-25-3726
+  - title: "HERIZON-GEA-01 second interim overall survival — ESMO 2026 LBA79 (Ann Oncol)"
+    url: https://www.annalsofoncology.org/article/S0923-7534(26)06856-0/fulltext
   - title: "HERIZON-GEA-01 — N Engl J Med 2026"
     url: https://doi.org/10.1056/NEJMoa2517729
   - title: "Zanidatamab and tislelizumab approval — FDA 2026"
@@ -256,6 +258,7 @@ sources:
   - ⏱️ PFS 12.4 (zanidatamab–tislelizumab–chemo, n=302) and 12.4 (zanidatamab–chemo, n=304) vs 8.1 months (n=308); HR 0.63 (95% CI 0.51–0.78) and 0.65 (95% CI 0.52–0.81). <a class="cite" href="https://doi.org/10.1056/NEJMoa2517729">[NEJM 2026]</a>
   - 🫀 OS, triplet vs trastuzumab–chemo: 26.4 vs 19.2 months (HR 0.72; 95% CI 0.57–0.90). <a class="cite" href="https://doi.org/10.1056/NEJMoa2517729">[NEJM 2026]</a>
   - 🫀 OS, zanidatamab–chemo: 24.4 months (HR 0.80; 95% CI 0.64–1.01) → not significant at interim. <a class="cite" href="https://doi.org/10.1056/NEJMoa2517729">[NEJM 2026]</a>
+  - 🆕 **Second interim OS (IA2, cut-off 15 Jul 2026, median follow-up 35.3 months, n=914):** zanidatamab–chemo vs trastuzumab–chemo now significant — 22.9 vs 19.6 months, HR 0.76 (95% CI 0.62–0.93); triplet vs trastuzumab–chemo HR 0.65 (95% CI 0.52–0.80), median 27.0 months; triplet vs zanidatamab–chemo HR 0.81 (95% CI 0.65–1.00), not significant; 36-month OS 39.8% (triplet), 31.5% (zanidatamab–chemo), 22.9% (trastuzumab–chemo); safety unchanged. Supersedes the interim 'not significant' zanidatamab–chemo result above. <a class="cite" href="https://www.annalsofoncology.org/article/S0923-7534(26)06856-0/fulltext">[ESMO 2026 LBA79]</a>
   - 🧬 IHC 3+ subgroup, zanidatamab–chemo: PFS 14.2 vs 7.6 months (HR 0.55; 95% CI 0.43–0.69), exploratory. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction">[FDA 2026]</a>
 - ⚠️ Grade ≥3 AEs 83.3% vs 73.8% vs 74.5%; grade ≥3 diarrhoea 24.8% vs 20.0% vs 12.9%. <a class="cite" href="https://doi.org/10.1056/NEJMoa2517729">[NEJM 2026]</a>
 - 📋 US approval 25 Aug 2026: triplet for IHC 3+ or IHC 2+/ISH+; zanidatamab–chemo for IHC 3+ only; boxed warning for diarrhoea and embryo-fetal toxicity. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction">[FDA 2026]</a>
@@ -263,7 +266,7 @@ sources:
 **🔑 Key insights**
 
 - 1️⃣ 🎯 HER2-positive + CPS ≥1 → trastuzumab + pembrolizumab + chemo, or zanidatamab + tislelizumab + chemo where available.
-- 2️⃣ 🧬 CPS <1 → trastuzumab + chemo; zanidatamab + chemo is an option for IHC 3+.
+- 2️⃣ 🧬 CPS <1 → trastuzumab + chemo; zanidatamab + chemo is an option for IHC 3+ (OS benefit now significant at IA2, HR 0.76).
 - 3️⃣ ⚠️ Zanidatamab regimens → proactive diarrhoea plan and LVEF monitoring.
 - 4️⃣ 💰 🇮🇳 Trastuzumab biosimilars make ToGA-based therapy the most widely deliverable HER2 regimen.
 
