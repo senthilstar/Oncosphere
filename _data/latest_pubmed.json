@@ -13,6 +13,33 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43080406/"
   },
   {
+    "pmid": "43169019",
+    "title": "Longitudinal Skeletal Muscle Depletion Impacts Biliary Stent Patency and Survival After Covered Metal Stent Placement in Advanced Pancreatic Cancer.",
+    "journal": "DEN open",
+    "pubdate": "2027 Apr",
+    "authors": [
+      "Kurihara K",
+      "Takahara N",
+      "Saito K",
+      "Nishio H",
+      "Fukuda K",
+      "Endo G",
+      "Tange S",
+      "Fukuda R",
+      "Tokito Y",
+      "Oyama H",
+      "Noguchi K",
+      "Suzuki T",
+      "Sato T",
+      "Ishigaki K",
+      "Saito T",
+      "Nakai Y",
+      "Tateishi R",
+      "Fujishiro M"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169019/"
+  },
+  {
     "pmid": "43106022",
     "title": "A copper(II) complex-based cuproptosis-inducing system regulating metabolism and homeostasis for antitumor therapy.",
     "journal": "Bioactive materials",
@@ -123,27 +150,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43044505/"
   },
   {
-    "pmid": "43041607",
-    "title": "PSMA-targeted nanoparticles delivering ATR and Src/Bcr-Abl inhibitors to stimulate STING and reprogram senescence-associated secretory phenotype for enhancing immunotherapy in prostate cancer.",
-    "journal": "Bioactive materials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Wang W",
-      "Liu H",
-      "Liu Y",
-      "Wang H",
-      "Wen X",
-      "Tian Z",
-      "Yin H",
-      "Yang T",
-      "Xing N",
-      "Liu X",
-      "Liang C",
-      "Yang F"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43041607/"
-  },
-  {
     "pmid": "43118798",
     "title": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia using machine learning.",
     "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
@@ -172,27 +178,6 @@
       "Wang L"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43067292/"
-  },
-  {
-    "pmid": "43019920",
-    "title": "Plasma ATR-FTIR spectroscopy combined with machine learning for early classification of response to neoadjuvant endocrine therapy: exploratory results from the ANNE trial.",
-    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-    "pubdate": "2027 Mar 5",
-    "authors": [
-      "Silva ATF",
-      "Guimaraes VS",
-      "da Silva Oliveira I",
-      "Teixeira GR",
-      "Lacerda DC",
-      "de Oliveira-Junior I",
-      "Watanabe AHU",
-      "Onari N",
-      "Paiva BSR",
-      "de Almeida Maia M",
-      "de Paiva Maia YC",
-      "Paiva CE"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43019920/"
   },
   {
     "pmid": "43157126",
@@ -277,5 +262,21 @@
       "Zhou Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
+  },
+  {
+    "pmid": "43038949",
+    "title": "Carrier-free self-assembled matrine-quercetin nanoparticles for synergistic therapy of cervical cancer.",
+    "journal": "Biomaterials advances",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Zhang A",
+      "Ma Y",
+      "Liu J",
+      "Guo Y",
+      "Mei Y",
+      "Tong D",
+      "Wang Y"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43038949/"
   }
 ]
