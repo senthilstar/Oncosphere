@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Metastatic castration-resistant prostate cancer"
 display_date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-13
 category: "First-line principles"
 audience: "clinicians"
 cover: "general"
@@ -55,6 +55,8 @@ sources:
     url: https://doi.org/10.1016/S1470-2045(23)00382-0
   - title: "TheraP overall survival — Lancet Oncol 2024"
     url: https://doi.org/10.1016/S1470-2045(23)00529-6
+  - title: "SPLASH 177Lu-PNT2002 vs ARPI switch — Ann Oncol 2026"
+    url: https://doi.org/10.1016/j.annonc.2026.12.002
   - title: "PSMAfore — Lancet 2024"
     url: https://doi.org/10.1016/S0140-6736(24)01653-2
   - title: "PEACE-3 fracture safety analysis — Eur Urol 2025"
@@ -250,6 +252,11 @@ sources:
 
 - rPFS 9.30 vs 5.55 months (HR 0.41; 95% CI 0.29–0.56); updated 11.60 vs 5.59 months (HR 0.49; 0.39–0.61); grade 3–5 events 36% vs 48%. <a class="cite" href="https://doi.org/10.1016/S0140-6736(24)01653-2">[Lancet 2024]</a>
 - OS 24.5 vs 23.1 months (HR 0.91; 95% CI 0.72–1.14; not significant), with 60% crossover; US approval 28 Mar 2025 for men appropriate to delay taxane. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-expands-pluvictos-metastatic-castration-resistant-prostate-cancer-indication">[FDA 2025]</a>
+
+**📊 SPLASH: 177Lu-PNT2002 vs ARPI Switch (chemotherapy-naive, after one ARPI) 🆕**
+
+- n=412 (2:1); 177Lu-PNT2002 6.8 GBq every 8 weeks × up to 4 → rPFS 9.5 vs 6.0 months (HR 0.71; 95% CI 0.55–0.92); ORR 32% vs 8%; PSA50 30.1% vs 12.5%; grade ≥3 events 30.5% vs 40.0%. <a class="cite" href="https://doi.org/10.1016/j.annonc.2026.12.002">[Ann Oncol 2026]</a>
+- Final OS not improved (HR 1.17; 95% CI 0.88–1.54), with crossover in 86% of control patients who progressed → confirms the PSMAfore pattern: radioligand before taxane delays progression without proven OS gain; 177Lu-PNT2002 is not FDA-approved. <a class="cite" href="https://doi.org/10.1016/j.annonc.2026.12.002">[Ann Oncol 2026]</a>
 
 **📊 VISION: 177Lu-PSMA-617 + Standard Care vs Standard Care (after ARPI and taxane) ✨**
 
