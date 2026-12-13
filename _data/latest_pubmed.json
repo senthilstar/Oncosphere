@@ -111,45 +111,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43063630/"
   },
   {
-    "pmid": "43044505",
-    "title": "Reprogramming tumor-associated macrophages through TLR4 N-glycosylation: A GnT-V mRNA delivery strategy to improve PD-1 inhibitor responsiveness.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Yang D",
-      "Cai J",
-      "Zang J",
-      "Yang L",
-      "Sun H",
-      "Zhou W",
-      "Dong W",
-      "Yu Z",
-      "Zhang M",
-      "Li H",
-      "Jiang M",
-      "Deng L",
-      "Qin J",
-      "Pang X",
-      "Shi X",
-      "Gu Q",
-      "Li L",
-      "Cheng J",
-      "Zhang Y",
-      "Yue L",
-      "Zhang N",
-      "Song Y",
-      "Wang R",
-      "Hong S",
-      "Lv J",
-      "Chen Y",
-      "He Y",
-      "Han F",
-      "Li Y",
-      "Nie H"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43044505/"
-  },
-  {
     "pmid": "43118798",
     "title": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia using machine learning.",
     "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
@@ -278,5 +239,23 @@
       "Wang Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43038949/"
+  },
+  {
+    "pmid": "43057494",
+    "title": "Total flavonoids from Gleditsiae Spina inhibit JAK2/STAT3-mediated PD-L1 to suppress liver cancer immune escape.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Feb 28",
+    "authors": [
+      "Yu Y",
+      "Tang Y",
+      "Jiang X",
+      "Wang H",
+      "Sun Z",
+      "Yang X",
+      "Li W",
+      "Zhang Q",
+      "Cui W"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057494/"
   }
 ]
