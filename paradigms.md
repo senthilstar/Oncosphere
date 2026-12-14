@@ -13,8 +13,9 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 - [First-line systemic therapy](#first-line) · [Lung](#lung) · [Breast](#breast) · [GI](#gi) · [Bladder / GU](#bladder) · [Myeloma](#myeloma) · [Sarcoma](#sarcoma) · [Immunotherapy — dostarlimab](#immuno) · [Trial briefs](#trial-briefs) · [FDA approvals](#fda) · [Conferences](#conferences) · [What changed this week](#this-week)
 
 ## Recent updates {#this-week}
-A selection of recent articles and regulatory updates, current to 13 Dec 2026.
+A selection of recent articles and regulatory updates, current to 14 Dec 2026.
 
+- [Adjuvant osimertinib after resection (ADAURA)]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }}) — 5-year OS 88% vs 78% and exploratory 8-year OS 79% vs 64% in EGFR-mutated stage IB–IIIA NSCLC.
 - [First-line advanced melanoma]({{ '/first-line/advanced-melanoma/' | relative_url }}) — immunotherapy first, including BRAF-mutant disease: nivolumab + ipilimumab (CheckMate 067 10-yr median OS 71.9 months), nivolumab + relatlimab (RELATIVITY-047 5-yr OS HR 0.78) or anti-PD-1 alone; tebentafusp for HLA-A*02:01-positive uveal melanoma (5-yr OS 16% vs 8%); TIL and oncolytic virus after PD-1.
 - [Zidesamtinib after ROS1 inhibitors]({{ '/zidesamtinib-ros1-positive-nsclc-after-prior-tki-arros-1/' | relative_url }}) — ARROS-1 response, brain activity and monitoring after prior ROS1 inhibitors.
 - [Neladalkib after ALK inhibitors]({{ '/neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/' | relative_url }}) — ALKOVE-1 response, monitoring and sequencing after prior ALK inhibitors.
@@ -63,6 +64,7 @@ A selection of recent articles and regulatory updates, current to 13 Dec 2026.
 - [First-line systemic therapy in advanced cancers]({{ '/first-line-systemic-therapy-in-advanced-cancers/' | relative_url }})
 
 ## Lung {#lung}
+- [New 14 Dec 2026: adjuvant osimertinib in resected EGFR-mutated NSCLC — ADAURA 5- and 8-year survival]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }})
 - [New 11 Dec 2026: first-line metastatic NSCLC by driver and histology]({{ '/first-line/metastatic-nsclc-by-driver/' | relative_url }})
 - [First-line extensive-stage small-cell lung cancer]({{ '/first-line/extensive-stage-small-cell-lung-cancer/' | relative_url }})
 - [New 11 Dec 2026: ROS1-positive NSCLC after a prior ROS1 inhibitor — zidesamtinib (ARROS-1)]({{ '/zidesamtinib-ros1-positive-nsclc-after-prior-tki-arros-1/' | relative_url }})
@@ -108,6 +110,7 @@ A selection of recent articles and regulatory updates, current to 13 Dec 2026.
 - [New 5 Nov 2026: organ-preservation pathway illustration]({{ '/dostarlimab-organ-preservation-pathway/' | relative_url }})
 
 ## Trial briefs {#trial-briefs}
+- [New 14 Dec 2026: adjuvant osimertinib in resected EGFR-mutated NSCLC — ADAURA 5- and 8-year survival]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }})
 - [New 11 Dec 2026: ROS1-positive NSCLC after a prior ROS1 inhibitor — zidesamtinib (ARROS-1)]({{ '/zidesamtinib-ros1-positive-nsclc-after-prior-tki-arros-1/' | relative_url }})
 - [New 9 Dec 2026: ALK-positive NSCLC after alectinib or lorlatinib — neladalkib (ALKOVE-1)]({{ '/neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/' | relative_url }})
 - [New 7 Dec 2026: KEYNOTE-689 — perioperative pembrolizumab for resectable head and neck cancer]({{ '/perioperative-pembrolizumab-resectable-head-and-neck-cancer-keynote-689/' | relative_url }})

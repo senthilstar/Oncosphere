@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc"><title id="title">Adjuvant osimertinib in resected EGFR-mutated NSCLC: ADAURA outcomes</title><desc id="desc">Overall survival at 5 and 8 years by arm, overall survival hazard ratios with confidence intervals, and 24-month disease-free survival.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}.heading{font-size:23px;font-weight:700}.section{font-size:16px;font-weight:700}.label{font-size:13px}.small{font-size:12px}.muted{fill:#526b70}.value{font-size:13px;font-weight:700}</style><rect width="1200" height="760" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="40" y="48" class="heading" text-anchor="start">Adjuvant osimertinib after complete resection of EGFR-mutated NSCLC (ADAURA)</text>
+<text x="40" y="75" class="label muted" text-anchor="start">Randomised, double-blind, placebo-controlled; osimertinib 80 mg daily for up to 3 years</text>
+<rect x="25" y="100" width="635" height="560" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="675" y="100" width="500" height="265" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="675" y="380" width="500" height="280" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="42" y="132" class="section" text-anchor="start">A · Overall survival (%), osimertinib vs placebo</text>
+<text x="42" y="153" class="small muted" text-anchor="start">Teal = osimertinib · grey = placebo</text>
+<text x="42" y="182" class="value" text-anchor="start">5 years · stage II–IIIA (NEJM 2023)</text>
+<rect x="42" y="192" width="408.0" height="18" rx="4" fill="#126f70"/>
+<text x="535" y="207" class="value" text-anchor="start">85%</text>
+<rect x="42" y="218" width="350.4" height="18" rx="4" fill="#9fb3b6"/>
+<text x="535" y="233" class="value" text-anchor="start">73%</text>
+<text x="42" y="300" class="value" text-anchor="start">5 years · stage IB–IIIA (NEJM 2023)</text>
+<rect x="42" y="310" width="422.4" height="18" rx="4" fill="#126f70"/>
+<text x="535" y="325" class="value" text-anchor="start">88%</text>
+<rect x="42" y="336" width="374.4" height="18" rx="4" fill="#9fb3b6"/>
+<text x="535" y="351" class="value" text-anchor="start">78%</text>
+<text x="42" y="418" class="value" text-anchor="start">8 years · stage II–IIIA (JTO 2026, exploratory)</text>
+<rect x="42" y="428" width="355.2" height="18" rx="4" fill="#126f70"/>
+<text x="535" y="443" class="value" text-anchor="start">74%</text>
+<rect x="42" y="454" width="278.4" height="18" rx="4" fill="#9fb3b6"/>
+<text x="535" y="469" class="value" text-anchor="start">58%</text>
+<text x="42" y="536" class="value" text-anchor="start">8 years · stage IB–IIIA (JTO 2026, exploratory)</text>
+<rect x="42" y="546" width="379.2" height="18" rx="4" fill="#126f70"/>
+<text x="535" y="561" class="value" text-anchor="start">79%</text>
+<rect x="42" y="572" width="307.2" height="18" rx="4" fill="#9fb3b6"/>
+<text x="535" y="587" class="value" text-anchor="start">64%</text>
+<text x="42" y="650" class="small muted" text-anchor="start">Planned final analysis cut-off 27 Jan 2023; exploratory update cut-off 4 May 2026</text>
+<text x="692" y="132" class="section" text-anchor="start">B · Overall survival hazard ratio (95% CI)</text>
+<text x="692" y="153" class="small muted" text-anchor="start">Below 1 favours osimertinib</text>
+<text x="692" y="194" class="small" text-anchor="start">5-yr, stage II–IIIA</text>
+<line x1="804.2" y1="190" x2="940.2" y2="190" stroke="#a86b3b" stroke-width="3"/><rect x="853.6" y="185" width="10" height="10" fill="#126f70"/>
+<text x="1170" y="194" class="small" text-anchor="end">0.49 (0.33–0.73)</text>
+<text x="692" y="220" class="small" text-anchor="start">5-yr, stage IB–IIIA</text>
+<line x1="807.6" y1="216" x2="930.0" y2="216" stroke="#a86b3b" stroke-width="3"/><rect x="853.6" y="211" width="10" height="10" fill="#126f70"/>
+<text x="1170" y="220" class="small" text-anchor="end">0.49 (0.34–0.70)</text>
+<text x="692" y="246" class="small" text-anchor="start">8-yr, stage II–IIIA</text>
+<line x1="821.2" y1="242" x2="947.0" y2="242" stroke="#a86b3b" stroke-width="3"/><rect x="867.2" y="237" width="10" height="10" fill="#126f70"/>
+<text x="1170" y="246" class="small" text-anchor="end">0.53 (0.38–0.75)</text>
+<text x="692" y="272" class="small" text-anchor="start">8-yr, stage IB–IIIA</text>
+<line x1="824.6" y1="268" x2="933.4" y2="268" stroke="#a86b3b" stroke-width="3"/><rect x="863.8" y="263" width="10" height="10" fill="#126f70"/>
+<text x="1170" y="272" class="small" text-anchor="end">0.52 (0.39–0.71)</text>
+<text x="692" y="298" class="small" text-anchor="start">8-yr, Ex19del</text>
+<line x1="790.6" y1="294" x2="923.2" y2="294" stroke="#a86b3b" stroke-width="3"/><rect x="840.0" y="289" width="10" height="10" fill="#126f70"/>
+<text x="1170" y="298" class="small" text-anchor="end">0.45 (0.29–0.68)</text>
+<text x="692" y="324" class="small" text-anchor="start">8-yr, L858R</text>
+<line x1="848.4" y1="320" x2="1069.4" y2="320" stroke="#a86b3b" stroke-width="3"/><rect x="931.8" y="315" width="10" height="10" fill="#126f70"/>
+<text x="1170" y="324" class="small" text-anchor="end">0.72 (0.46–1.11)</text>
+<line x1="1032.0" y1="168" x2="1032.0" y2="350" stroke="#526b70" stroke-dasharray="4 3"/>
+<text x="1032.0" y="362" class="small muted" text-anchor="middle">1.0</text>
+<text x="862.0" y="362" class="small muted" text-anchor="middle">0.5</text>
+<line x1="862.0" y1="350" x2="862.0" y2="354" stroke="#526b70"/>
+<text x="692" y="412" class="section" text-anchor="start">C · Disease-free at 24 months (NEJM 2020)</text>
+<text x="692" y="448" class="value" text-anchor="start">Stage II–IIIA</text>
+<rect x="692" y="456" width="342.0" height="18" rx="4" fill="#126f70"/>
+<text x="1085" y="470" class="value" text-anchor="start">90%</text>
+<rect x="692" y="478" width="167.2" height="18" rx="4" fill="#9fb3b6"/>
+<text x="1085" y="492" class="value" text-anchor="start">44%</text>
+<text x="692" y="510" class="value" text-anchor="start">Stage IB–IIIA</text>
+<rect x="692" y="518" width="338.2" height="18" rx="4" fill="#126f70"/>
+<text x="1085" y="532" class="value" text-anchor="start">89%</text>
+<rect x="692" y="540" width="197.6" height="18" rx="4" fill="#9fb3b6"/>
+<text x="1085" y="554" class="value" text-anchor="start">52%</text>
+<text x="692" y="572" class="value" text-anchor="start">Alive without CNS disease, IB–IIIA</text>
+<rect x="692" y="580" width="372.4" height="18" rx="4" fill="#126f70"/>
+<text x="1085" y="594" class="value" text-anchor="start">98%</text>
+<rect x="692" y="602" width="323.0" height="18" rx="4" fill="#9fb3b6"/>
+<text x="1085" y="616" class="value" text-anchor="start">85%</text>
+<text x="692" y="640" class="small muted" text-anchor="start">Teal = osimertinib · grey = placebo</text>
+<line x1="40" y1="680" x2="1160" y2="680" stroke="#d8e5e2"/>
+<text x="40" y="708" class="small muted" text-anchor="start">Sources: NEJM 2020 (PMID 32955177); NEJM 2023 (PMID 37272535); J Thorac Oncol 2026 (PMID 42732874). The 8-year</text>
+<text x="40" y="728" class="small muted" text-anchor="start">analysis is post hoc and exploratory. Time points are not compared statistically. Original chart by Oncosphere.</text>
+</svg>

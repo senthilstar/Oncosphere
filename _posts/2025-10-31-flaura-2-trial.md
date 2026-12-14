@@ -1,6 +1,6 @@
 ---
 title: "Flaura 2 trial"
-updated: 2026-10-27
+updated: 2026-12-14
 category: Trials
 cover: lung
 audience: clinicians
@@ -25,6 +25,8 @@ sources:
 ---
 ## Design
 Phase 3, open-label; n=557; untreated advanced EGFR ex19del/L858R NSCLC. Osimertinib 80 mg + pemetrexed + cisplatin/carboplatin ×4, then osimertinib + pemetrexed maintenance vs osimertinib alone.
+
+Randomised 279 to the combination and 278 to osimertinib alone. Final OS was the key secondary end point, analysed at a data cut-off of 12 Jun 2025 with a two-sided significance threshold of P<0.04953 (O'Brien–Fleming spending); survival status was checked every 12 weeks. <a class="cite" href="https://www.nejm.org/doi/10.1056/NEJMoa2510308">[NEJM 2025]</a> For osimertinib after surgery in resected disease, see <a href="{{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }}">adjuvant osimertinib and the ADAURA eight-year update</a>.
 
 ## Results
 - **PFS** (primary, investigator-assessed, NEJM 2023): 25.5 vs 16.7 mo; HR 0.62 (95% CI 0.49–0.79; p<0.001); BICR HR 0.62 (29.4 vs 19.9 mo). 24-mo PFS 57% vs 41%. ORR 83% vs 76%; median DoR 24.0 vs 15.3 mo. <a class="cite" href="https://www.nejm.org/doi/full/10.1056/NEJMoa2306434">[NEJM 2023]</a>

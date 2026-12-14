@@ -215,5 +215,18 @@ topics:
       - https://doi.org/10.1200/JCO-25-00275
       - https://pubmed.ncbi.nlm.nih.gov/31669155/
 
+  - slug: adaura-adjuvant-osimertinib-8-year-os
+    topic: "Adjuvant osimertinib in resected EGFR-mutated stage IB–IIIA NSCLC — ADAURA (NEJM 2020 DFS; NEJM 2023 5-year OS; exploratory 8-year OS update, WCLC/JTO Sep 2026)"
+    date_added: '2026-12-14'
+    page: /adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/
+    signal: "Among the most-discussed lung oncology readouts of recent months (8-year survival update of the landmark adjuvant targeted-therapy trial); lung pages are the site's most-read; no dedicated ADAURA page existed"
+    primary_sources:
+      - https://pubmed.ncbi.nlm.nih.gov/32955177/
+      - https://pubmed.ncbi.nlm.nih.gov/37272535/
+      - https://pubmed.ncbi.nlm.nih.gov/42732874/
+      - https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/208065Orig1s021ltr.pdf
+      - https://pubmed.ncbi.nlm.nih.gov/38828946/
+      - https://pubmed.ncbi.nlm.nih.gov/42954342/
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"
