@@ -141,6 +141,24 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43067292/"
   },
   {
+    "pmid": "43182560",
+    "title": "Combined inhibition of ERRγ and Akt using DN200434 and MK2206 attenuates growth and triggers apoptosis in anaplastic thyroid cancer cells and 3D spheroids.",
+    "journal": "Biochemistry and biophysics reports",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Gulwani D",
+      "Upadhyay P",
+      "Rastogi S",
+      "Agarwal S",
+      "Singh CA",
+      "Jeon YH",
+      "Lee IK",
+      "Jeon JH",
+      "Singh TD"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182560/"
+  },
+  {
     "pmid": "43157126",
     "title": "Timely broad genomic profiling is associated with increased delivery of matched therapy in advanced NSCLC: a nationwide real-world study from Brazil.",
     "journal": "Lancet regional health. Americas",
@@ -239,23 +257,5 @@
       "Wang Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43038949/"
-  },
-  {
-    "pmid": "43057494",
-    "title": "Total flavonoids from Gleditsiae Spina inhibit JAK2/STAT3-mediated PD-L1 to suppress liver cancer immune escape.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Feb 28",
-    "authors": [
-      "Yu Y",
-      "Tang Y",
-      "Jiang X",
-      "Wang H",
-      "Sun Z",
-      "Yang X",
-      "Li W",
-      "Zhang Q",
-      "Cui W"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43057494/"
   }
 ]
