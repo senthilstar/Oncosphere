@@ -13,6 +13,25 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43080406/"
   },
   {
+    "pmid": "43190182",
+    "title": "Prospective Multicenter Study of Concurrent Double Stenting Using Endoscopic Ultrasound-Guided Hepaticogastrostomy for Combined Gastric Outlet and Biliary Obstructions (SPIRITS Study).",
+    "journal": "DEN open",
+    "pubdate": "2027 Apr",
+    "authors": [
+      "Kitamura H",
+      "Hijioka S",
+      "Nakai Y",
+      "Fujita Y",
+      "Ishiwatari H",
+      "Ogura T",
+      "Ishida Y",
+      "Kuwatani M",
+      "Nakajima A",
+      "Okusaka T"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190182/"
+  },
+  {
     "pmid": "43169019",
     "title": "Longitudinal Skeletal Muscle Depletion Impacts Biliary Stent Patency and Survival After Covered Metal Stent Placement in Advanced Pancreatic Cancer.",
     "journal": "DEN open",
@@ -183,20 +202,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/"
   },
   {
-    "pmid": "43106884",
-    "title": "Bizarre parasitic leiomyoma mimicking ovarian malignancy with severe hydroureteronephrosis in an 84-year-old woman: a case report.",
-    "journal": "Case reports in women's health",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Lataifeh J",
-      "Amaireh EA",
-      "Lataifeh L",
-      "Mustafa QM",
-      "Lataifeh I"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106884/"
-  },
-  {
     "pmid": "43072031",
     "title": "Au-Pd-rGO nanocomposite-based Impedimetric biosensor integrated with spiral microfluidics for hydrodynamic enrichment and detection of colorectal cancer cells.",
     "journal": "Bioelectrochemistry (Amsterdam, Netherlands)",
@@ -243,19 +248,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
   },
   {
-    "pmid": "43038949",
-    "title": "Carrier-free self-assembled matrine-quercetin nanoparticles for synergistic therapy of cervical cancer.",
-    "journal": "Biomaterials advances",
-    "pubdate": "2027 Mar",
+    "pmid": "43057494",
+    "title": "Total flavonoids from Gleditsiae Spina inhibit JAK2/STAT3-mediated PD-L1 to suppress liver cancer immune escape.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Feb 28",
     "authors": [
-      "Zhang A",
-      "Ma Y",
-      "Liu J",
-      "Guo Y",
-      "Mei Y",
-      "Tong D",
-      "Wang Y"
+      "Yu Y",
+      "Tang Y",
+      "Jiang X",
+      "Wang H",
+      "Sun Z",
+      "Yang X",
+      "Li W",
+      "Zhang Q",
+      "Cui W"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43038949/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057494/"
   }
 ]
