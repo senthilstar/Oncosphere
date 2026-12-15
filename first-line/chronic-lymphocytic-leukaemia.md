@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Chronic lymphocytic leukaemia"
 display_date: 2026-11-14
-updated: 2026-11-23
+updated: 2026-12-15
 category: "First-line principles"
 audience: "clinicians"
 cover: "paradigm"
@@ -59,6 +59,8 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/29540348/
   - title: "Venetoclax prescribing information — FDA 2026"
     url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s032lbl.pdf
+  - title: "MAJIC (AV vs VO) interim analysis — American Society of Hematology press release, ASH 2026, 12 Dec 2026"
+    url: https://www.hematology.org/News-and-Media/Press-Releases/2026/AV-and-VO-Combinations-Yield-Similar-Responses-for-CLL-and-SLL
   - title: "AMPLIFY approval — FDA 2026"
     url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-acalabrutinib-venetoclax-chronic-lymphocytic-leukemia-or-small-lymphocytic-lymphoma
   - title: "GLOW follow-up — Leukemia 2026"
@@ -185,6 +187,14 @@ sources:
 
 - AV received US approval in February 2026; confirm Indian indication separately. AVO is not an automatic regulatory or clinical substitute. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-acalabrutinib-venetoclax-chronic-lymphocytic-leukemia-or-small-lymphocytic-lymphoma">[FDA 2026]</a>
 - 🎯 AV vs FCR/BR: ORR 93% vs 75%; median PFS not reached vs 47.6 months (HR 0.65; 95% CI 0.49–0.87). <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s032lbl.pdf">[FDA 2026]</a>
+
+**📊 MAJIC: AV vs Venetoclax–Obinutuzumab, MRD-Guided 🆕 (ASH Dec 2026, interim)**
+
+- **Study design:** phase 3; n=607 untreated CLL/SLL; acalabrutinib–venetoclax (AV) vs venetoclax–obinutuzumab (VO) for up to 2 years; stop after 1 year if undetectable MRD. Primary end point PFS → not yet reported. <a class="cite" href="https://www.hematology.org/News-and-Media/Press-Releases/2026/AV-and-VO-Combinations-Yield-Similar-Responses-for-CLL-and-SLL">[ASH 2026]</a>
+- 📊 2-year ORR 91.2% (AV) vs 90.7% (VO); complete response rates similar, including higher-risk genetics. <a class="cite" href="https://www.hematology.org/News-and-Media/Press-Releases/2026/AV-and-VO-Combinations-Yield-Similar-Responses-for-CLL-and-SLL">[ASH 2026]</a>
+- ⏱️ uMRD at 1 year 23.5% vs 83.1% → stopped at 1 year 22.0% vs 81.8%; median treatment 22.1 vs 11.5 months; uMRD at 2 years 38.2% vs 54.2%. <a class="cite" href="https://www.hematology.org/News-and-Media/Press-Releases/2026/AV-and-VO-Combinations-Yield-Similar-Responses-for-CLL-and-SLL">[ASH 2026]</a>
+- ⚠️ Grade ≥3 AE 55.7% vs 67.6%; infusion reactions 0% vs 54.4%; serious AE about one-quarter in each arm. <a class="cite" href="https://www.hematology.org/News-and-Media/Press-Releases/2026/AV-and-VO-Combinations-Yield-Similar-Responses-for-CLL-and-SLL">[ASH 2026]</a>
+- Head-to-head data on response and MRD only; do not choose on PFS until the primary analysis — VO gives the shorter, MRD-driven course, AV avoids infusions.
 
 **📊 GLOW: Fixed-Duration Ibrutinib–Venetoclax**
 

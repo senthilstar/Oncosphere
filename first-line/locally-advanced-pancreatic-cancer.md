@@ -274,6 +274,8 @@ sources:
 - 1️⃣ Set the next multidisciplinary review when induction starts.
 - 2️⃣ 🇮🇳 Choose a pathway whose medicines, supportive care and follow-up are accessible.
 
+Related: [Metastatic pancreatic cancer — first-line principles]({{ '/first-line/metastatic-pancreatic-cancer/' | relative_url }})
+
 [← All first-line principles]({{ '/first-line/' | relative_url }})
 
 <p class="note">Educational summary, not medical advice. Approvals and availability in India (CDSCO) may differ from the US/EU.</p>

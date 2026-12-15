@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: HER2-positive metastatic breast cancer"
 display_date: 2026-11-14
-updated: 2026-11-25
+updated: 2026-12-15
 category: "First-line principles"
 audience: "clinicians"
 cover: "breast"
@@ -13,6 +13,10 @@ tldr: "Choose between a trastuzumab–pertuzumab–taxane pathway and trastuzuma
 sources:
   - title: "CLEOPATRA — Lancet Oncol 2020"
     url: https://doi.org/10.1016/S1470-2045(19)30863-0
+  - title: "HORIZON-Breast07: trastuzumab rezetecan ± pertuzumab vs THP — SABCS 2026 abstract GS3-9"
+    url: https://sabcs.org/events/2026/general-session-3-2/
+  - title: "HORIZON-Breast07 presentation report — OncLive, 14 Dec 2026"
+    url: https://www.onclive.com/view/trastuzumab-rezetecan-pertuzumab-improves-pfs-in-first-line-her2-advanced-breast-cancer
   - title: "DESTINY-Breast09 — N Engl J Med 2026"
     url: https://doi.org/10.1056/NEJMoa2508668
   - title: "PATINA — N Engl J Med 2026"
@@ -239,6 +243,14 @@ sources:
 - Comparator lacked pertuzumab; these results do not prove superiority to THP or T-DXd–pertuzumab.
 
 - Use only with current regional indication, reliable supply and diarrhoea management infrastructure; do not assume Chinese availability establishes CDSCO approval.
+
+**📊 HORIZON-Breast07: Trastuzumab Rezetecan ± Pertuzumab vs THP 🆕 (SABCS Dec 2026)**
+
+- **Study design:** open-label phase 3 in China; n=868 untreated HER2-positive recurrent/metastatic (DFI >12 months after (neo)adjuvant therapy); 1:1:1 trastuzumab rezetecan 4.8 mg/kg every 3 weeks (n=291) vs trastuzumab rezetecan + pertuzumab (n=289) vs THP (n=288); primary end point BICR PFS. <a class="cite" href="https://sabcs.org/events/2026/general-session-3-2/">[SABCS 2026 GS3-9]</a> <a class="cite" href="https://www.onclive.com/view/trastuzumab-rezetecan-pertuzumab-improves-pfs-in-first-line-her2-advanced-breast-cancer">[OncLive report 2026]</a>
+- 📈 **Interim PFS (median follow-up about 20 months):** HR 0.34 (0.26–0.46) monotherapy and 0.23 (0.17–0.32) with pertuzumab vs THP; 24-month PFS 63.4% / 76.1% vs 35.3%; THP median PFS 16.6 months; combination vs monotherapy HR 0.64 (0.45–0.93). <a class="cite" href="https://sabcs.org/events/2026/general-session-3-2/">[SABCS 2026 GS3-9]</a> <a class="cite" href="https://www.onclive.com/view/trastuzumab-rezetecan-pertuzumab-improves-pfs-in-first-line-her2-advanced-breast-cancer">[OncLive report 2026]</a>
+- 🎯 ORR 91.8% / 91.0% vs 77.4%; OS immature (39 deaths). <a class="cite" href="https://sabcs.org/events/2026/general-session-3-2/">[SABCS 2026 GS3-9]</a>
+- ⚠️ ILD 2.4% / 1.7% vs 0.3%; reported grade ≥3 TEAE rates differ between presentation reports (about 77–84% vs 73–76%) → confirm in the full paper. <a class="cite" href="https://sabcs.org/events/2026/general-session-3-2/">[SABCS 2026 GS3-9]</a> <a class="cite" href="https://www.onclive.com/view/trastuzumab-rezetecan-pertuzumab-improves-pfs-in-first-line-her2-advanced-breast-cancer">[OncLive report 2026]</a>
+- No comparison with T-DXd + pertuzumab (DESTINY-Breast09); conference interim data, not approved by FDA/EMA; check CDSCO before considering in India.
 
 **🔑 Key insights**
 

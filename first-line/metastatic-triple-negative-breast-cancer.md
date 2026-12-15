@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: Metastatic triple-negative breast cancer"
 display_date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-15
 category: "First-line principles"
 audience: "clinicians"
 cover: "general"
@@ -37,6 +37,8 @@ sources:
     url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-sacituzumab-govitecan-hziy-monotherapy-and-combination-pembrolizumab-first-line
   - title: "Pembrolizumab + sacituzumab govitecan approval — Merck 2026"
     url: https://www.merck.com/news/fda-approves-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-with-trodelvy-sacituzumab-govitecan-hziy-as-first-line-treatment-of/
+  - title: "OptiTROP-Breast03: sacituzumab tirumotecan in untreated advanced TNBC — N Engl J Med 2026 (9 Dec)"
+    url: https://doi.org/10.1056/NEJMoa2611997
   - title: "TROPION-Breast02 — Ann Oncol 2026"
     url: https://doi.org/10.1016/j.annonc.2026.03.008
   - title: "Datopotamab deruxtecan TNBC approval — FDA 2026"
@@ -191,6 +193,10 @@ sources:
   - Grade ≥3 adverse events 66% vs 62% (neutropenia 43%, diarrhoea 9%); discontinuation 4% vs 12%. <a class="cite" href="https://doi.org/10.1056/NEJMoa2511734">[NEJM 2025]</a>
   - OS immature; crossover allowed — PFS2 18.2 vs 14.0 months (HR 0.70; 95% CI 0.55–0.90), and 82% of control-arm patients given later therapy received sacituzumab govitecan. <a class="cite" href="https://doi.org/10.1200/JCO.2026.44.16_suppl.1001">[ASCO 2026 abstract]</a> <a class="cite" href="https://doi.org/10.1016/j.ejca.2026.116962">[Eur J Cancer 2026]</a>
   - 🇺🇸 FDA 24 Jun 2026 as a single agent for first-line TNBC not candidates for PD-1/PD-L1 therapy. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-sacituzumab-govitecan-hziy-monotherapy-and-combination-pembrolizumab-first-line">[FDA 2026]</a>
+- 🆕 **OptiTROP-Breast03 (phase 3, n=537, China only; SABCS/NEJM Dec 2026):** sacituzumab tirumotecan vs investigator's chemotherapy in untreated TNBC with CPS <10 or CPS ≥10 relapsing after early-stage PD-(L)1 therapy (99.8% CPS <10). <a class="cite" href="https://doi.org/10.1056/NEJMoa2611997">[NEJM 2026]</a>
+  - PFS (BICR) 12.1 vs 6.0 months (HR 0.41; 95% CI 0.32–0.52; P<0.001) at median follow-up 13.2 months; OS immature at this first interim analysis. <a class="cite" href="https://doi.org/10.1056/NEJMoa2611997">[NEJM 2026]</a>
+  - Grade ≥3 adverse events 53.6% vs 56.3%; grade ≥3 neutrophil decrease 36.7%, stomatitis 11.6%; ocular-surface events 31.5% (grade 3 0.4%); discontinuation 1.5% vs 2.3%. <a class="cite" href="https://doi.org/10.1056/NEJMoa2611997">[NEJM 2026]</a>
+  - ⚠️ No FDA or EMA approval for this use; check CDSCO status in India. Chinese-only population, almost no immunotherapy-pretreated patients → third Trop-2 ADC with a first-line PFS gain, no head-to-head data. <a class="cite" href="https://doi.org/10.1056/NEJMoa2611997">[NEJM 2026]</a>
 - ⚖️ **Which ADC?** Datopotamab deruxtecan has the OS result and every-3-week dosing; sacituzumab govitecan has a chemotherapy comparator including gemcitabine–carboplatin and a later-line OS record (ASCENT). Choose by toxicity profile (part 🔟), schedule and access — no head-to-head data.
 - 🔬 TROPION-Breast02 enrolled gBRCA carriers only if PARP inhibitor-ineligible and required anthracycline exposure for recurrent disease. <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-datopotamab-deruxtecan-dlnk-unresectable-or-metastatic-triple-negative-breast-cancer">[FDA 2026]</a>
 
@@ -198,6 +204,7 @@ sources:
 
 - 1️⃣ 🏆 Not an immunotherapy candidate → a Trop-2 ADC first; datopotamab deruxtecan has OS HR 0.79.
 - 2️⃣ ⏳ Sacituzumab govitecan first line: PFS HR 0.62, OS still immature because of crossover.
+- 3️⃣ 🆕 Sacituzumab tirumotecan (OptiTROP-Breast03): PFS HR 0.41 — no FDA/EMA approval for this use yet.
 
 ## 8️⃣ Germline BRCA1/2 — Platinum or PARP Inhibitor
 
