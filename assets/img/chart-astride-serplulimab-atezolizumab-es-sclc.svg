@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc"><title id="title">Serplulimab vs atezolizumab with carboplatin-etoposide in extensive-stage SCLC: ASTRIDE outcomes in context</title><desc id="desc">Median overall survival in ASTRIDE and in the pivotal first-line immunotherapy trials, 24-month survival in ASTRIDE and ASTRUM-005, and ASTRIDE hazard ratios with confidence intervals.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}.heading{font-size:23px;font-weight:700}.section{font-size:16px;font-weight:700}.label{font-size:13px}.small{font-size:12px}.muted{fill:#526b70}.value{font-size:13px;font-weight:700}</style><rect width="1200" height="780" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="40" y="48" class="heading" text-anchor="start">ASTRIDE: serplulimab vs atezolizumab, each with carboplatin–etoposide, in extensive-stage SCLC</text>
+<text x="40" y="75" class="label muted" text-anchor="start">Randomised, open-label, descriptive US bridging study; 201 patients; primary end point overall survival; cut-off 18 Feb 2026</text>
+<rect x="25" y="100" width="635" height="580" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="675" y="100" width="500" height="250" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<rect x="675" y="365" width="500" height="315" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="42" y="132" class="section" text-anchor="start">A · Median overall survival (months), experimental vs control arm</text>
+<text x="42" y="153" class="small muted" text-anchor="start">Teal = PD-(L)1 arm · grey = control arm</text>
+<text x="42" y="190" class="value" text-anchor="start">ASTRIDE 2026: serplulimab vs atezolizumab</text>
+<rect x="42" y="200" width="303.1" height="18" rx="4" fill="#126f70"/>
+<text x="495" y="215" class="value" text-anchor="start">12.4 mo</text>
+<rect x="42" y="226" width="249.3" height="18" rx="4" fill="#9fb3b6"/>
+<text x="495" y="241" class="value" text-anchor="start">10.2 mo</text>
+<text x="42" y="266" class="small muted" text-anchor="start">Control: atezolizumab + chemo</text>
+<text x="42" y="308" class="value" text-anchor="start">ASTRUM-005 2022: serplulimab vs placebo</text>
+<rect x="42" y="318" width="376.4" height="18" rx="4" fill="#126f70"/>
+<text x="495" y="333" class="value" text-anchor="start">15.4 mo</text>
+<rect x="42" y="344" width="266.4" height="18" rx="4" fill="#9fb3b6"/>
+<text x="495" y="359" class="value" text-anchor="start">10.9 mo</text>
+<text x="42" y="384" class="small muted" text-anchor="start">Control: placebo + chemo</text>
+<text x="42" y="426" class="value" text-anchor="start">CASPIAN 2019: durvalumab vs chemo</text>
+<rect x="42" y="436" width="317.8" height="18" rx="4" fill="#126f70"/>
+<text x="495" y="451" class="value" text-anchor="start">13.0 mo</text>
+<rect x="42" y="462" width="251.8" height="18" rx="4" fill="#9fb3b6"/>
+<text x="495" y="477" class="value" text-anchor="start">10.3 mo</text>
+<text x="42" y="502" class="small muted" text-anchor="start">Control: chemo alone</text>
+<text x="42" y="544" class="value" text-anchor="start">IMpower133 2018: atezolizumab vs placebo</text>
+<rect x="42" y="554" width="300.7" height="18" rx="4" fill="#126f70"/>
+<text x="495" y="569" class="value" text-anchor="start">12.3 mo</text>
+<rect x="42" y="580" width="251.8" height="18" rx="4" fill="#9fb3b6"/>
+<text x="495" y="595" class="value" text-anchor="start">10.3 mo</text>
+<text x="42" y="620" class="small muted" text-anchor="start">Control: placebo + chemo</text>
+<text x="42" y="662" class="small muted" text-anchor="start">Different populations, controls and eras: read across rows, not down. Not a statistical comparison.</text>
+<text x="692" y="132" class="section" text-anchor="start">B · Alive at 24 months (%)</text>
+<text x="692" y="153" class="small muted" text-anchor="start">Teal = serplulimab arm · grey = control arm</text>
+<text x="692" y="190" class="value" text-anchor="start">ASTRIDE (control: atezolizumab + chemo)</text>
+<rect x="692" y="200" width="297.9" height="18" rx="4" fill="#126f70"/>
+<text x="1075" y="215" class="value" text-anchor="start">32.2%</text>
+<rect x="692" y="224" width="162.8" height="18" rx="4" fill="#9fb3b6"/>
+<text x="1075" y="239" class="value" text-anchor="start">17.6%</text>
+<text x="692" y="266" class="value" text-anchor="start">ASTRUM-005 update (control: placebo + chemo)</text>
+<rect x="692" y="276" width="293.2" height="18" rx="4" fill="#126f70"/>
+<text x="1075" y="291" class="value" text-anchor="start">31.7%</text>
+<rect x="692" y="300" width="173.0" height="18" rx="4" fill="#9fb3b6"/>
+<text x="1075" y="315" class="value" text-anchor="start">18.7%</text>
+<text x="692" y="338" class="small muted" text-anchor="start">ASTRIDE 95% CIs are wide: 20.1–44.9 vs 8.1–30.0</text>
+<text x="692" y="397" class="section" text-anchor="start">C · ASTRIDE hazard ratios (95% CI)</text>
+<text x="692" y="418" class="small muted" text-anchor="start">Below 1 favours serplulimab; descriptive only</text>
+<text x="692" y="456" class="small" text-anchor="start">OS, all patients</text>
+<line x1="921.7" y1="452" x2="1031.4" y2="452" stroke="#a86b3b" stroke-width="3"/><rect x="961.3" y="447" width="10" height="10" fill="#126f70"/>
+<text x="1168" y="456" class="small" text-anchor="end">0.82</text>
+<text x="692" y="486" class="small" text-anchor="start">OS, no prior chemo cycle</text>
+<line x1="911.4" y1="482" x2="1026.3" y2="482" stroke="#a86b3b" stroke-width="3"/><rect x="952.7" y="477" width="10" height="10" fill="#126f70"/>
+<text x="1168" y="486" class="small" text-anchor="end">0.77</text>
+<text x="692" y="516" class="small" text-anchor="start">OS, no liver metastases</text>
+<line x1="882.3" y1="512" x2="1012.6" y2="512" stroke="#a86b3b" stroke-width="3"/><rect x="923.6" y="507" width="10" height="10" fill="#126f70"/>
+<text x="1168" y="516" class="small" text-anchor="end">0.60</text>
+<text x="692" y="546" class="small" text-anchor="start">OS, liver metastases</text>
+<line x1="913.1" y1="542" x2="1069.1" y2="542" stroke="#a86b3b" stroke-width="3"/><rect x="966.4" y="537" width="10" height="10" fill="#126f70"/>
+<text x="1168" y="546" class="small" text-anchor="end">0.85</text>
+<text x="692" y="576" class="small" text-anchor="start">PFS, all patients</text>
+<line x1="940.6" y1="572" x2="1057.1" y2="572" stroke="#a86b3b" stroke-width="3"/><rect x="983.6" y="567" width="10" height="10" fill="#126f70"/>
+<text x="1168" y="576" class="small" text-anchor="end">0.95</text>
+<text x="692" y="606" class="small" text-anchor="start">PFS, no prior chemo cycle</text>
+<line x1="937.1" y1="602" x2="1074.3" y2="602" stroke="#a86b3b" stroke-width="3"/><rect x="987.0" y="597" width="10" height="10" fill="#126f70"/>
+<text x="1168" y="606" class="small" text-anchor="end">0.97</text>
+<line x1="997.1" y1="436" x2="997.1" y2="630" stroke="#526b70" stroke-dasharray="4 3"/>
+<text x="911.4285714285714" y="648" class="small muted" text-anchor="middle">0.5</text>
+<line x1="911.4" y1="630" x2="911.4" y2="635" stroke="#526b70"/>
+<text x="997.1428571428571" y="648" class="small muted" text-anchor="middle">1.0</text>
+<line x1="997.1" y1="630" x2="997.1" y2="635" stroke="#526b70"/>
+<text x="1082.857142857143" y="648" class="small muted" text-anchor="middle">1.5</text>
+<line x1="1082.9" y1="630" x2="1082.9" y2="635" stroke="#526b70"/>
+<text x="692" y="668" class="small muted" text-anchor="start">Every interval crosses 1.0</text>
+<line x1="40" y1="700" x2="1160" y2="700" stroke="#d8e5e2"/>
+<text x="40" y="726" class="small muted" text-anchor="start">Sources: ESMO 2026 abstract 3809O (ASTRIDE, NCT05468489); JAMA 2022 (PMID 36166026); Cancer Commun 2025 (PMID 40440184);</text>
+<text x="40" y="746" class="small muted" text-anchor="start">Lancet 2019 (PMID 31590988); NEJM 2018 (PMID 30280641). Original chart by Oncosphere.</text>
+</svg>

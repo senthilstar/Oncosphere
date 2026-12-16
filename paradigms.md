@@ -13,8 +13,9 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 - [First-line systemic therapy](#first-line) · [Lung](#lung) · [Breast](#breast) · [GI](#gi) · [Bladder / GU](#bladder) · [Myeloma](#myeloma) · [Sarcoma](#sarcoma) · [Immunotherapy — dostarlimab](#immuno) · [Trial briefs](#trial-briefs) · [FDA approvals](#fda) · [Conferences](#conferences) · [What changed this week](#this-week)
 
 ## Recent updates {#this-week}
-A selection of recent articles and regulatory updates, current to 15 Dec 2026.
+A selection of recent articles and regulatory updates, current to 16 Dec 2026.
 
+- [Serplulimab vs atezolizumab in ES-SCLC (ASTRIDE)]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }}) — US bridging trial: median OS 12.4 vs 10.2 months (HR 0.82, descriptive) and 24-month OS 32.2% vs 17.6%, consistent with ASTRUM-005.
 - [Adjuvant osimertinib after resection (ADAURA)]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }}) — 5-year OS 88% vs 78% and exploratory 8-year OS 79% vs 64% in EGFR-mutated stage IB–IIIA NSCLC.
 - [First-line metastatic pancreatic cancer]({{ '/first-line/metastatic-pancreatic-cancer/' | relative_url }}) — NALIRIFOX (NAPOLI-3 OS 11.1 vs 9.2 months), mFOLFIRINOX or gemcitabine–nab-paclitaxel by fitness; germline BRCA/PALB2 → platinum then olaparib maintenance; MSI-H, NRG1 and KRAS G12C options; daraxonrasib after first line (RASolute 302 OS 13.2 vs 6.6 months).
 - [First-line advanced melanoma]({{ '/first-line/advanced-melanoma/' | relative_url }}) — immunotherapy first, including BRAF-mutant disease: nivolumab + ipilimumab (CheckMate 067 10-yr median OS 71.9 months), nivolumab + relatlimab (RELATIVITY-047 5-yr OS HR 0.78) or anti-PD-1 alone; tebentafusp for HLA-A*02:01-positive uveal melanoma (5-yr OS 16% vs 8%); TIL and oncolytic virus after PD-1.
@@ -65,6 +66,7 @@ A selection of recent articles and regulatory updates, current to 15 Dec 2026.
 - [First-line systemic therapy in advanced cancers]({{ '/first-line-systemic-therapy-in-advanced-cancers/' | relative_url }})
 
 ## Lung {#lung}
+- [New 16 Dec 2026: serplulimab vs atezolizumab in extensive-stage SCLC — ASTRIDE bridging trial]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }})
 - [New 14 Dec 2026: adjuvant osimertinib in resected EGFR-mutated NSCLC — ADAURA 5- and 8-year survival]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }})
 - [New 11 Dec 2026: first-line metastatic NSCLC by driver and histology]({{ '/first-line/metastatic-nsclc-by-driver/' | relative_url }})
 - [First-line extensive-stage small-cell lung cancer]({{ '/first-line/extensive-stage-small-cell-lung-cancer/' | relative_url }})
@@ -111,6 +113,7 @@ A selection of recent articles and regulatory updates, current to 15 Dec 2026.
 - [New 5 Nov 2026: organ-preservation pathway illustration]({{ '/dostarlimab-organ-preservation-pathway/' | relative_url }})
 
 ## Trial briefs {#trial-briefs}
+- [New 16 Dec 2026: serplulimab vs atezolizumab in extensive-stage SCLC — ASTRIDE bridging trial]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }})
 - [New 14 Dec 2026: adjuvant osimertinib in resected EGFR-mutated NSCLC — ADAURA 5- and 8-year survival]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }})
 - [New 11 Dec 2026: ROS1-positive NSCLC after a prior ROS1 inhibitor — zidesamtinib (ARROS-1)]({{ '/zidesamtinib-ros1-positive-nsclc-after-prior-tki-arros-1/' | relative_url }})
 - [New 9 Dec 2026: ALK-positive NSCLC after alectinib or lorlatinib — neladalkib (ALKOVE-1)]({{ '/neladalkib-alk-positive-nsclc-after-alectinib-lorlatinib-alkove-1/' | relative_url }})
