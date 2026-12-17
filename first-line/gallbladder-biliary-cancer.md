@@ -326,6 +326,8 @@ sources:
 - 2️⃣ Plan second-line testing while patients remain fit.
 - 3️⃣ 💰 A complete affordable chemotherapy/support plan is preferable to an interrupted high-cost course.
 
+Related: [Advanced intrahepatic cholangiocarcinoma (FGFR2 / IDH1) — first-line principles]({{ '/first-line/advanced-intrahepatic-cholangiocarcinoma/' | relative_url }})
+
 [← All first-line principles]({{ '/first-line/' | relative_url }})
 
 <p class="note">Educational summary, not medical advice. Approvals and availability in India (CDSCO) may differ from the US/EU.</p>
