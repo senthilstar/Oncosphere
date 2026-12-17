@@ -1,82 +1,82 @@
 [
   {
-    "nct": "NCT07995598",
-    "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Immunogenicity and Efficacy of SYS6069 in Participants With Malignant Solid Tumors",
-    "status": "NOT_YET_RECRUITING",
+    "nct": "NCT06144671",
+    "title": "Phase I/II Clinical Study of GT201 Injection as Monotherapy or in Combination With PD-1 Inhibitor for Advanced Solid Tumors",
+    "status": "RECRUITING",
     "phase": "PHASE1, PHASE2",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT07995598"
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT06144671"
   },
   {
-    "nct": "NCT03202316",
-    "title": "Atezolizumab, Cobimetinib, and Eribulin in Treating Patients With Chemotherapy Resistant Metastatic Inflammatory Breast Cancer",
-    "status": "COMPLETED",
-    "phase": "PHASE2",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT03202316"
-  },
-  {
-    "nct": "NCT02572778",
-    "title": "Patient-derived Xenograft Models of Tumor From Patients With Head and Neck Cancer",
-    "status": "RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT02572778"
-  },
-  {
-    "nct": "NCT07326566",
-    "title": "Study of Silevertinib With Temozolomide for the Treatment of Newly Diagnosed GBM With Unmethylated MGMT and EGFRvIII",
-    "status": "RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT07326566"
-  },
-  {
-    "nct": "NCT05091372",
-    "title": "Minimal Residual Disease Guided Maintenance Therapy With Belantamab Mafodotin and Lenalidomide After Autologous Hematopoietic Cell Transplantation in Patients With Newly Diagnosed Multiple Myeloma",
-    "status": "RECRUITING",
-    "phase": "PHASE2",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT05091372"
-  },
-  {
-    "nct": "NCT07777822",
-    "title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
-    "status": "RECRUITING",
-    "phase": "PHASE3",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT07777822"
-  },
-  {
-    "nct": "NCT00867269",
-    "title": "Etiology, Pathogenesis, and Natural History of Idiopathic CD4+ Lymphocytopenia",
-    "status": "RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT00867269"
-  },
-  {
-    "nct": "NCT02342158",
-    "title": "Identifying Molecular Alterations to Guide Individualized Treatment in Advanced Solid Tumors",
-    "status": "COMPLETED",
+    "nct": "NCT05802186",
+    "title": "Stereotactic Body Radiation Therapy Planning With Artificial Intelligence-Directed Dose Recommendation for Treatment of Primary or Metastatic Lung Tumors, RAD-AI Study",
+    "status": "ACTIVE_NOT_RECRUITING",
     "phase": "NA",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT02342158"
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT05802186"
   },
   {
-    "nct": "NCT06598306",
-    "title": "Subcutaneous Tarlatamab in Participants With Extensive Stage Small Cell Lung Cancer (DeLLphi-308)",
+    "nct": "NCT05556096",
+    "title": "Safety and Efficacy of ALXN1720 in Adults With Generalized Myasthenia Gravis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE3",
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT05556096"
+  },
+  {
+    "nct": "NCT05797246",
+    "title": "Bevacizumab in Adults With Recurrent Respiratory Papillomatosis (RRP)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT05797246"
+  },
+  {
+    "nct": "NCT06435286",
+    "title": "Effectiveness and Performance of an Optical Biopsy Technology for Esophageal Cancer in Brazil and the United States",
     "status": "RECRUITING",
-    "phase": "PHASE1",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT06598306"
+    "phase": "PHASE2",
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT06435286"
   },
   {
-    "nct": "NCT07996014",
-    "title": "Ultrasound-Guided Percutaneous Cryoablation for Early-Stage Breast Cancer",
+    "nct": "NCT07999017",
+    "title": "TRUST Trial Evaluating the Real-World Clinical Performance of an Ultrasound-Assisted Artificial Intelligence System for Thyroid Nodules: A Single-Arm, Multicenter, Prospective, Proof-of-Concept Study.",
     "status": "COMPLETED",
     "phase": "Not applicable",
-    "updated": "2026-12-15",
-    "url": "https://clinicaltrials.gov/study/NCT07996014"
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT07999017"
+  },
+  {
+    "nct": "NCT00180947",
+    "title": "Study of Vinorelbine and Cyclofosfamide Among Patients With Refractory Tumours or in Relapse",
+    "status": "COMPLETED",
+    "phase": "PHASE2",
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT00180947"
+  },
+  {
+    "nct": "NCT07659795",
+    "title": "A Phase 2 Study of VS-7375 in Patients With KRAS G12D-Mutated Colorectal Cancer",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT07659795"
+  },
+  {
+    "nct": "NCT07061964",
+    "title": "Combining Immunotherapy and Radiation Therapy to Help Patients Avoid Bladder Removal After Treatment Shrinks Muscle Invasive Bladder Cancer, BRIGHT Trial",
+    "status": "RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT07061964"
+  },
+  {
+    "nct": "NCT06943820",
+    "title": "AK129 Combination Therapy for Advanced Solid Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE1, PHASE2",
+    "updated": "2026-12-16",
+    "url": "https://clinicaltrials.gov/study/NCT06943820"
   }
 ]
