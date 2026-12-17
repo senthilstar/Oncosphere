@@ -117,7 +117,7 @@ sources:
   - Olaparib + bevacizumab → HRD-positive disease in response to platinum plus bevacizumab (FDA 8 May 2020; PAOLA-1 HRD-positive HR 0.33; 95% CI 0.25–0.45). <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/208558Orig1s013ltr.pdf">[FDA 2020]</a>
   - Niraparib → label revised 3/2026 to HRD-positive only (BRCA and/or genomic instability); the 2020 label had covered all biomarker groups. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214876Orig1s006lbl.pdf">[FDA label 3/2026]</a> <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/208447s015s017lbledt.pdf">[FDA label 2020]</a>
   - Rucaparib → first-line maintenance was tested in ATHENA-MONO; I found no US first-line maintenance approval. <a class="cite" href="https://doi.org/10.1200/JCO.22.01003">[JCO 2022]</a>
-- 🧪 **Context for the narrower niraparib label:** final PRIMA survival showed no overall-survival difference (part 1️⃣0️⃣). <a class="cite" href="https://doi.org/10.1016/j.annonc.2024.08.2241">[Ann Oncol 2024]</a>
+- 🧪 **Context for the narrower niraparib label:** final PRIMA survival showed no overall-survival difference (part 🔟). <a class="cite" href="https://doi.org/10.1016/j.annonc.2024.08.2241">[Ann Oncol 2024]</a>
 - 🧫 **FRα (folate receptor alpha) is not a first-line test:** it matters only after platinum resistance for mirvetuximab (part 1️⃣1️⃣). <a class="cite" href="https://www.fda.gov/drugs/cancer-approvals/fda-approves-mirvetuximab-soravtansine-gynx-fra-positive-platinum-resistant-epithelial-ovarian">[FDA 2024]</a>
 - 🧪 **Other checks:** MMR/MSI status and, for later lines, tumour next-generation sequencing; germline results also trigger cascade testing of relatives.
 
@@ -138,7 +138,7 @@ sources:
 | HRD-negative / proficient | Chemotherapy ± bevacizumab, then observe or bevacizumab alone; PARP inhibitor only after discussion | Clinical trial |
 | Branded PARP inhibitors out of reach | Carboplatin–paclitaxel ± bevacizumab (biosimilar) and test BRCA only | Generic PARP inhibitor where available and sustainable |
 
-- ❌ **Not standard first line:** weekly dose-dense paclitaxel outside Japan, anti-PD-(L)1 antibodies, bevacizumab-free PARP combinations in HRD-negative disease (parts 5️⃣ and 1️⃣0️⃣). <a class="cite" href="https://doi.org/10.1016/S1470-2045(22)00283-2">[Lancet Oncol 2022]</a> <a class="cite" href="https://doi.org/10.1016/j.annonc.2025.05.009">[Ann Oncol 2025]</a> <a class="cite" href="https://doi.org/10.1200/JCO-26-02412">[ASCO living guideline 2026]</a>
+- ❌ **Not standard first line:** weekly dose-dense paclitaxel outside Japan, anti-PD-(L)1 antibodies, bevacizumab-free PARP combinations in HRD-negative disease (parts 5️⃣ and 🔟). <a class="cite" href="https://doi.org/10.1016/S1470-2045(22)00283-2">[Lancet Oncol 2022]</a> <a class="cite" href="https://doi.org/10.1016/j.annonc.2025.05.009">[Ann Oncol 2025]</a> <a class="cite" href="https://doi.org/10.1200/JCO-26-02412">[ASCO living guideline 2026]</a>
 - 💊 **Maintenance should start no later than 12 weeks after the last platinum cycle** (niraparib label wording). <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214876Orig1s006lbl.pdf">[FDA label 3/2026]</a>
 
 **🔑 Key insights**
@@ -250,7 +250,7 @@ sources:
 - 1️⃣ 🏆 In HRD-positive disease, olaparib + bevacizumab gave HR 0.62 for OS and 65.5% vs 48.4% alive at 5 years.
 - 2️⃣ 🧬 Benefit shows in lower-risk HRD-positive patients too — do not withhold maintenance because disease looks low-risk.
 
-## 1️⃣0️⃣ HRD-Negative or Proficient Disease — Limit Maintenance and Avoid Unproven Combinations
+## 🔟 HRD-Negative or Proficient Disease — Limit Maintenance and Avoid Unproven Combinations
 
 - 📉 **PRIMA final OS (Ann Oncol 2024; median follow-up 73.9 months):** overall HR 1.01 (95% CI 0.84–1.23); HRD HR 0.95 (95% CI 0.70–1.29); homologous-recombination-proficient HR 0.93 (95% CI 0.69–1.26); subsequent PARP inhibitor in 37.8% (overall) and 48.4% (HRD) of placebo patients. <a class="cite" href="https://doi.org/10.1016/j.annonc.2024.08.2241">[Ann Oncol 2024]</a>
   - 📊 5-year PFS 35% vs 16% in HRD; 22% vs 12% overall; MDS/AML 2.3% vs 1.6%. <a class="cite" href="https://doi.org/10.1016/j.annonc.2024.08.2241">[Ann Oncol 2024]</a>
