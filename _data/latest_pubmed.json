@@ -1,5 +1,21 @@
 [
   {
+    "pmid": "43207341",
+    "title": "Breast Cancer-Specific Survival and Mortality by Radiotherapy Sequence in Early-Stage Breast Cancer Patients Undergoing Breast-Conserving Surgery: A Population-Based Retrospective Cohort Study.",
+    "journal": "Journal of investigative surgery : the official journal of the Academy of Surgical Research",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Dong H",
+      "Liu Q",
+      "Chen L",
+      "Sun M",
+      "Hou S",
+      "Liu C",
+      "Wang J"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207341/"
+  },
+  {
     "pmid": "43206352",
     "title": "Hyperthermia therapy of the intact breast in breast cancer treatment: a scoping review of clinical experience, technology development, quality assurance, and future directions.",
     "journal": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group",
@@ -16,6 +32,18 @@
       "Curto S"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43206352/"
+  },
+  {
+    "pmid": "43191097",
+    "title": "Financial impact projection of an alternative health financing mechanism for breast cancer pharmacotherapy in Malaysia.",
+    "journal": "Journal of medical economics",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Lim JS",
+      "Lee KKC",
+      "Sellappans R"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191097/"
   },
   {
     "pmid": "43080406",
@@ -93,22 +121,6 @@
       "Luo K"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43106022/"
-  },
-  {
-    "pmid": "43072148",
-    "title": "Phosphatidylserine-mediated transcytosis enables tumor-selective penetration of nanomedicines across urine-tumor barrier for bladder cancer therapy.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Zhang P",
-      "Xiang J",
-      "Feng D",
-      "Zheng B",
-      "Shao S",
-      "Shen Y",
-      "Zhang D"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43072148/"
   },
   {
     "pmid": "43118798",
@@ -243,23 +255,5 @@
       "Zhou Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
-  },
-  {
-    "pmid": "43057494",
-    "title": "Total flavonoids from Gleditsiae Spina inhibit JAK2/STAT3-mediated PD-L1 to suppress liver cancer immune escape.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Feb 28",
-    "authors": [
-      "Yu Y",
-      "Tang Y",
-      "Jiang X",
-      "Wang H",
-      "Sun Z",
-      "Yang X",
-      "Li W",
-      "Zhang Q",
-      "Cui W"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43057494/"
   }
 ]
