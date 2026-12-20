@@ -105,24 +105,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43169019/"
   },
   {
-    "pmid": "43106022",
-    "title": "A copper(II) complex-based cuproptosis-inducing system regulating metabolism and homeostasis for antitumor therapy.",
-    "journal": "Bioactive materials",
-    "pubdate": "2027 Apr",
-    "authors": [
-      "Guo C",
-      "Zhang Y",
-      "Lin L",
-      "Chen P",
-      "Cheng X",
-      "Fang Z",
-      "Wei X",
-      "Zhu G",
-      "Luo K"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106022/"
-  },
-  {
     "pmid": "43118798",
     "title": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia using machine learning.",
     "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
@@ -137,20 +119,6 @@
       "Lahiri B"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118798/"
-  },
-  {
-    "pmid": "43067292",
-    "title": "Novel ICT-based fluorescent probes for β-galactosidase detection and imaging in ovarian cancer cells.",
-    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-    "pubdate": "2027 Mar 5",
-    "authors": [
-      "Gao J",
-      "Cao J",
-      "Liang S",
-      "Yu X",
-      "Wang L"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43067292/"
   },
   {
     "pmid": "43195557",
@@ -211,21 +179,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/"
   },
   {
-    "pmid": "43072031",
-    "title": "Au-Pd-rGO nanocomposite-based Impedimetric biosensor integrated with spiral microfluidics for hydrodynamic enrichment and detection of colorectal cancer cells.",
-    "journal": "Bioelectrochemistry (Amsterdam, Netherlands)",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Ghosh D",
-      "Jaiswal N",
-      "Har C",
-      "Mandal S",
-      "Sen S",
-      "Chanda N"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43072031/"
-  },
-  {
     "pmid": "43062005",
     "title": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis in head and neck squamous cell carcinoma: integrative bulk and single-cell transcriptomic profiling.",
     "journal": "Medical gas research",
@@ -255,5 +208,43 @@
       "Zhou Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
+  },
+  {
+    "pmid": "43103697",
+    "title": "Force-dependent cell-cell adhesion dynamics in a stochastic regime for cancer invasion.",
+    "journal": "Journal of theoretical biology",
+    "pubdate": "2027 Feb 21",
+    "authors": [
+      "Schultz SN",
+      "Katsaounis D",
+      "Sfakianakis N"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103697/"
+  },
+  {
+    "pmid": "43112757",
+    "title": "Metabolomics of HPV infection and cervical carcinogenesis: A systematic review of human studies.",
+    "journal": "Journal of pharmaceutical and biomedical analysis",
+    "pubdate": "2027 Feb 15",
+    "authors": [
+      "Fernández-Prades I",
+      "Barbas C",
+      "González-Ruiz V"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112757/"
+  },
+  {
+    "pmid": "43110742",
+    "title": "A heterovalent aptamer-guided self-reinforcing transmembrane DNA nanodevice for multiplexed cancer subtyping and cascade gene therapy.",
+    "journal": "Biosensors & bioelectronics",
+    "pubdate": "2027 Feb 15",
+    "authors": [
+      "Qin K",
+      "Zhao JY",
+      "Han Y",
+      "Ma F",
+      "Zhang CY"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110742/"
   }
 ]
