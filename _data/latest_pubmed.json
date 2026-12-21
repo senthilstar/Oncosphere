@@ -121,22 +121,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118798/"
   },
   {
-    "pmid": "43195557",
-    "title": "Optimal examined lymph node count for clinical stage I ovarian clear cell carcinoma: A retrospective cohort with population-based validation.",
-    "journal": "European journal of obstetrics & gynecology and reproductive biology: X",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Liu X",
-      "Zheng J",
-      "Zhang J",
-      "Shi X",
-      "Peng L",
-      "Wang D",
-      "Zhang G"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43195557/"
-  },
-  {
     "pmid": "43182560",
     "title": "Combined inhibition of ERRγ and Akt using DN200434 and MK2206 attenuates growth and triggers apoptosis in anaplastic thyroid cancer cells and 3D spheroids.",
     "journal": "Biochemistry and biophysics reports",
@@ -179,35 +163,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/"
   },
   {
-    "pmid": "43062005",
-    "title": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis in head and neck squamous cell carcinoma: integrative bulk and single-cell transcriptomic profiling.",
-    "journal": "Medical gas research",
-    "pubdate": "2027 Mar-Apr 01",
+    "pmid": "43132234",
+    "title": "Extending time to first subsequent therapy in the adjuvant treatment of high-grade serous ovarian cancer.",
+    "journal": "Journal of theoretical biology",
+    "pubdate": "2027 Feb 21",
     "authors": [
-      "Li C",
-      "Chen Y",
-      "Xu L",
-      "Gong Z",
-      "Ni Y"
+      "Koprinski C",
+      "McLoughlin K",
+      "Merritt MA",
+      "Kim PS"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43062005/"
-  },
-  {
-    "pmid": "43061995",
-    "title": "Hydrogen sulfide in colorectal cancer: mechanisms, roles, and therapeutic potential.",
-    "journal": "Medical gas research",
-    "pubdate": "2027 Mar-Apr 01",
-    "authors": [
-      "Li HT",
-      "Chen Y",
-      "Hua JQ",
-      "Jiang ZY",
-      "Xu YT",
-      "Fu XY",
-      "Li SW",
-      "Zhou Y"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43061995/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132234/"
   },
   {
     "pmid": "43103697",
@@ -222,18 +188,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43103697/"
   },
   {
-    "pmid": "43112757",
-    "title": "Metabolomics of HPV infection and cervical carcinogenesis: A systematic review of human studies.",
-    "journal": "Journal of pharmaceutical and biomedical analysis",
-    "pubdate": "2027 Feb 15",
-    "authors": [
-      "Fernández-Prades I",
-      "Barbas C",
-      "González-Ruiz V"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43112757/"
-  },
-  {
     "pmid": "43110742",
     "title": "A heterovalent aptamer-guided self-reinforcing transmembrane DNA nanodevice for multiplexed cancer subtyping and cascade gene therapy.",
     "journal": "Biosensors & bioelectronics",
@@ -246,5 +200,53 @@
       "Zhang CY"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43110742/"
+  },
+  {
+    "pmid": "43085117",
+    "title": "Activatable iron-doped silver indium zinc sulfide quantum dot fluorescent probe combined with rolling circle amplification for cancer cell imaging and treatment evaluation.",
+    "journal": "Biosensors & bioelectronics",
+    "pubdate": "2027 Feb 15",
+    "authors": [
+      "Ding K",
+      "Wang X",
+      "Wang Y",
+      "Zhou Y",
+      "Huo X",
+      "Zhou T",
+      "Wang F",
+      "Zhang Z"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43085117/"
+  },
+  {
+    "pmid": "43068716",
+    "title": "Dynamic interplay between RNA-binding proteins and non-coding RNAs in glioma.",
+    "journal": "Gene",
+    "pubdate": "2027 Feb 10",
+    "authors": [
+      "Satapathy SK",
+      "S M",
+      "Biswal SR",
+      "Srinivasan M",
+      "Kumar S"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43068716/"
+  },
+  {
+    "pmid": "43197980",
+    "title": "Stroke and Survival Outcomes in Patients With Lymphoma: A Nationwide Population-Based Cohort Study.",
+    "journal": "Neurology",
+    "pubdate": "2027 Feb 9",
+    "authors": [
+      "Kang D",
+      "Kang H",
+      "Park J",
+      "Yoon SE",
+      "Kim WS",
+      "Shin DW",
+      "Seo WK",
+      "Kim SJ"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197980/"
   }
 ]
