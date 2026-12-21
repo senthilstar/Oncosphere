@@ -240,6 +240,16 @@ topics:
       - https://pmc.ncbi.nlm.nih.gov/articles/PMC12365545/
       - https://pubmed.ncbi.nlm.nih.gov/42240984/
       - https://www.ema.europa.eu/en/medicines/human/EPAR/hetronifly
+  - slug: epcore-dlbcl-4-epcoritamab-lenalidomide-vs-r-gemox
+    topic: "Epcoritamab plus lenalidomide vs R-GemOx in transplant- and CAR T-ineligible relapsed/refractory DLBCL — EPCORE DLBCL-4 phase 3 (ASH 2026)"
+    date_added: '2026-12-21'
+    page: /epcoritamab-lenalidomide-vs-r-gemox-relapsed-dlbcl-epcore-dlbcl-4/
+    signal: "Among the most-shared haematology results of the ASH 2026 week in the X search (bispecific antibody beating chemoimmunotherapy in 2L DLBCL); site's new first-line DLBCL page is among recently built areas; no prior dedicated page"
+    primary_sources:
+      - https://clinicaltrials.gov/study/NCT06508658
+      - https://www.onclive.com/view/epcore-dlbcl-4-epcoritamab-plus-lenalidomide-improves-pfs-and-crs-in-r-r-dlbcl
+      - https://www.medpagetoday.com/meetingcoverage/ashhematology/124260
+      - https://pubmed.ncbi.nlm.nih.gov/36548927/
 
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

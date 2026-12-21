@@ -13,8 +13,9 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 - [First-line systemic therapy](#first-line) · [Lung](#lung) · [Breast](#breast) · [GI](#gi) · [Bladder / GU](#bladder) · [Myeloma](#myeloma) · [Sarcoma](#sarcoma) · [Immunotherapy — dostarlimab](#immuno) · [Trial briefs](#trial-briefs) · [FDA approvals](#fda) · [Conferences](#conferences) · [What changed this week](#this-week)
 
 ## Recent updates {#this-week}
-A selection of recent articles and regulatory updates, current to 17 Dec 2026.
+A selection of recent articles and regulatory updates, current to 21 Dec 2026.
 
+- [Epcoritamab + lenalidomide vs R-GemOx in relapsed DLBCL (EPCORE DLBCL-4)]({{ '/epcoritamab-lenalidomide-vs-r-gemox-relapsed-dlbcl-epcore-dlbcl-4/' | relative_url }}) — transplant/CAR T-ineligible patients: PFS HR 0.40, 8-month PFS 54.8% vs 27.8%, complete response 51.4% vs 28.3%; OS immature (HR 0.998), more infections.
 - [Serplulimab vs atezolizumab in ES-SCLC (ASTRIDE)]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }}) — US bridging trial: median OS 12.4 vs 10.2 months (HR 0.82, descriptive) and 24-month OS 32.2% vs 17.6%, consistent with ASTRUM-005.
 - [Adjuvant osimertinib after resection (ADAURA)]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }}) — 5-year OS 88% vs 78% and exploratory 8-year OS 79% vs 64% in EGFR-mutated stage IB–IIIA NSCLC.
 - [First-line classical Hodgkin lymphoma]({{ '/first-line/classical-hodgkin-lymphoma/' | relative_url }}) — Early favourable 2× ABVD + 20 Gy (HD10), early unfavourable 2 + 2 ± PET4-guided RT (HD17); advanced stage III–IV N-AVD (S1826 2-yr PFS 92% vs 83%, HR 0.45; ≥60 89% vs 64%, HR 0.24), alternatives BV-AVD (ECHELON-1 OS HR 0.59), PET-adapted ABVD (RATHL) or PET-guided BrECADD (HD21); relapse: ASCT ± BV consolidation (AETHERA), PD-1 blockade; India access.
@@ -116,6 +117,7 @@ A selection of recent articles and regulatory updates, current to 17 Dec 2026.
 - [New 5 Nov 2026: organ-preservation pathway illustration]({{ '/dostarlimab-organ-preservation-pathway/' | relative_url }})
 
 ## Trial briefs {#trial-briefs}
+- [New 21 Dec 2026: epcoritamab + lenalidomide vs R-GemOx in relapsed DLBCL — EPCORE DLBCL-4]({{ '/epcoritamab-lenalidomide-vs-r-gemox-relapsed-dlbcl-epcore-dlbcl-4/' | relative_url }})
 - [New 16 Dec 2026: serplulimab vs atezolizumab in extensive-stage SCLC — ASTRIDE bridging trial]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }})
 - [New 14 Dec 2026: adjuvant osimertinib in resected EGFR-mutated NSCLC — ADAURA 5- and 8-year survival]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }})
 - [New 11 Dec 2026: ROS1-positive NSCLC after a prior ROS1 inhibitor — zidesamtinib (ARROS-1)]({{ '/zidesamtinib-ros1-positive-nsclc-after-prior-tki-arros-1/' | relative_url }})
