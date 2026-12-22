@@ -1,5 +1,23 @@
 [
   {
+    "pmid": "43219345",
+    "title": "Optimized protocol of percutaneous radiofrequency ablation for patients with sub-cardiac colorectal liver metastases: a prospective cohort study.",
+    "journal": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Zhou LP",
+      "Zhang ZY",
+      "Wang S",
+      "Wu W",
+      "Wu H",
+      "Tang HW",
+      "Yan K",
+      "Wu JY",
+      "Yang W"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219345/"
+  },
+  {
     "pmid": "43207341",
     "title": "Breast Cancer-Specific Survival and Mortality by Radiotherapy Sequence in Early-Stage Breast Cancer Patients Undergoing Breast-Conserving Surgery: A Population-Based Retrospective Cohort Study.",
     "journal": "Journal of investigative surgery : the official journal of the Academy of Surgical Research",
@@ -105,6 +123,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43169019/"
   },
   {
+    "pmid": "43219707",
+    "title": "Exosome-mediated delivery of microRNA-7 reduces EGFR expression and enhances cisplatin response in cervical cancer.",
+    "journal": "Molecular therapy. Oncology",
+    "pubdate": "2027 Mar 18",
+    "authors": [
+      "Payne G",
+      "Roy M",
+      "Schlumbrecht M",
+      "Deo S",
+      "Yang YP",
+      "Daunert S"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219707/"
+  },
+  {
     "pmid": "43118798",
     "title": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia using machine learning.",
     "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
@@ -119,6 +152,45 @@
       "Lahiri B"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118798/"
+  },
+  {
+    "pmid": "43219528",
+    "title": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study.",
+    "journal": "The Lancet regional health. Europe",
+    "pubdate": "2027 Mar",
+    "authors": [
+      "Smith JG",
+      "Lyon AI",
+      "Konstantinou K",
+      "Linnér E",
+      "Martinsson A",
+      "Bollano E",
+      "Pilebro B",
+      "Kanduri N",
+      "Lundberg CE",
+      "Lindgren M",
+      "Mokhtari A",
+      "Jeppsson A",
+      "Nordanstig J",
+      "Onerup A",
+      "Thunström EÖ",
+      "Mandalenakis Z",
+      "Holmqvist AS",
+      "Sjöland H",
+      "Dellgren G",
+      "Karason K",
+      "Smith ML",
+      "Braun O",
+      "Borén J",
+      "Gidlöf O",
+      "Basic C",
+      "Hjalmarsson C",
+      "Adiels M",
+      "Andersson C",
+      "Pivodic A",
+      "Rosengren A"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219528/"
   },
   {
     "pmid": "43182560",
@@ -188,65 +260,13 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43103697/"
   },
   {
-    "pmid": "43110742",
-    "title": "A heterovalent aptamer-guided self-reinforcing transmembrane DNA nanodevice for multiplexed cancer subtyping and cascade gene therapy.",
-    "journal": "Biosensors & bioelectronics",
+    "pmid": "43186545",
+    "title": "Artificial intelligence and Raman spectroscopy for non-invasive skin cancer diagnosis: A systematic review, reproducibility roadmap, and the case for physics-informed synthetic data.",
+    "journal": "Computer methods and programs in biomedicine",
     "pubdate": "2027 Feb 15",
     "authors": [
-      "Qin K",
-      "Zhao JY",
-      "Han Y",
-      "Ma F",
-      "Zhang CY"
+      "Chu DH"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43110742/"
-  },
-  {
-    "pmid": "43085117",
-    "title": "Activatable iron-doped silver indium zinc sulfide quantum dot fluorescent probe combined with rolling circle amplification for cancer cell imaging and treatment evaluation.",
-    "journal": "Biosensors & bioelectronics",
-    "pubdate": "2027 Feb 15",
-    "authors": [
-      "Ding K",
-      "Wang X",
-      "Wang Y",
-      "Zhou Y",
-      "Huo X",
-      "Zhou T",
-      "Wang F",
-      "Zhang Z"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43085117/"
-  },
-  {
-    "pmid": "43068716",
-    "title": "Dynamic interplay between RNA-binding proteins and non-coding RNAs in glioma.",
-    "journal": "Gene",
-    "pubdate": "2027 Feb 10",
-    "authors": [
-      "Satapathy SK",
-      "S M",
-      "Biswal SR",
-      "Srinivasan M",
-      "Kumar S"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43068716/"
-  },
-  {
-    "pmid": "43197980",
-    "title": "Stroke and Survival Outcomes in Patients With Lymphoma: A Nationwide Population-Based Cohort Study.",
-    "journal": "Neurology",
-    "pubdate": "2027 Feb 9",
-    "authors": [
-      "Kang D",
-      "Kang H",
-      "Park J",
-      "Yoon SE",
-      "Kim WS",
-      "Shin DW",
-      "Seo WK",
-      "Kim SJ"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43197980/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186545/"
   }
 ]
