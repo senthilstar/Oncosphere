@@ -1,5 +1,36 @@
 [
   {
+    "pmid": "43227208",
+    "title": "METTL3-mediated NEK2 m(6)A modification enhances epithelial-mesenchymal transition in colorectal cancer cells.",
+    "journal": "Epigenetics",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Cheng M",
+      "Zhan X",
+      "Wang S",
+      "Li Y"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227208/"
+  },
+  {
+    "pmid": "43224658",
+    "title": "Loss of p27(Kip1) causes metabolic reprogramming and is sufficient to induce a Warburg effect and glutamine addiction in untransformed cells.",
+    "journal": "Cell cycle (Georgetown, Tex.)",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Rolland L",
+      "Mitri E",
+      "Dozier C",
+      "Aguirrebengoa M",
+      "Nemazanyy I",
+      "Joffre C",
+      "Sarry JE",
+      "Hatzoglou A",
+      "Besson A"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224658/"
+  },
+  {
     "pmid": "43219345",
     "title": "Optimized protocol of percutaneous radiofrequency ablation for patients with sub-cardiac colorectal liver metastases: a prospective cohort study.",
     "journal": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group",
@@ -193,6 +224,23 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219528/"
   },
   {
+    "pmid": "43205095",
+    "title": "Development and feasibility testing of the electronic pediatric nausea assessment tool (PeNAT app).",
+    "journal": "International journal of medical informatics",
+    "pubdate": "2027 Mar 1",
+    "authors": [
+      "Baggott C",
+      "Eliasen A",
+      "Hondonga T",
+      "Biton J",
+      "Nanthakumaran B",
+      "Berry A",
+      "Krogh NS",
+      "Dupuis LL"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205095/"
+  },
+  {
     "pmid": "43182560",
     "title": "Combined inhibition of ERRγ and Akt using DN200434 and MK2206 attenuates growth and triggers apoptosis in anaplastic thyroid cancer cells and 3D spheroids.",
     "journal": "Biochemistry and biophysics reports",
@@ -233,40 +281,5 @@
       "Dienstmann R"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/"
-  },
-  {
-    "pmid": "43132234",
-    "title": "Extending time to first subsequent therapy in the adjuvant treatment of high-grade serous ovarian cancer.",
-    "journal": "Journal of theoretical biology",
-    "pubdate": "2027 Feb 21",
-    "authors": [
-      "Koprinski C",
-      "McLoughlin K",
-      "Merritt MA",
-      "Kim PS"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43132234/"
-  },
-  {
-    "pmid": "43103697",
-    "title": "Force-dependent cell-cell adhesion dynamics in a stochastic regime for cancer invasion.",
-    "journal": "Journal of theoretical biology",
-    "pubdate": "2027 Feb 21",
-    "authors": [
-      "Schultz SN",
-      "Katsaounis D",
-      "Sfakianakis N"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43103697/"
-  },
-  {
-    "pmid": "43186545",
-    "title": "Artificial intelligence and Raman spectroscopy for non-invasive skin cancer diagnosis: A systematic review, reproducibility roadmap, and the case for physics-informed synthetic data.",
-    "journal": "Computer methods and programs in biomedicine",
-    "pubdate": "2027 Feb 15",
-    "authors": [
-      "Chu DH"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186545/"
   }
 ]
