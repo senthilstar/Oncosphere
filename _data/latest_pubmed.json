@@ -95,19 +95,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191097/"
   },
   {
-    "pmid": "43080406",
-    "title": "Breast cancer cell motility speed measurement using in vitro assays: a systematic scoping review of current knowledge.",
-    "journal": "In vitro models",
-    "pubdate": "2027 Dec",
-    "authors": [
-      "Maran MM",
-      "Shelling AN",
-      "Wu Z",
-      "Laking G"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43080406/"
-  },
-  {
     "pmid": "43190182",
     "title": "Prospective Multicenter Study of Concurrent Double Stenting Using Endoscopic Ultrasound-Guided Hepaticogastrostomy for Combined Gastric Outlet and Biliary Obstructions (SPIRITS Study).",
     "journal": "DEN open",
@@ -185,6 +172,77 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118798/"
   },
   {
+    "pmid": "43172529",
+    "title": "Integrated gut microbiome and metabolome analyses reveal that Buzhong Tiaogan decoction attenuates colorectal liver metastasis via the Gut-Liver axis in mice.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Mar 2",
+    "authors": [
+      "Li N",
+      "Ma X",
+      "Wang Z",
+      "Fan D",
+      "Li J",
+      "Jin S",
+      "Wang X",
+      "Hao S"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172529/"
+  },
+  {
+    "pmid": "43143161",
+    "title": "Tannin-rich medicinal plants in supportive cancer care: From traditional medicine to evidence-based symptom management.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Mar 2",
+    "authors": [
+      "Sweilam SH",
+      "El-Gindi O",
+      "Noman AM",
+      "Sultan MT",
+      "Salkini MA",
+      "Osman W",
+      "Ashour A",
+      "Hagag RS"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143161/"
+  },
+  {
+    "pmid": "43132285",
+    "title": "Multi-omic dissection of the rare herb Corydalis tomentella Franch reveals anti-CRC activity linked to the EGR1/PTEN/AKT pathway.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Mar 2",
+    "authors": [
+      "Liu L",
+      "Tian T",
+      "Wang H",
+      "Zhuo W",
+      "Qi J",
+      "Wang Y",
+      "Chen Z",
+      "Lu S",
+      "Li L",
+      "Nian W",
+      "Meng D",
+      "Ren F"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132285/"
+  },
+  {
+    "pmid": "43126451",
+    "title": "Integrated multi-omics and serum chemical profiling reveal representative bioactive constituents and glutathione-centered redox disruption underlying the anti-colorectal cancer effects of Kang'ai ping Pills.",
+    "journal": "Journal of ethnopharmacology",
+    "pubdate": "2027 Mar 2",
+    "authors": [
+      "Li XY",
+      "Li Z",
+      "Huang L",
+      "Yang ZW",
+      "Wang ZY",
+      "Wu YC",
+      "Li HJ"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126451/"
+  },
+  {
     "pmid": "43219528",
     "title": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study.",
     "journal": "The Lancet regional health. Europe",
@@ -222,64 +280,5 @@
       "Rosengren A"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219528/"
-  },
-  {
-    "pmid": "43205095",
-    "title": "Development and feasibility testing of the electronic pediatric nausea assessment tool (PeNAT app).",
-    "journal": "International journal of medical informatics",
-    "pubdate": "2027 Mar 1",
-    "authors": [
-      "Baggott C",
-      "Eliasen A",
-      "Hondonga T",
-      "Biton J",
-      "Nanthakumaran B",
-      "Berry A",
-      "Krogh NS",
-      "Dupuis LL"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205095/"
-  },
-  {
-    "pmid": "43182560",
-    "title": "Combined inhibition of ERRγ and Akt using DN200434 and MK2206 attenuates growth and triggers apoptosis in anaplastic thyroid cancer cells and 3D spheroids.",
-    "journal": "Biochemistry and biophysics reports",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Gulwani D",
-      "Upadhyay P",
-      "Rastogi S",
-      "Agarwal S",
-      "Singh CA",
-      "Jeon YH",
-      "Lee IK",
-      "Jeon JH",
-      "Singh TD"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43182560/"
-  },
-  {
-    "pmid": "43157126",
-    "title": "Timely broad genomic profiling is associated with increased delivery of matched therapy in advanced NSCLC: a nationwide real-world study from Brazil.",
-    "journal": "Lancet regional health. Americas",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Araújo BJ",
-      "Paes RD",
-      "Negrete CL",
-      "Correa NP",
-      "Koyama FC",
-      "Vieira de Assis J",
-      "de Bustamante Fernandes C",
-      "Mathias C",
-      "Laloni MT",
-      "Zimmer Gelatti AC",
-      "Montella T",
-      "Ferreira CG",
-      "William WN Jr",
-      "de Castro Junior G",
-      "Dienstmann R"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/"
   }
 ]
