@@ -1,5 +1,22 @@
 [
   {
+    "pmid": "43237542",
+    "title": "Productivity loss associated with breast and gynecologic cancers in Asia-Pacific settings.",
+    "journal": "Journal of medical economics",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Gokhale S",
+      "Siddiqui AH",
+      "Meiwald A",
+      "Fox A",
+      "Ihm SY",
+      "Hsu D",
+      "van Bavel J",
+      "Gambhir M"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237542/"
+  },
+  {
     "pmid": "43227208",
     "title": "METTL3-mediated NEK2 m(6)A modification enhances epithelial-mesenchymal transition in colorectal cancer cells.",
     "journal": "Epigenetics",
@@ -241,44 +258,5 @@
       "Li HJ"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43126451/"
-  },
-  {
-    "pmid": "43219528",
-    "title": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study.",
-    "journal": "The Lancet regional health. Europe",
-    "pubdate": "2027 Mar",
-    "authors": [
-      "Smith JG",
-      "Lyon AI",
-      "Konstantinou K",
-      "Linnér E",
-      "Martinsson A",
-      "Bollano E",
-      "Pilebro B",
-      "Kanduri N",
-      "Lundberg CE",
-      "Lindgren M",
-      "Mokhtari A",
-      "Jeppsson A",
-      "Nordanstig J",
-      "Onerup A",
-      "Thunström EÖ",
-      "Mandalenakis Z",
-      "Holmqvist AS",
-      "Sjöland H",
-      "Dellgren G",
-      "Karason K",
-      "Smith ML",
-      "Braun O",
-      "Borén J",
-      "Gidlöf O",
-      "Basic C",
-      "Hjalmarsson C",
-      "Adiels M",
-      "Andersson C",
-      "Pivodic A",
-      "Rosengren A"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43219528/"
   }
 ]
