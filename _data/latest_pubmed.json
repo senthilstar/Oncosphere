@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43241489",
+    "title": "Ferroptosis-inducing liposomes for synergistic glioma therapy by H(2)O(2) homeostasis disruption and oxidative stress amplification.",
+    "journal": "Drug delivery",
+    "pubdate": "2027 Dec 31",
+    "authors": [
+      "Zhang X",
+      "Wang Y",
+      "Zhang Y"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241489/"
+  },
+  {
     "pmid": "43237542",
     "title": "Productivity loss associated with breast and gynecologic cancers in Asia-Pacific settings.",
     "journal": "Journal of medical economics",
@@ -242,21 +254,5 @@
       "Ren F"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43132285/"
-  },
-  {
-    "pmid": "43126451",
-    "title": "Integrated multi-omics and serum chemical profiling reveal representative bioactive constituents and glutathione-centered redox disruption underlying the anti-colorectal cancer effects of Kang'ai ping Pills.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Mar 2",
-    "authors": [
-      "Li XY",
-      "Li Z",
-      "Huang L",
-      "Yang ZW",
-      "Wang ZY",
-      "Wu YC",
-      "Li HJ"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126451/"
   }
 ]
