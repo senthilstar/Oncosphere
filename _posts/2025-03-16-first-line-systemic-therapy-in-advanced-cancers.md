@@ -49,6 +49,7 @@ Choosing the right first-line systemic therapy is crucial in managing advanced c
 | [Classical Hodgkin lymphoma](#chl) | Histology subtype, EBV, PET-CT stage, early favourable/unfavourable risk factors, HIV |
 | [Follicular lymphoma](#fl) | WHO5/ICC grade, FLBCL (3B), PET-CT stage, FLIPI/FLIPI2/PRIMA-PI, GELF tumour burden, HBV |
 | [Mesothelioma](#meso) | Tissue diagnosis (BAP1/MTAP), epithelioid vs nonepithelioid subtype, IASLC 8th TNM, resectability |
+| [Soft-tissue sarcoma](#sts) | Core biopsy and subtype, localised surgery ± RT, doxorubicin first line, histology-directed leiomyosarcoma and angiosarcoma choices |
 | [Diffuse large B-cell lymphoma](#dlbcl) | CD20, Hans COO (CD10/BCL6/MUM1), MYC/BCL2/BCL6 FISH, PET-CT, CNS-IPI, HBV/HIV/HCV |
 | Any solid tumour | MMR/MSI, TMB, NTRK — tissue-agnostic options |
 
@@ -109,6 +110,11 @@ Each cancer now has its own page — click a name, or see [all first-line princi
 ### [Mesothelioma]({{ '/first-line/mesothelioma/' | relative_url }}) {#meso}
 - Confirm tissue diagnosis, subtype and stage; effusion control without routine tract RT; do not use routine extended pleurectomy/decortication (MARS 2 median survival 19.3 vs 24.8 mo).
 - Unresectable first line → nivolumab + ipilimumab (CheckMate 743 OS HR 0.74; nonepithelioid HR 0.48 at 5 yr), pembrolizumab + platinum-pemetrexed (KEYNOTE-483 HR 0.79) or platinum-pemetrexed ± bevacizumab (MAPS HR 0.77).
+
+
+### [Soft-tissue sarcoma]({{ '/first-line/soft-tissue-sarcoma/' | relative_url }}) {#sts}
+- Core biopsy and subtype before treatment; localised disease wide excision ± radiotherapy.
+- Unresectable first line → doxorubicin 75 mg/m²; doxorubicin + ifosfamide when shrinkage is the goal (EORTC 62012 ORR 26% vs 14%, PFS HR 0.74, OS HR 0.83); leiomyosarcoma → doxorubicin + trabectedin then trabectedin maintenance (LMS-04 OS 33 vs 24 mo, HR 0.65); angiosarcoma → weekly paclitaxel; age ≥60 → pazopanib non-inferior to doxorubicin (EPAZ PFS HR 1.00). Later line pazopanib (PALETTE), trabectedin or eribulin by histology; India access.
 
 ### [Follicular lymphoma]({{ '/first-line/follicular-lymphoma/' | relative_url }}) {#fl}
 - Confirm classic FL and exclude grade 3B/FLBCL and transformation; PET-CT stage and FLIPI; limited stage → RT (24 Gy over 4 Gy, FORT) ± R-CVP (TROG 99.03); asymptomatic low tumour burden → watch and wait or rituximab; high tumour burden → G/R-chemo (GALLIUM 7-yr PFS 63.4% vs 55.7%) or R² (RELEVANCE 6-yr PFS 60% vs 59%); maintenance (PRIMA); relapse → R² ± tafasitamab (inMIND HR 0.43) or epcoritamab (EPCORE FL-1 HR 0.21); 3L+ → bispecifics, CAR-T.
