@@ -251,5 +251,16 @@ topics:
       - https://www.medpagetoday.com/meetingcoverage/ashhematology/124260
       - https://pubmed.ncbi.nlm.nih.gov/36548927/
 
+  - slug: harmoni-2-ivonescimab-vs-pembrolizumab-pd-l1-nsclc
+    topic: "Ivonescimab vs pembrolizumab in first-line PD-L1-positive advanced NSCLC — HARMONi-2 phase 3, WCLC 2026 overall survival interim analysis"
+    date_added: '2026-12-28'
+    page: /ivonescimab-versus-pembrolizumab-first-line-pd-l1-nsclc-harmoni-2/
+    signal: "Late-breaking WCLC 2026 survival update of the first head-to-head phase 3 of a PD-1/VEGF bispecific against pembrolizumab (OS 30.8 vs 22.6 months, HR 0.73); lung pages are among the site's most-read; ivonescimab previously covered only for the EGFR-pretreated HARMONi complete response letter"
+    primary_sources:
+      - https://pubmed.ncbi.nlm.nih.gov/40057343/
+      - https://clinicaltrials.gov/study/NCT05499390
+      - https://www.eurekalert.org/news-releases/1142920
+      - https://www.mims.com/thailand/news-updates/topic/ivonescimab-boosts-os-in-pd-l1-positive-advanced-nsclc-
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

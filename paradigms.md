@@ -73,6 +73,7 @@ A selection of recent articles and regulatory updates, current to 21 Dec 2026.
 - [First-line systemic therapy in advanced cancers]({{ '/first-line-systemic-therapy-in-advanced-cancers/' | relative_url }})
 
 ## Lung {#lung}
+- [New 28 Dec 2026: ivonescimab vs pembrolizumab in first-line PD-L1-positive NSCLC — HARMONi-2 survival update]({{ '/ivonescimab-versus-pembrolizumab-first-line-pd-l1-nsclc-harmoni-2/' | relative_url }})
 - [New 16 Dec 2026: serplulimab vs atezolizumab in extensive-stage SCLC — ASTRIDE bridging trial]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }})
 - [New 14 Dec 2026: adjuvant osimertinib in resected EGFR-mutated NSCLC — ADAURA 5- and 8-year survival]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }})
 - [New 11 Dec 2026: first-line metastatic NSCLC by driver and histology]({{ '/first-line/metastatic-nsclc-by-driver/' | relative_url }})
