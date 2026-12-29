@@ -124,6 +124,44 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191097/"
   },
   {
+    "pmid": "43249279",
+    "title": "Nodules with malignant-suspicious baseline morphology in severe pulmonary emphysema are frequently classified as benign during follow-up.",
+    "journal": "European journal of radiology open",
+    "pubdate": "2027 Jun",
+    "authors": [
+      "Nam Y",
+      "Cho HR",
+      "Ko NG",
+      "Shin B",
+      "Hwang I",
+      "Jung KJ",
+      "Lee HY",
+      "Hong P",
+      "Lee KS"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249279/"
+  },
+  {
+    "pmid": "43248937",
+    "title": "Development and usability evaluation of RAI decisions: Web-based patient decision aid for radioactive iodine treatment among intermediate risk thyroid cancer survivors.",
+    "journal": "PEC innovation",
+    "pubdate": "2027 Jun",
+    "authors": [
+      "Carr AL",
+      "Jonklaas J",
+      "Taylor KL",
+      "Gandhi D",
+      "Inbar-Albo L",
+      "Moclair R",
+      "Pocchia J",
+      "Farrell D",
+      "Giguere J",
+      "Orozco R",
+      "Graves KD"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43248937/"
+  },
+  {
     "pmid": "43190182",
     "title": "Prospective Multicenter Study of Concurrent Double Stenting Using Endoscopic Ultrasound-Guided Hepaticogastrostomy for Combined Gastric Outlet and Biliary Obstructions (SPIRITS Study).",
     "journal": "DEN open",
@@ -185,22 +223,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43219707/"
   },
   {
-    "pmid": "43118798",
-    "title": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia using machine learning.",
-    "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
-    "pubdate": "2027 Mar 5",
-    "authors": [
-      "Talukdar PJ",
-      "Banerjee S",
-      "Das SK",
-      "Pal M",
-      "Paul RR",
-      "Lahiri P",
-      "Lahiri B"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43118798/"
-  },
-  {
     "pmid": "43172529",
     "title": "Integrated gut microbiome and metabolome analyses reveal that Buzhong Tiaogan decoction attenuates colorectal liver metastasis via the Gut-Liver axis in mice.",
     "journal": "Journal of ethnopharmacology",
@@ -233,26 +255,5 @@
       "Hagag RS"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43143161/"
-  },
-  {
-    "pmid": "43132285",
-    "title": "Multi-omic dissection of the rare herb Corydalis tomentella Franch reveals anti-CRC activity linked to the EGR1/PTEN/AKT pathway.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Mar 2",
-    "authors": [
-      "Liu L",
-      "Tian T",
-      "Wang H",
-      "Zhuo W",
-      "Qi J",
-      "Wang Y",
-      "Chen Z",
-      "Lu S",
-      "Li L",
-      "Nian W",
-      "Meng D",
-      "Ren F"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43132285/"
   }
 ]
