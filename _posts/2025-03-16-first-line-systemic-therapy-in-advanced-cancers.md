@@ -50,6 +50,7 @@ Choosing the right first-line systemic therapy is crucial in managing advanced c
 | [Follicular lymphoma](#fl) | WHO5/ICC grade, FLBCL (3B), PET-CT stage, FLIPI/FLIPI2/PRIMA-PI, GELF tumour burden, HBV |
 | [Mesothelioma](#meso) | Tissue diagnosis (BAP1/MTAP), epithelioid vs nonepithelioid subtype, IASLC 8th TNM, resectability |
 | [Soft-tissue sarcoma](#sts) | Core biopsy and subtype, localised surgery ± RT, doxorubicin first line, histology-directed leiomyosarcoma and angiosarcoma choices |
+| [Advanced oesophageal squamous cell carcinoma](#escc) | Squamous vs adenocarcinoma, curability, PD-L1 TPS/CPS/TAP, prior immunotherapy, dysphagia and nutrition |
 | [Diffuse large B-cell lymphoma](#dlbcl) | CD20, Hans COO (CD10/BCL6/MUM1), MYC/BCL2/BCL6 FISH, PET-CT, CNS-IPI, HBV/HIV/HCV |
 | Any solid tumour | MMR/MSI, TMB, NTRK — tissue-agnostic options |
 
@@ -111,6 +112,10 @@ Each cancer now has its own page — click a name, or see [all first-line princi
 - Confirm tissue diagnosis, subtype and stage; effusion control without routine tract RT; do not use routine extended pleurectomy/decortication (MARS 2 median survival 19.3 vs 24.8 mo).
 - Unresectable first line → nivolumab + ipilimumab (CheckMate 743 OS HR 0.74; nonepithelioid HR 0.48 at 5 yr), pembrolizumab + platinum-pemetrexed (KEYNOTE-483 HR 0.79) or platinum-pemetrexed ± bevacizumab (MAPS HR 0.77).
 
+
+### [Advanced oesophageal squamous cell carcinoma]({{ '/first-line/advanced-oesophageal-squamous-cell-carcinoma/' | relative_url }}) {#escc}
+- Confirm ESCC and exclude curative options; test PD-L1 and record the scoring system.
+- PD-L1-positive → PD-1 inhibitor + platinum doublet (CheckMate 648 OS 15.4 vs 9.1 mo, HR 0.54, in tumour-cell PD-L1 ≥1%) or nivolumab + ipilimumab; PD-L1-negative → platinum doublet. Progression → PD-1 inhibitor if immunotherapy-naive, otherwise another class of chemotherapy.
 
 ### [Soft-tissue sarcoma]({{ '/first-line/soft-tissue-sarcoma/' | relative_url }}) {#sts}
 - Core biopsy and subtype before treatment; localised disease wide excision ± radiotherapy.
