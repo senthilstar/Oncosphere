@@ -262,5 +262,16 @@ topics:
       - https://www.eurekalert.org/news-releases/1142920
       - https://www.mims.com/thailand/news-updates/topic/ivonescimab-boosts-os-in-pd-l1-positive-advanced-nsclc-
 
+  - slug: germline-egfr-t790m-inherited-lung-cancer-risk
+    topic: "Inherited EGFR T790M and lung cancer risk — Science 2026 population study, distinguishing germline predisposition from acquired resistance"
+    date_added: '2026-12-30'
+    page: /germline-egfr-t790m-inherited-lung-cancer-risk/
+    signal: "Science 2026 population study linking inherited EGFR T790M to lung cancer; lung pages are among the site's most-read; no prior dedicated page on inherited EGFR predisposition"
+    primary_sources:
+      - https://pubmed.ncbi.nlm.nih.gov/42752144/
+      - https://pubmed.ncbi.nlm.nih.gov/37579253/
+      - https://pubmed.ncbi.nlm.nih.gov/38866326/
+      - https://clinicaltrials.gov/study/NCT05587439
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"

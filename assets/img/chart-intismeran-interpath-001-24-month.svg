@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc"><title id="title">INTerpath-001: outcomes at 24 months</title><desc id="desc">Comparison of intismeran plus pembrolizumab with placebo plus pembrolizumab after complete resection of stage IIB to IV cutaneous melanoma.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}</style><rect width="1200" height="650" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="45" y="55" font-size="32" font-weight="700">INTerpath-001: adjuvant treatment in resected melanoma</text>
+<text x="45" y="90" font-size="21" font-weight="400">Phase 3 · 1,137 patients · median follow-up 24.6 months</text>
+<rect x="45" y="112" width="24" height="24" fill="#126f70"/>
+<rect x="440" y="112" width="24" height="24" fill="#a86b3b"/>
+<text x="80" y="132" font-size="20" font-weight="400">Intismeran + pembrolizumab</text>
+<text x="475" y="132" font-size="20" font-weight="400">Placebo + pembrolizumab</text>
+<rect x="25" y="162" width="1150" height="200" rx="14" fill="#fff" stroke="#d8e5e2"/>
+<text x="50" y="198" font-size="25" font-weight="700">Recurrence-free survival at 24 months</text>
+<rect x="50" y="218" width="850" height="32" rx="4" fill="#edf2f1"/><rect x="50" y="218" width="698.7" height="32" rx="4" fill="#126f70"/>
+<text x="915" y="243" font-size="22" font-weight="700">82.2%</text>
+<rect x="50" y="261" width="850" height="32" rx="4" fill="#edf2f1"/><rect x="50" y="261" width="595.0" height="32" rx="4" fill="#a86b3b"/>
+<text x="915" y="286" font-size="22" font-weight="700">70.0%</text>
+<text x="50" y="334" font-size="20" font-weight="400">HR 0.58 (95% CI 0.45–0.75)  ·  Absolute difference 12.2 percentage points</text>
+<rect x="25" y="377" width="1150" height="200" rx="14" fill="#fff" stroke="#d8e5e2"/>
+<text x="50" y="413" font-size="25" font-weight="700">Distant metastasis-free survival at 24 months</text>
+<rect x="50" y="433" width="850" height="32" rx="4" fill="#edf2f1"/><rect x="50" y="433" width="752.2" height="32" rx="4" fill="#126f70"/>
+<text x="915" y="458" font-size="22" font-weight="700">88.5%</text>
+<rect x="50" y="476" width="850" height="32" rx="4" fill="#edf2f1"/><rect x="50" y="476" width="681.7" height="32" rx="4" fill="#a86b3b"/>
+<text x="915" y="501" font-size="22" font-weight="700">80.2%</text>
+<text x="50" y="549" font-size="20" font-weight="400">HR 0.62 (95% CI 0.45–0.85)  ·  Absolute difference 8.3 percentage points</text>
+<text x="45" y="610" font-size="18" font-weight="400">Bars range from 0% to 100%. Overall survival was immature.</text>
+<text x="45" y="636" font-size="17" font-weight="400">Sources: Long et al., N Engl J Med 2026 (PMID 43013837); Merck and Moderna, 22 Dec 2026. Original chart by Oncosphere.</text>
+</svg>

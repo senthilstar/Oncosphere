@@ -13,8 +13,9 @@ Concise trial reviews, treatment pathways and regulatory updates, with context f
 - [First-line systemic therapy](#first-line) · [Lung](#lung) · [Breast](#breast) · [GI](#gi) · [Bladder / GU](#bladder) · [Myeloma](#myeloma) · [Sarcoma](#sarcoma) · [Immunotherapy — dostarlimab](#immuno) · [Trial briefs](#trial-briefs) · [FDA approvals](#fda) · [Conferences](#conferences) · [What changed this week](#this-week)
 
 ## Recent updates {#this-week}
-A selection of recent articles and regulatory updates, current to 21 Dec 2026.
+A selection of recent articles and regulatory updates, current to 30 Dec 2026.
 
+- [Inherited EGFR T790M and lung cancer risk]({{ '/germline-egfr-t790m-inherited-lung-cancer-risk/' | relative_url }}) — 2026 population study: odds ratio 25.18; distinguishing germline variants from acquired resistance, testing relatives and surveillance.
 - [Epcoritamab + lenalidomide vs R-GemOx in relapsed DLBCL (EPCORE DLBCL-4)]({{ '/epcoritamab-lenalidomide-vs-r-gemox-relapsed-dlbcl-epcore-dlbcl-4/' | relative_url }}) — transplant/CAR T-ineligible patients: PFS HR 0.40, 8-month PFS 54.8% vs 27.8%, complete response 51.4% vs 28.3%; OS immature (HR 0.998), more infections.
 - [Serplulimab vs atezolizumab in ES-SCLC (ASTRIDE)]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }}) — US bridging trial: median OS 12.4 vs 10.2 months (HR 0.82, descriptive) and 24-month OS 32.2% vs 17.6%, consistent with ASTRUM-005.
 - [Adjuvant osimertinib after resection (ADAURA)]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }}) — 5-year OS 88% vs 78% and exploratory 8-year OS 79% vs 64% in EGFR-mutated stage IB–IIIA NSCLC.
@@ -74,6 +75,7 @@ A selection of recent articles and regulatory updates, current to 21 Dec 2026.
 - [First-line systemic therapy in advanced cancers]({{ '/first-line-systemic-therapy-in-advanced-cancers/' | relative_url }})
 
 ## Lung {#lung}
+- [New 30 Dec 2026: inherited EGFR T790M and lung cancer risk — germline predisposition versus acquired resistance]({{ '/germline-egfr-t790m-inherited-lung-cancer-risk/' | relative_url }})
 - [New 28 Dec 2026: ivonescimab vs pembrolizumab in first-line PD-L1-positive NSCLC — HARMONi-2 survival update]({{ '/ivonescimab-versus-pembrolizumab-first-line-pd-l1-nsclc-harmoni-2/' | relative_url }})
 - [New 16 Dec 2026: serplulimab vs atezolizumab in extensive-stage SCLC — ASTRIDE bridging trial]({{ '/serplulimab-vs-atezolizumab-extensive-stage-sclc-astride/' | relative_url }})
 - [New 14 Dec 2026: adjuvant osimertinib in resected EGFR-mutated NSCLC — ADAURA 5- and 8-year survival]({{ '/adjuvant-osimertinib-resected-egfr-nsclc-adaura-eight-year-survival/' | relative_url }})

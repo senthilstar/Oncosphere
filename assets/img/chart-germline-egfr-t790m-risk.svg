@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc"><title id="title">Inherited EGFR T790M: frequency and findings in carrier families</title><desc id="desc">Carrier frequencies per 100,000 people in three populations from Science 2026, and findings among carriers in Oxnard and colleagues.</desc><style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#183c44}.h{font-size:32px;font-weight:700}.s{font-size:24px;font-weight:700}.l{font-size:20px}.b{font-size:20px;font-weight:700}.m{font-size:17px;fill:#526b70}</style><rect width="1200" height="760" fill="#f7faf9"/><rect width="1200" height="9" fill="#126f70"/>
+<text x="40" y="52" class="h">Inherited EGFR T790M and lung cancer</text>
+<text x="40" y="84" class="l">Rare variant, strong association: lung cancer odds ratio 25.18</text>
+<rect x="25" y="105" width="1150" height="270" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="55" y="140" class="s">A · Carriers per 100,000 people (calculated from reported frequencies)</text>
+<text x="55" y="169" class="l">Entire study population: 1 in 15,850</text>
+<rect x="55" y="177" width="760" height="25" rx="5" fill="#edf2f1"/>
+<rect x="55" y="177" width="95.9" height="25" rx="5" fill="#126f70"/>
+<text x="835" y="198" class="b">6.3 per 100,000</text>
+<text x="55" y="236" class="l">United States: 1 in 8,920</text>
+<rect x="55" y="244" width="760" height="25" rx="5" fill="#edf2f1"/>
+<rect x="55" y="244" width="170.4" height="25" rx="5" fill="#126f70"/>
+<text x="835" y="265" class="b">11.2 per 100,000</text>
+<text x="55" y="303" class="l">Southern Appalachia: 1 in 2,078</text>
+<rect x="55" y="311" width="760" height="25" rx="5" fill="#edf2f1"/>
+<rect x="55" y="311" width="731.5" height="25" rx="5" fill="#126f70"/>
+<text x="835" y="332" class="b">48.1 per 100,000</text>
+<rect x="25" y="390" width="1150" height="290" rx="16" fill="#fff" stroke="#d8e5e2"/>
+<text x="55" y="425" class="s">B · Observations in recruited carrier families</text>
+<text x="55" y="458" class="l">Confirmed or obligate carriers with lung cancer</text>
+<rect x="55" y="466" width="760" height="25" rx="5" fill="#edf2f1"/>
+<rect x="55" y="466" width="417.6" height="25" rx="5" fill="#a86b3b"/>
+<text x="835" y="487" class="b">50/91 (55%)</text>
+<text x="55" y="524" class="l">Lung cancers with an additional EGFR driver</text>
+<rect x="55" y="532" width="760" height="25" rx="5" fill="#edf2f1"/>
+<rect x="55" y="532" width="718.9" height="25" rx="5" fill="#a86b3b"/>
+<text x="835" y="553" class="b">35/37 (95%)</text>
+<text x="55" y="590" class="l">Carriers without cancer who had CT: lung nodules</text>
+<rect x="55" y="598" width="760" height="25" rx="5" fill="#edf2f1"/>
+<rect x="55" y="598" width="456.0" height="25" rx="5" fill="#a86b3b"/>
+<text x="835" y="619" class="b">9/15 (60%)</text>
+<text x="55" y="661" class="m">Family-based recruitment: these percentages are not estimates of lifetime risk.</text>
+<text x="40" y="710" class="m">Sources: LoPiccolo et al., Science 2026 (PMID 42752144); Oxnard et al., J Clin Oncol 2023 (PMID 37579253).</text>
+<text x="40" y="738" class="m">Original chart by Oncosphere. Panel A axis: 0–50 per 100,000. Panel B axis: 0–100%.</text>
+</svg>
