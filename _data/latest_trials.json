@@ -1,82 +1,82 @@
 [
   {
-    "nct": "NCT06364410",
-    "title": "Testing the Combination of the Anticancer Drugs Trastuzumab Deruxtecan (DS-8201a) and Azenosertib (ZN-c3) in Patients With Stomach or Other Solid Tumors",
-    "status": "RECRUITING",
+    "nct": "NCT05153408",
+    "title": "(HARMONY) Study of BLU-701 in EGFR-mutant NSCLC",
+    "status": "TERMINATED",
     "phase": "PHASE1",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT06364410"
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT05153408"
   },
   {
-    "nct": "NCT05327946",
-    "title": "A Study in People With Advanced Cancer to Test How Well Different Doses of BI 770371 Alone or in Combination With Ezabenlimab Are Tolerated",
-    "status": "COMPLETED",
-    "phase": "PHASE1",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT05327946"
+    "nct": "NCT07882173",
+    "title": "Epcoritamab as Consolidative Therapy for Waldenstr(SqrRoot)(Delta)m Macroglobulinemia (WM) Treated With a Bruton Tyrosine Kinase Inhibitor (BTKi)",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT07882173"
   },
   {
-    "nct": "NCT01200680",
-    "title": "Genetic Clues to Chordoma Etiology: A Protocol to Identify Sporadic Chordoma Patients for Studies of Cancer-Susceptibility Genes",
+    "nct": "NCT08015956",
+    "title": "Dactinomycin Plus Toripalimab as First-Line Treatment for Patients With Gestational Trophoblastic Neoplasia With a FIGO Score of 5-6",
+    "status": "NOT_YET_RECRUITING",
+    "phase": "PHASE2",
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT08015956"
+  },
+  {
+    "nct": "NCT08017737",
+    "title": "Elastography-Guided Versus Conventional Endosonographic Sampling of Thoracic Lesions",
     "status": "ACTIVE_NOT_RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT01200680"
+    "phase": "NA",
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT08017737"
   },
   {
-    "nct": "NCT06029998",
-    "title": "Bortezomib in Patients With Metastatic Castration-Resistant Prostate Cancer With PTEN Deletion",
-    "status": "WITHDRAWN",
-    "phase": "PHASE2",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT06029998"
-  },
-  {
-    "nct": "NCT07619534",
-    "title": "Collection of CSF Samples From Participants With Metastatic Triple Negative Breast Cancer (TNBC) and HER2+ Breast Cancer With no Prior History Nor Active Radiographically Detectable Brain Metastases",
-    "status": "RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT07619534"
-  },
-  {
-    "nct": "NCT03412877",
-    "title": "Administration of Autologous T-Cells Genetically Engineered to Express T-Cell Receptors Reactive Against Neoantigens in People With Metastatic Cancer",
+    "nct": "NCT06126276",
+    "title": "Testing the Use of Neratinib or the Combination of Neratinib and Palbociclib Targeted Treatment for HER2+ Solid Tumors (A ComboMATCH Treatment Trial)",
     "status": "RECRUITING",
     "phase": "PHASE2",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT03412877"
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT06126276"
   },
   {
-    "nct": "NCT00086567",
-    "title": "Predictors of Relapse of Ovarian, Peritoneal, and Fallopian Tube Cancers",
-    "status": "COMPLETED",
-    "phase": "Not applicable",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT00086567"
+    "nct": "NCT02194738",
+    "title": "Genetic Testing in Screening Patients With Stage IB-IIIA Non-small Cell Lung Cancer That Has Been or Will Be Removed by Surgery (The ALCHEMIST Screening Trial)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "NA",
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT02194738"
   },
   {
-    "nct": "NCT08014682",
-    "title": "Prostate Specific Membrane Antigen-Targeted Multimodal PET and Opical Imaging for Intraoperative Navigation",
-    "status": "RECRUITING",
-    "phase": "Not applicable",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT08014682"
-  },
-  {
-    "nct": "NCT07158840",
-    "title": "AK112 in Non-squamous Non-small Cell Lung Cancer (NSCLC)Patients With Actionable Genomic Alterations (AGA) Who Have Failed to Previous Tyrosine Kinase Inhibitor (TKI) Treatment",
+    "nct": "NCT05524584",
+    "title": "Anastrazole, Fulvestrant & Abemaciclib for HR+HER2- Metastatic Breast Cancer",
     "status": "RECRUITING",
     "phase": "PHASE2",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT07158840"
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT05524584"
   },
   {
-    "nct": "NCT07464210",
-    "title": "Nemtabrutinib, Bortezomib, and Rituximab for WM",
-    "status": "WITHDRAWN",
-    "phase": "PHASE2",
-    "updated": "2026-12-28",
-    "url": "https://clinicaltrials.gov/study/NCT07464210"
+    "nct": "NCT07489378",
+    "title": "NCI Childhood Cancer Data Initiative (CCDI) Led Pediatric, Adolescent, and Young Adult Rare Cancer Registry for Very Rare Solid Tumors",
+    "status": "RECRUITING",
+    "phase": "Not applicable",
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT07489378"
+  },
+  {
+    "nct": "NCT07153263",
+    "title": "Local Anaesthetic Spread and Sensory Block Range of the Retro-superior Costotransverse Ligament Space Block",
+    "status": "RECRUITING",
+    "phase": "NA",
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT07153263"
+  },
+  {
+    "nct": "NCT03574571",
+    "title": "A Study to Test Radium-223 With Docetaxel in Patients With Prostate Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": "PHASE3",
+    "updated": "2026-12-29",
+    "url": "https://clinicaltrials.gov/study/NCT03574571"
   }
 ]

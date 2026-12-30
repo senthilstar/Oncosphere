@@ -1,5 +1,20 @@
 [
   {
+    "pmid": "43254040",
+    "title": "The roles of RNA modifications in tumor immunotherapy resistance.",
+    "journal": "Oncoimmunology",
+    "pubdate": "2027 Dec 31",
+    "authors": [
+      "Zhang K",
+      "Zhang L",
+      "Nie J",
+      "Niu X",
+      "Lv J",
+      "Lin Z"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254040/"
+  },
+  {
     "pmid": "43241489",
     "title": "Ferroptosis-inducing liposomes for synergistic glioma therapy by H(2)O(2) homeostasis disruption and oxidative stress amplification.",
     "journal": "Drug delivery",
@@ -10,6 +25,43 @@
       "Zhang Y"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43241489/"
+  },
+  {
+    "pmid": "43253583",
+    "title": "Clinical risks and safety mitigation in local and regional hyperthermia for cancer: a narrative review.",
+    "journal": "International journal of hyperthermia : the official journal of European Society for Hyperthermic Oncology, North American Hyperthermia Group",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Spałek M",
+      "Telejko M",
+      "Lewcio-Szczęsna K",
+      "Borkowska A",
+      "Janik O",
+      "Pawlewicz K",
+      "Lindner B",
+      "Rutkowski P",
+      "Kiprian D"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253583/"
+  },
+  {
+    "pmid": "43253237",
+    "title": "Impact of elimination of hepatitis B virus- and human papillomavirus-related cancers on resource utilization in the United States and Europe.",
+    "journal": "Human vaccines & immunotherapeutics",
+    "pubdate": "2027 Dec",
+    "authors": [
+      "Bakker KM",
+      "Eiden AL",
+      "Farge G",
+      "Ovcinnikova-Hutchings O",
+      "Engelbrecht K",
+      "Fisher-Borne M",
+      "Strader C",
+      "Clark O",
+      "Lankin J",
+      "Bencina G"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253237/"
   },
   {
     "pmid": "43237542",
@@ -162,98 +214,45 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43248937/"
   },
   {
-    "pmid": "43190182",
-    "title": "Prospective Multicenter Study of Concurrent Double Stenting Using Endoscopic Ultrasound-Guided Hepaticogastrostomy for Combined Gastric Outlet and Biliary Obstructions (SPIRITS Study).",
-    "journal": "DEN open",
-    "pubdate": "2027 Apr",
+    "pmid": "43227863",
+    "title": "ColEx: A local depot system for targeting drug delivery to colon cancer cells.",
+    "journal": "Biomaterials",
+    "pubdate": "2027 May",
     "authors": [
-      "Kitamura H",
-      "Hijioka S",
-      "Nakai Y",
-      "Fujita Y",
-      "Ishiwatari H",
-      "Ogura T",
-      "Ishida Y",
-      "Kuwatani M",
-      "Nakajima A",
-      "Okusaka T"
+      "Han AZ",
+      "Schmitzer E",
+      "Shah P",
+      "Steinway SN",
+      "Chen SS",
+      "Zheng HQ",
+      "Zeng C",
+      "Goodier KD",
+      "Tian T",
+      "Jain M",
+      "Martin RA",
+      "Devier J",
+      "Mao HQ",
+      "Green JJ",
+      "Wilson DS",
+      "Mac Gabhann F",
+      "Hackam DH",
+      "Doloff JC"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43190182/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227863/"
   },
   {
-    "pmid": "43169019",
-    "title": "Longitudinal Skeletal Muscle Depletion Impacts Biliary Stent Patency and Survival After Covered Metal Stent Placement in Advanced Pancreatic Cancer.",
-    "journal": "DEN open",
-    "pubdate": "2027 Apr",
+    "pmid": "43216361",
+    "title": "A combination vaccine reversing obesity-driven immunosuppression to fuel antitumor immunity in breast cancer.",
+    "journal": "Biomaterials",
+    "pubdate": "2027 May",
     "authors": [
-      "Kurihara K",
-      "Takahara N",
-      "Saito K",
-      "Nishio H",
-      "Fukuda K",
-      "Endo G",
-      "Tange S",
-      "Fukuda R",
-      "Tokito Y",
-      "Oyama H",
-      "Noguchi K",
-      "Suzuki T",
-      "Sato T",
-      "Ishigaki K",
-      "Saito T",
-      "Nakai Y",
-      "Tateishi R",
-      "Fujishiro M"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43169019/"
-  },
-  {
-    "pmid": "43219707",
-    "title": "Exosome-mediated delivery of microRNA-7 reduces EGFR expression and enhances cisplatin response in cervical cancer.",
-    "journal": "Molecular therapy. Oncology",
-    "pubdate": "2027 Mar 18",
-    "authors": [
-      "Payne G",
-      "Roy M",
-      "Schlumbrecht M",
-      "Deo S",
-      "Yang YP",
-      "Daunert S"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43219707/"
-  },
-  {
-    "pmid": "43172529",
-    "title": "Integrated gut microbiome and metabolome analyses reveal that Buzhong Tiaogan decoction attenuates colorectal liver metastasis via the Gut-Liver axis in mice.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Mar 2",
-    "authors": [
-      "Li N",
-      "Ma X",
+      "Yuan R",
+      "Xu X",
+      "Yang J",
       "Wang Z",
-      "Fan D",
-      "Li J",
-      "Jin S",
-      "Wang X",
-      "Hao S"
+      "Guo X",
+      "Zhou S"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172529/"
-  },
-  {
-    "pmid": "43143161",
-    "title": "Tannin-rich medicinal plants in supportive cancer care: From traditional medicine to evidence-based symptom management.",
-    "journal": "Journal of ethnopharmacology",
-    "pubdate": "2027 Mar 2",
-    "authors": [
-      "Sweilam SH",
-      "El-Gindi O",
-      "Noman AM",
-      "Sultan MT",
-      "Salkini MA",
-      "Osman W",
-      "Ashour A",
-      "Hagag RS"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43143161/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216361/"
   }
 ]
