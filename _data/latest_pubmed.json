@@ -1,5 +1,24 @@
 [
   {
+    "pmid": "43256728",
+    "title": "Longitudinal biopsies reveal robust immune activation following PD1/TIM3 blockade despite limited clinical responses in biliary tract cancer.",
+    "journal": "Oncoimmunology",
+    "pubdate": "2027 Dec 31",
+    "authors": [
+      "Geronimi J",
+      "Cousin C",
+      "Boucher M",
+      "Darcel P",
+      "Skartved NJ",
+      "Luo Y",
+      "Delmas A",
+      "Askoxylakis V",
+      "Lakhani NJ",
+      "Kaplon H"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256728/"
+  },
+  {
     "pmid": "43254040",
     "title": "The roles of RNA modifications in tumor immunotherapy resistance.",
     "journal": "Oncoimmunology",
@@ -239,20 +258,5 @@
       "Doloff JC"
     ],
     "url": "https://pubmed.ncbi.nlm.nih.gov/43227863/"
-  },
-  {
-    "pmid": "43216361",
-    "title": "A combination vaccine reversing obesity-driven immunosuppression to fuel antitumor immunity in breast cancer.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 May",
-    "authors": [
-      "Yuan R",
-      "Xu X",
-      "Yang J",
-      "Wang Z",
-      "Guo X",
-      "Zhou S"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43216361/"
   }
 ]
