@@ -51,6 +51,7 @@ Choosing the right first-line systemic therapy is crucial in managing advanced c
 | [Mesothelioma](#meso) | Tissue diagnosis (BAP1/MTAP), epithelioid vs nonepithelioid subtype, IASLC 8th TNM, resectability |
 | [Soft-tissue sarcoma](#sts) | Core biopsy and subtype, localised surgery ± RT, doxorubicin first line, histology-directed leiomyosarcoma and angiosarcoma choices |
 | [Advanced oesophageal squamous cell carcinoma](#escc) | Squamous vs adenocarcinoma, curability, PD-L1 TPS/CPS/TAP, prior immunotherapy, dysphagia and nutrition |
+| [Advanced nasopharyngeal carcinoma](#npc) | Histological subtype, curative salvage options, EBV DNA, prior immunotherapy, cisplatin fitness |
 | [Diffuse large B-cell lymphoma](#dlbcl) | CD20, Hans COO (CD10/BCL6/MUM1), MYC/BCL2/BCL6 FISH, PET-CT, CNS-IPI, HBV/HIV/HCV |
 | Any solid tumour | MMR/MSI, TMB, NTRK — tissue-agnostic options |
 
@@ -116,6 +117,10 @@ Each cancer now has its own page — click a name, or see [all first-line princi
 ### [Advanced oesophageal squamous cell carcinoma]({{ '/first-line/advanced-oesophageal-squamous-cell-carcinoma/' | relative_url }}) {#escc}
 - Confirm ESCC and exclude curative options; test PD-L1 and record the scoring system.
 - PD-L1-positive → PD-1 inhibitor + platinum doublet (CheckMate 648 OS 15.4 vs 9.1 mo, HR 0.54, in tumour-cell PD-L1 ≥1%) or nivolumab + ipilimumab; PD-L1-negative → platinum doublet. Progression → PD-1 inhibitor if immunotherapy-naive, otherwise another class of chemotherapy.
+
+### [Advanced nasopharyngeal carcinoma]({{ '/first-line/advanced-nasopharyngeal-carcinoma/' | relative_url }}) {#npc}
+- Exclude curative salvage options; confirm histological subtype → fit patients: toripalimab + gemcitabine–cisplatin, irrespective of PD-L1 (JUPITER-02 6-year OS 64.8 vs 33.7 mo, HR 0.62).
+- Cisplatin unsuitable and non-keratinising NPC → penpulimab + gemcitabine–carboplatin; de novo metastatic responders → discuss locoregional radiotherapy.
 
 ### [Soft-tissue sarcoma]({{ '/first-line/soft-tissue-sarcoma/' | relative_url }}) {#sts}
 - Core biopsy and subtype before treatment; localised disease wide excision ± radiotherapy.
