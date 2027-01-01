@@ -1,5 +1,44 @@
 [
   {
+    "pmid": "43262161",
+    "title": "Breast cancer patient-derived xenografts exhibit passage-associated adaptation and model-dependent spatial heterogeneity.",
+    "journal": "Cancer biology & therapy",
+    "pubdate": "2027 Dec 31",
+    "authors": [
+      "Sobarzo A",
+      "Msamra M",
+      "Elkin R",
+      "Agbaria A",
+      "Oh JH",
+      "Delgado B",
+      "Norton L",
+      "Kessous R"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262161/"
+  },
+  {
+    "pmid": "43259428",
+    "title": "Biomimetic NK membrane-coated nanoparticles co-delivering yuanhuacine and astragaloside IV for chemo-photodynamic therapy against colorectal cancer.",
+    "journal": "Drug delivery",
+    "pubdate": "2027 Dec 31",
+    "authors": [
+      "Li D",
+      "Zeng Y",
+      "Li A",
+      "He M",
+      "Tang X",
+      "Wang X",
+      "Mao R",
+      "Kong L",
+      "Yuan L",
+      "Chai Q",
+      "Gu Y",
+      "Liu X",
+      "Liu J"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259428/"
+  },
+  {
     "pmid": "43256728",
     "title": "Longitudinal biopsies reveal robust immune activation following PD1/TIM3 blockade despite limited clinical responses in biliary tract cancer.",
     "journal": "Oncoimmunology",
@@ -195,68 +234,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191097/"
   },
   {
-    "pmid": "43249279",
-    "title": "Nodules with malignant-suspicious baseline morphology in severe pulmonary emphysema are frequently classified as benign during follow-up.",
-    "journal": "European journal of radiology open",
+    "pmid": "43261312",
+    "title": "Public and cancer survivors' perspectives on expanding biosimilar adoption in oncology in British Columbia, Canada: a qualitative study.",
+    "journal": "Health policy OPEN",
     "pubdate": "2027 Jun",
     "authors": [
-      "Nam Y",
-      "Cho HR",
-      "Ko NG",
-      "Shin B",
-      "Hwang I",
-      "Jung KJ",
-      "Lee HY",
-      "Hong P",
-      "Lee KS"
+      "Bentley C",
+      "Ng T",
+      "Woo S",
+      "Sanchez-Vazquez DR",
+      "Horlock H",
+      "Nakashima L",
+      "Anderson H",
+      "Peacock S"
     ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43249279/"
-  },
-  {
-    "pmid": "43248937",
-    "title": "Development and usability evaluation of RAI decisions: Web-based patient decision aid for radioactive iodine treatment among intermediate risk thyroid cancer survivors.",
-    "journal": "PEC innovation",
-    "pubdate": "2027 Jun",
-    "authors": [
-      "Carr AL",
-      "Jonklaas J",
-      "Taylor KL",
-      "Gandhi D",
-      "Inbar-Albo L",
-      "Moclair R",
-      "Pocchia J",
-      "Farrell D",
-      "Giguere J",
-      "Orozco R",
-      "Graves KD"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43248937/"
-  },
-  {
-    "pmid": "43227863",
-    "title": "ColEx: A local depot system for targeting drug delivery to colon cancer cells.",
-    "journal": "Biomaterials",
-    "pubdate": "2027 May",
-    "authors": [
-      "Han AZ",
-      "Schmitzer E",
-      "Shah P",
-      "Steinway SN",
-      "Chen SS",
-      "Zheng HQ",
-      "Zeng C",
-      "Goodier KD",
-      "Tian T",
-      "Jain M",
-      "Martin RA",
-      "Devier J",
-      "Mao HQ",
-      "Green JJ",
-      "Wilson DS",
-      "Mac Gabhann F",
-      "Hackam DH",
-      "Doloff JC"
-    ],
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43227863/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261312/"
   }
 ]
