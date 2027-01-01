@@ -2,7 +2,7 @@
 layout: post
 title: "First-line treatment principles: HER2-positive metastatic breast cancer"
 display_date: 2026-11-14
-updated: 2026-12-15
+updated: 2027-01-01
 category: "First-line principles"
 audience: "clinicians"
 cover: "breast"
@@ -65,6 +65,10 @@ sources:
     url: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213411Orig1s000MultidisciplineR.pdf
   - title: "PATINA — FDA 2026"
     url: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/207103s024lbl.pdf
+  - title: "HEALER: anbenitamab + HB1801 vs THP — NEJM 2026"
+    url: https://pubmed.ncbi.nlm.nih.gov/42929681/
+  - title: "Anbenitamab: First Approval — Drugs 2026"
+    url: https://pubmed.ncbi.nlm.nih.gov/42730870/
 ---
 **HER2-positive metastatic breast cancer — select induction, maintenance and the next line**
 
@@ -251,6 +255,15 @@ sources:
 - 🎯 ORR 91.8% / 91.0% vs 77.4%; OS immature (39 deaths). <a class="cite" href="https://sabcs.org/events/2026/general-session-3-2/">[SABCS 2026 GS3-9]</a>
 - ⚠️ ILD 2.4% / 1.7% vs 0.3%; reported grade ≥3 TEAE rates differ between presentation reports (about 77–84% vs 73–76%) → confirm in the full paper. <a class="cite" href="https://sabcs.org/events/2026/general-session-3-2/">[SABCS 2026 GS3-9]</a> <a class="cite" href="https://www.onclive.com/view/trastuzumab-rezetecan-pertuzumab-improves-pfs-in-first-line-her2-advanced-breast-cancer">[OncLive report 2026]</a>
 - No comparison with T-DXd + pertuzumab (DESTINY-Breast09); conference interim data, not approved by FDA/EMA; check CDSCO before considering in India.
+
+**📊 HEALER: Anbenitamab + HB1801 vs THP 🆕 (NEJM 2026)**
+
+- **Study design:** open-label multicentre phase 3 in China; n=885 with HER2-positive advanced breast cancer; anbenitamab (HER2-directed bispecific antibody) + HB1801 (albumin-bound docetaxel), n=445, vs docetaxel + trastuzumab + pertuzumab (THP), n=440; primary end point BICR PFS. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42929681/">[NEJM 2026]</a>
+- 📈 **Interim PFS (401 events; median follow-up 21.0 months):** 24-month PFS 58.5% vs 34.4%; HR 0.46 (95% CI 0.37–0.56; P<0.001). <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42929681/">[NEJM 2026]</a>
+- 🎯 ORR 87.6% vs 73.4%. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42929681/">[NEJM 2026]</a>
+- ⚠️ Grade ≥3 AEs 45.9% (204/444) vs 34.4% (151/439); grade ≥3 neutropenia 13.1% vs 8.4%; AEs leading to death in 2 patients per arm. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42929681/">[NEJM 2026]</a>
+- → Both the HER2-directed antibody and the docetaxel formulation differed between arms → the separate effect of anbenitamab cannot be isolated. No comparison with T-DXd + pertuzumab (DESTINY-Breast09).
+- 🇮🇳 Check current local indication, approval and supply before use; the first approval of anbenitamab (China, 27 May 2026) was for previously treated HER2-positive gastric/GEJ adenocarcinoma, not breast cancer. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/42730870/">[Drugs 2026]</a>
 
 **🔑 Key insights**
 
