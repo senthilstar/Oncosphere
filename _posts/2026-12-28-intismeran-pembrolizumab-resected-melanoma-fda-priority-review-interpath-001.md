@@ -1,13 +1,15 @@
 ---
 title: "Intismeran autogene + pembrolizumab for resected stage IIB-IV melanoma: FDA priority review, PDUFA 28 June 2027"
 cover: immuno
-updated: 2026-12-30
+updated: 2027-01-01
 category: Trial
 audience: clinicians
 summary: "FDA accepts a BLA for intismeran, an individualised mRNA neoantigen therapy; INTerpath-001 24-month RFS 82.2% vs 70.0% (HR 0.58), DMFS HR 0.62, OS immature."
 description: "FDA priority review of intismeran autogene (V940/mRNA-4157) plus pembrolizumab as adjuvant therapy for resected melanoma: INTerpath-001 data, caveats and India relevance."
 tldr: "Adding intismeran to adjuvant pembrolizumab cut recurrence risk by 42%; benefit appears after month 6; OS not yet significant."
 sources:
+  - title: "Moderna and Merck. FDA breakthrough therapy designation for mRNA-4157/V940 plus pembrolizumab, 22 Feb 2023"
+    url: https://www.merck.com/news/moderna-and-merck-announce-mrna-4157-v940-an-investigational-personalized-mrna-cancer-vaccine-in-combination-with-keytruda-pembrolizumab-was-granted-breakthrough-therapy-designation-by-the/
   - title: "Merck and Moderna. FDA priority review for intismeran autogene plus pembrolizumab as adjuvant therapy for completely resected stage IIB-IV melanoma, 22 Dec 2026"
     url: https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/
   - title: "Long GV et al. Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma. N Engl J Med 2026;395"
@@ -27,7 +29,7 @@ sources:
 On **22 December 2026** the FDA **accepted with priority review** a BLA for **intismeran autogene (V940; mRNA-4157, Merck/Moderna)** + **pembrolizumab** as **adjuvant therapy for completely resected stage IIB-IV melanoma**. **PDUFA date: 28 June 2027.** <a class="cite" href="https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/">[Merck and Moderna 2026]</a>
 
 - Individualised mRNA encoding **up to 34 patient-specific neoantigens**, designed from the patient's tumour and normal DNA. The aim is to induce and expand T-cell responses against those neoantigens. <a class="cite" href="https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/">[Merck and Moderna 2026]</a>
-- Breakthrough designation Feb 2023, based on phase 2b **KEYNOTE-942**. <a class="cite" href="https://www.onclive.com/view/fda-grants-priority-review-to-intismeran-pembrolizumab-in-melanoma">[OncLive 2026]</a>
+- The FDA granted breakthrough therapy designation, announced **22 Feb 2023**, based on phase 2b **KEYNOTE-942**. <a class="cite" href="https://www.merck.com/news/moderna-and-merck-announce-mrna-4157-v940-an-investigational-personalized-mrna-cancer-vaccine-in-combination-with-keytruda-pembrolizumab-was-granted-breakthrough-therapy-designation-by-the/">[Merck and Moderna 2023]</a>
 
 ## Evidence: INTerpath-001 ([NCT05933577](https://clinicaltrials.gov/study/NCT05933577))
 
@@ -65,6 +67,8 @@ RFS was measured from randomisation to any recurrence or death from any cause, a
 
 KEYNOTE-942 was an open-label, randomised phase 2b trial in **157** patients with resected stage IIIB-IV cutaneous melanoma. It compared intismeran plus pembrolizumab (107 patients) with pembrolizumab alone (50). <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/38246194/">[Lancet 2024]</a>
 
+In the initial report, at 18 months **79%** of patients receiving the combination and **62%** receiving pembrolizumab alone were alive without recurrence. Recurrence or death occurred in **24 of 107** versus **20 of 50** patients (HR **0.561**, 95% CI 0.309–1.017; two-sided p=0.053). This early estimate was imprecise, which is why the larger phase 3 trial was needed. <a class="cite" href="https://pubmed.ncbi.nlm.nih.gov/38246194/">[Lancet 2024]</a>
+
 | KEYNOTE-942, 5-year descriptive analysis | HR (95% CI) |
 |---|---|
 | RFS | 0.510 (0.294-0.887) |
@@ -76,7 +80,7 @@ Median planned follow-up was 60.3 months. The 5-year OS confidence interval incl
 ## Planning treatment before and after surgery
 
 - The phase 3 trial required patients to be disease-free after complete resection and to have received no prior systemic therapy beyond surgery. Pembrolizumab had to start within **13 weeks** after the final resection.
-- Ocular and mucosal melanoma were excluded. Both arms stopped trial treatment at recurrence or unacceptable toxicity, or after approximately **56 weeks**. <a class="cite" href="https://clinicaltrials.gov/study/NCT05933577">[Trial registry]</a> <a class="cite" href="https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/">[Merck and Moderna 2026]</a>
+- The registry also excluded patients who had received another cancer vaccine. Ocular and mucosal melanoma were excluded. Both arms stopped trial treatment at recurrence or unacceptable toxicity, or after approximately **56 weeks**. <a class="cite" href="https://clinicaltrials.gov/study/NCT05933577">[Trial registry]</a> <a class="cite" href="https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/">[Merck and Moderna 2026]</a>
 - Practical suggestion: if an individualised therapy is being considered, coordinate early between surgery, pathology and medical oncology to confirm that tumour tissue is available for sequencing.
 
 ## What it changes in practice

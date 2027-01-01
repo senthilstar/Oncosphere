@@ -1,13 +1,15 @@
 ---
 title: "Daraxonrasib (Rasonque) in previously treated metastatic pancreatic cancer: RASolute 302 and the first RAS(ON) inhibitor approval"
 cover: gi
-updated: 2026-12-07
+updated: 2027-01-01
 category: "GI"
 audience: clinicians
 summary: "RASolute 302 compared daraxonrasib with chemotherapy after treatment for metastatic pancreatic cancer. An updated analysis reports median overall survival of 12.4 versus 6.7 months."
 description: "Daraxonrasib (Rasonque), RASolute 302 survival results, US and EU indications, toxicity prevention, interactions and access considerations for India."
 tldr: "The FDA approved daraxonrasib for metastatic pancreatic adenocarcinoma after prior systemic therapy or when multiagent therapy is unsuitable. An updated RASolute 302 analysis reports median overall survival of 12.4 versus 6.7 months. Manage skin, mouth and bowel toxicity proactively; Indian regulatory status needs local verification."
 sources:
+  - title: "Rasonque — current US prescribing information, DailyMed (updated 19 Nov 2026)"
+    url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641
   - title: "RASolute 302 — FDA approval 2026"
     url: https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma
   - title: "RASolute 302 — FDA prescribing information 2026"
@@ -49,7 +51,7 @@ In the FDA label's concurrent comparison (117 versus 119 patients), median PFS w
 
 Daraxonrasib binds cyclophilin A; the resulting complex engages GTP-bound RAS and disrupts downstream signalling. Its activity spans multiple mutant and wild-type RAS proteins, but that does not establish equal clinical benefit for every tumour genotype. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf">[FDA label 2026]</a>
 
-The US recommended dose is **300 mg orally once daily**, until disease progression or unacceptable toxicity. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf">[FDA label 2026]</a> Oral therapy still requires proactive monitoring and medication reconciliation.
+The US recommended dose is **300 mg orally once daily**, until disease progression or unacceptable toxicity. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf">[FDA label 2026]</a> The current US label advises taking it at the same time each day and swallowing the tablets whole; they should not be chewed, crushed or split. If a dose is missed by **more than 4 hours**, skip it and take the next dose at the usual time. Do not take an extra dose after vomiting. <a class="cite" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641">[Current US label]</a> Oral therapy still requires proactive monitoring and medication reconciliation.
 
 ## RASolute 302 design
 
@@ -92,7 +94,7 @@ In RASolute 302, among treated patients (241 versus 214), grade 3 or higher adve
 
 The following rates come from the label's pooled pancreatic cancer safety experience and should not be compared directly with the randomised treatment-arm rates:
 
-- **Skin:** Dermatologic toxicity occurred in 86%, grade 3 in 10%, with median onset at 13 days. Begin topical corticosteroids, emollients, sunscreen and oral antibiotics as indicated before the first dose; counsel about sun exposure and early reporting. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf">[FDA label 2026]</a>
+- **Skin:** Dermatologic toxicity occurred in 86%, grade 3 in 10%, with median onset at 13 days. At the start of treatment and throughout therapy, use a topical corticosteroid on the face and chest together with emollients, limit sun exposure and use broad-spectrum sunscreen (SPF **30** or higher); consider prophylactic oral doxycycline or minocycline, and report symptoms early. <a class="cite" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641">[Current US label]</a> <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf">[FDA label 2026]</a>
 - **Mouth:** Stomatitis occurred in 57%, grade 3 in 9%, with median onset at 22 days. Treat stomatitis with steroid-containing mouthwash and assess intake and adherence. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf">[FDA label 2026]</a>
 - **Bowel:** Diarrhoea occurred in 63%, grade 3 in 6%, with median onset at 3 days. Provide a plan for prompt reporting, hydration and antidiarrhoeal treatment. <a class="cite" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf">[FDA label 2026]</a>
 

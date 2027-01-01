@@ -273,5 +273,16 @@ topics:
       - https://pubmed.ncbi.nlm.nih.gov/38866326/
       - https://clinicaltrials.gov/study/NCT05587439
 
+  - slug: sbrt-atezolizumab-early-stage-nsclc-swog-s1914
+    topic: "Atezolizumab with SBRT in high-risk early-stage NSCLC — SWOG/NRG S1914 phase 3 trial, with KEYNOTE-867"
+    date_added: '2027-01-01'
+    page: /sbrt-atezolizumab-early-stage-nsclc-swog-s1914/
+    signal: "Lancet 2026 phase 3 trial found no overall survival improvement from adding atezolizumab to SBRT; KEYNOTE-867 provides corroborating evidence; lung pages are among the site's most-read; no prior dedicated page"
+    primary_sources:
+      - https://pubmed.ncbi.nlm.nih.gov/42702214/
+      - https://pubmed.ncbi.nlm.nih.gov/42950173/
+      - https://pubmed.ncbi.nlm.nih.gov/37478883/
+      - https://clinicaltrials.gov/study/NCT04214262
+
 # Already covered elsewhere on the site (do not pick as a new hot topic unless a dedicated page adds real value):
 covered_elsewhere_note: "intismeran/mRNA-4157 melanoma vaccine (INTerpath-001), tarlatamab (DeLLphi), divarasib, ivonescimab (HARMONi), dostarlimab rectal — covered in ESMO 2026 and approval pages"
